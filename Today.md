@@ -1,11 +1,11 @@
 # Today · Saturday, November 28
 
-Updated Sat Nov 28, 06:19 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Nov 28, 02:33 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
 - 📐 **Sat Nov 28** · [[UNCY]] · FDA decision on accepting the filing, usually ~day 60-74 after the Sep 29 submission: Unicycive Therapeutics resubmits oxylanthanum carbonat — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $3.96 · MC $104M · options ±33% by Dec 18 · volatility 70% · usual day ±3.0% · biggest day +15% / −39%
+    - 📏 $3.96 · MC $104M · options ±30% by Dec 18 · volatility 70% · usual day ±3.0% · biggest day +15% / −39%
 
 ## Tomorrow · Sun Nov 29
 
@@ -31,7 +31,7 @@ Updated Sat Nov 28, 06:19 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Nov 30** · [[NKTX]] · Initial data expected November 2026 — _A window the company gave, not an exact day._
     - 📏 $1.10 · MC $125M · options ±152% by Dec 18 · volatility 107% · usual day ±4.2% · biggest day +24% / −15%
 - ✅ **now–Nov 30** · [[PYXS]] · Data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.12 · MC $242M · options ±37% by Dec 18 · volatility 94% · usual day ±4.5% · biggest day +26% / −49%
+    - 📏 $2.12 · MC $242M · options ±32% by Dec 18 · volatility 94% · usual day ±4.5% · biggest day +26% / −49%
 - ✅ **now–Nov 30** · [[SGMT]] · Data expected November 2026 — _A window the company gave, not an exact day._
     - 📏 $10.33 · MC $705M · options ±17% by Dec 18 · volatility 82% · usual day ±3.8% · biggest day +39% / −13%
 - ✅ **now–Nov 30** · [[VANI]] · Topline data expected November 2026 — _A window the company gave, not an exact day._
