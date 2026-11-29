@@ -2,6 +2,19 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-11-29 03:21 AM CT
+
+- 🆕 New: 📐 **Wed Jan 13** · [[ALCE]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[FSEA]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[HUBCZ]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[NSTS]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[SHOT]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[SUNC]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 13** · [[VSEE]] · SPAC merger / direct listing lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
+    - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
+
 ## 2026-11-28 06:19 AM CT
 
 - 🆕 New: 📐 **Tue Jan 12** · [[CSQR]] · IPO lock-up ends
@@ -165,8 +178,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 
 - 🆕 New: ✅ **Mon Nov 16** · [[HELP]] · Helus Pharma to Present Topline Results from Phase 3 APPROACH Study...
     - 📏 $8.87 · options ±33% by Nov 20 · volatility 83% · usual day ±3.8% · biggest day +18% / −34%
-
-## 2026-11-14 04:08 AM CT
-
-- 🆕 New: 📐 **Sun Dec 13** · [[TCRG]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Tue Dec 29** · [[SECZ]] · SPAC merger / direct listing lock-up ends

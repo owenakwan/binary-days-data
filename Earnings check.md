@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Sat Nov 28, 07:38 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Sun Nov 29, 03:23 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -52,6 +52,15 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[AVAV]] AeroVironment, Inc. · time not given · 2x: AVXX
     - Finnhub calendar: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
-- ✅ [[LULU]] lululemon athletica inc. · time not given · 2x: LULG
-    - Finnhub calendar: 2026-12-08
+- ✅ [[LULU]] lululemon athletica inc. · time not given · 2x: LULG — _The bulk calendar said 2026-12-09; Yahoo confirms 2026-12-08._
+    - stock's own lookup: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
+
+## Wednesday, December 9
+
+- ✅ [[ADBE]] Adobe Inc. · after close · 2x: ADBG, ADBU
+    - Finnhub calendar: 2026-12-09
+    - Yahoo (confirmed): 2026-12-09
+- ✅ [[AVGO]] Broadcom Inc. · after close · 2x: AVGC, AVGG, AVGU
+    - Finnhub calendar: 2026-12-09
+    - Yahoo (confirmed): 2026-12-09

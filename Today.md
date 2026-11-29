@@ -1,16 +1,29 @@
-# Today · Saturday, November 28
+# Today · Sunday, November 29
 
-Updated Sat Nov 28, 07:35 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Nov 29, 03:21 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
-- 📐 **Sat Nov 28** · [[UNCY]] · FDA decision on accepting the filing, usually ~day 60-74 after the Sep 29 submission: Unicycive Therapeutics resubmits oxylanthanum carbonat — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $3.96 · MC $104M · options ±30% by Dec 18 · volatility 70% · usual day ±3.0% · biggest day +15% / −39%
-
-## Tomorrow · Sun Nov 29
-
 - 📐 **Sun Nov 29** · [[DBVT]] · FDA decision on accepting the filing, usually ~day 60-74 after the Sep 30 submission: DBV Technologies Submits FDA Biologics License Applica — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
     - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
+
+## Tomorrow · Mon Nov 30
+
+- 📐 **Mon Nov 30** · [[AADX]] · IPO lock-up ends
+- ❓ **Mon Nov 30** · [[AKBA]] · FDA decision (april, baff) — _Only one filing states this date._
+    - 📏 $0.45 · MC $111M · options ±29% by Dec 18 · volatility 197% · usual day ±5.3% · biggest day +33% / −39%
+- ✅ **Mon Nov 30** · [[COGT]] · FDA decision
+    - 📏 $35.64 · MC $5.1B · options ±12% by Dec 18 · volatility 77% · usual day ±2.6% · biggest day +17% / −8%
+- 📐 **Mon Nov 30** · [[HYPG]] · SPAC merger / direct listing lock-up ends
+- ✅ **Mon Nov 30** · [[SLGL]] · Sol-Gel Technologies to Host Conference Call on November 30 to Discuss Top-Line Phase 3 Results for SGT-610 in Gorlin Syndrome
+    - 📏 $54.78 · MC $223M · volatility 55% · usual day ±2.7% · biggest day +21% / −13%
+- ✅ **Mon Nov 30** · [[VRTX]] · FDA decision
+    - 📏 $534.57 · MC $129.3B · options ±4% by Dec 4 · volatility 37% · usual day ±1.4% · biggest day +8% / −5%
+- ✅ **Mon Nov 30** · [[VRTX]] · FDA filing expected November 30, 2026 — _A window the company gave, not an exact day._
+    - 📏 $534.57 · MC $129.3B · options ±4% by Dec 4 · volatility 37% · usual day ±1.4% · biggest day +8% / −5%
+- ✅ **Mon Nov 30** · [[ZLAB]] · FDA decision (april, baff)
+    - 📏 $23.71 · options ±16% by Dec 18 · volatility 72% · usual day ±2.9% · biggest day +14% / −9%
+- 📊 Earnings: [[CNBX]]
 
 ## Windows closing within a week (could land any day)
 
