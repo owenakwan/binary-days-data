@@ -1,6 +1,6 @@
 # Today · Sunday, November 29
 
-Updated Sun Nov 29, 12:11 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Nov 29, 06:43 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
@@ -28,7 +28,7 @@ Updated Sun Nov 29, 12:11 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 ## Windows closing within a week (could land any day)
 
 - ✅ **now–Nov 30** · [[ABOS]] · Topline data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.20 · MC $128M · options ±255% by Dec 18 · volatility 703% · usual day ±5.8% · biggest day +31% / −91%
+    - 📏 $0.20 · MC $128M · volatility 703% · usual day ±5.8% · biggest day +31% / −91%
 - ✅ **now–Nov 30** · [[APRE]] · Data expected November 2026 — _A window the company gave, not an exact day._
     - 📏 $0.28 · MC $7M · volatility 245% · usual day ±5.0% · biggest day +35% / −54%
 - ✅ **now–Nov 30** · [[ARVN]] · Data expected November 2026 — _A window the company gave, not an exact day._
@@ -50,6 +50,6 @@ Updated Sun Nov 29, 12:11 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Nov 30** · [[VANI]] · Topline data expected November 2026 — _A window the company gave, not an exact day._
     - 📏 $1.37 · MC $100M · volatility 68% · usual day ±2.6% · biggest day +19% / −13%
 - ✅ **now–Nov 30** · [[ZNTL]] · Topline data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.66 · MC $350M · options ±44% by Dec 18 · volatility 85% · usual day ±4.1% · biggest day +60% / −21%
+    - 📏 $1.66 · MC $350M · options ±36% by Dec 18 · volatility 85% · usual day ±4.1% · biggest day +60% / −21%
 
 See also: [[Calendar]] · [[What changed]] · [[Needs a second look]]
