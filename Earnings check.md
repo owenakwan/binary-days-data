@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Sun Nov 29, 06:45 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Mon Nov 30, 03:49 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -63,3 +63,21 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[AVGO]] Broadcom Inc. · after close · 2x: AVGC, AVGG, AVGU
     - Finnhub calendar: 2026-12-09
     - Yahoo (confirmed): 2026-12-09
+
+## Thursday, December 10
+
+- ✅ [[CIEN]] Ciena Corporation · before open · 2x: CIEG, CIEX
+    - Finnhub calendar: 2026-12-10
+    - Yahoo (confirmed): 2026-12-10
+- ✅ [[COST]] Costco Wholesale Corporation · time not given · 2x: COTG
+    - Finnhub calendar: 2026-12-10
+    - Yahoo (confirmed): 2026-12-10
+- ✅ [[PL]] Planet Labs PBC · time not given · 2x: PLU
+    - Finnhub calendar: 2026-12-10
+    - Yahoo (confirmed): 2026-12-10
+
+## Wednesday, December 16
+
+- ✅ [[JBL]] Jabil Inc. · time not given · 2x: JBLG — _The bulk calendar said 2026-12-10; Yahoo confirms 2026-12-16._
+    - stock's own lookup: 2026-12-16
+    - Yahoo (confirmed): 2026-12-16
