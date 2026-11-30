@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-11-30 05:24 PM CT
+
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PHAT]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ZBIO]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+
 ## 2026-11-30 03:46 AM CT
 
 - 🆕 New: 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
