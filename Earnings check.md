@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Mon Nov 30, 05:28 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Tue Dec 01, 06:16 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -22,6 +22,9 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[OKTA]] Okta, Inc. · after close · 2x: OKTG
     - Finnhub calendar: 2026-12-01
     - Yahoo (confirmed): 2026-12-01
+- ❓ [[CRWD]] CrowdStrike Holdings, Inc. · time not given · 2x: CRWC, CRWL
+    - Finnhub calendar: 2026-12-01
+    - Yahoo (estimate): 2026-12-01
 
 ## Wednesday, December 2
 
@@ -79,9 +82,3 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[JBL]] Jabil Inc. · time not given · 2x: JBLG — _The bulk calendar said 2026-12-10; Yahoo confirms 2026-12-16._
     - stock's own lookup: 2026-12-16
     - Yahoo (confirmed): 2026-12-16
-
-## Tuesday, March 2
-
-- ✅ [[CRWD]] CrowdStrike Holdings, Inc. · time not given · 2x: CRWC, CRWL — _The bulk calendar said 2026-12-01; Yahoo confirms 2027-03-02._
-    - stock's own lookup: 2027-03-02
-    - Yahoo (confirmed): 2027-03-02

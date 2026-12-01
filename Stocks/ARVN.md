@@ -8,9 +8,8 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ARVN)
 
-- ✅ **Mon Nov 30** · ARVN · Data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $7.31 · MC $446M · options ±25% by Dec 18 · volatility 73% · usual day ±2.7% · biggest day +12% / −12%
-    - Source: [ARVN SEC 10-Q (2026-11-03)](https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm) — "We plan to present preclinical data where we observed ARV-6723’s superior activity and anti-tumor responses compared to ICIs in checkpoint-resistant models at the Society for Immunotherapy of Cancer Annual Meeting in Nov"
+- ✅ **now–Dec 31** · ARVN · Data expected Q4 2026 — _A window the company gave, not an exact day._
+    - Source: [ARVN SEC 10-Q (2026-08-04)](https://www.sec.gov/Archives/edgar/data/1655759/000162828026052554/arvn-20260630.htm) — "We plan to share additional biomarker data from the Phase 1 clinical trial in patients with PD at the International Congress on Parkinson’s Disease and Movement Disorders in the fourth quarter of 2026."
 
 ## My notes
 

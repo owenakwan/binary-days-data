@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=COAG)
 
-- ✅ **Dec 1–Dec 31** · COAG · Initial data expected December 2026 — _A window the company gave, not an exact day._
+- ✅ **now–Dec 31** · COAG · Initial data expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $42.95 · MC $2.1B · volatility 77% · usual day ±3.4% · biggest day +17% / −25%
     - Source: [COAG SEC 10-Q (2026-11-10)](https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/coag-20260930.htm) — "We plan to announce these data at ASH in December 2026 and expect to report initial clinical data from our Phase 1 clinical trial of HMB-003 in mid-2027."
 - ✅ **Sun Dec 13** · COAG · Initial data expected December 13, 2026 — _A window the company gave, not an exact day._

@@ -8,9 +8,8 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=MBX)
 
-- ✅ **Mon Nov 30** · MBX · Data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $60.14 · MC $2.8B · options ±37% by Dec 18 · volatility 70% · usual day ±3.1% · biggest day +20% / −11%
-    - Source: [MBX SEC 10-Q (2026-11-09)](https://www.sec.gov/Archives/edgar/data/1776111/000119312526453583/mbx-20260930.htm) — "We expect to present preclinical data from MBX 6180 at ObesityWeek in November 2026."
+- ✅ **now–Dec 31** · MBX · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
+    - Source: [MBX SEC 8-K (2026-11-09)](https://www.sec.gov/Archives/edgar/data/1776111/000119312526453553/mbx-ex99_1.htm) — "12-week MAD (Part C) data for MBX 4291 on track for Q4 2026: Following initial Phase 1 data supporting the potential for once-monthly dosing, MBX remains on track to report unblinded data from the first cohort of the 12-"
 
 ## My notes
 

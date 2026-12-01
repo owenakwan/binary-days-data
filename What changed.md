@@ -2,6 +2,24 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-01 06:10 AM CT
+
+- 🆕 New: ✅ **now–Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
+    - 📏 $0.19 · MC $128M · options ±226% by Dec 18 · volatility 702% · usual day ±5.9% · biggest day +31% / −91%
+- 🆕 New: ✅ **now–Dec 31** · [[APRE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **now–Dec 31** · [[ARVN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **now–Dec 31** · [[KLRA]] · Data expected end of 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **Tue Dec 1** · [[PCVX]] · Vaxcyte to Host Webcast and Conference Call to Present Topline Post-Dose 3 Data from Infant Phase 2 Study of VAX-31, the Company's 31-Valent
+    - 📏 $65.04 · MC $10.6B · options ±10% by Dec 18 · volatility 61% · usual day ±3.1% · biggest day +31% / −10%
+- 🆕 New: ✅ **now–Dec 31** · [[PYXS]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **now–Dec 31** · [[VRTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **now–Dec 31** · [[ZNTL]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ABSI]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[IMUX]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PYXS]] · Data expected December 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
+
 ## 2026-11-30 05:24 PM CT
 
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PHAT]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
@@ -170,23 +188,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 
 - 🆕 New: ✅ **Fri Nov 20** · [[ERAS]] · Erasca to Host Virtual Investor Event Highlighting Clinical Momentum Across Its RAS-Targeting Franchise
     - 📏 $15.11 · MC $4.8B · options ±16% by Nov 20 · volatility 82% · usual day ±3.3% · biggest day +42% / −48%
-
-## 2026-11-16 07:13 PM CT
-
-- 🆕 New: ✅ **now–Nov 30** · [[DARE]] · Initial data expected this month — _A window the company gave, not an exact day._
-    - 📏 $0.58 · MC $14M · volatility 50% · usual day ±2.7% · biggest day +52% / −32%
-- 🆕 New: ✅ **now–Dec 31** · [[ENTA]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[HROW]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[ENTA]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ENTA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[HROW]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-16 11:26 AM CT
-
-- 🆕 New: ✅ **Dec 1–Dec 31** · [[ALXO]] · Data expected December 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[HCWB]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-11-16 01:16 AM CT
-
-- 🆕 New: ✅ **Mon Nov 16** · [[HELP]] · Helus Pharma to Present Topline Results from Phase 3 APPROACH Study...
-    - 📏 $8.87 · options ±33% by Nov 20 · volatility 83% · usual day ±3.8% · biggest day +18% / −34%
