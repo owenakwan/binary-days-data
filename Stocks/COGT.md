@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=COGT)
 
 - ✅ **Wed Dec 30** · COGT · FDA decision (bezuclastinib)
-    - 📏 $38.10 · MC $5.1B · options ±17% by Jan 15 · volatility 79% · usual day ±2.7% · biggest day +17% / −8%
+    - 📏 $38.78 · MC $5.1B · options ±20% by Jan 15 · volatility 79% · usual day ±2.8% · biggest day +17% / −8%
     - Source: [COGT SEC 8-K (2026-11-05) + 5 more filings](https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm) — "Potential FDA approval of bezuclastinib in NonAdvSM – PDUFA date of December 30, 2026"
 
 ## My notes

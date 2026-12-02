@@ -2,6 +2,14 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-02 04:47 AM CT
+
+- 🆕 New: ✅ **Wed Dec 2** · [[CGON]] · CG Oncology to Host a Corporate Call to Highlight the Positive Topline Results from PIVOT-006 Phase 3 Clinical Trial in Intermediate-Risk an
+    - 📏 $90.81 · MC $5.5B · options ±9% by Dec 18 · volatility 77% · usual day ±2.9% · biggest day +29% / −7%
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+- 📆 Date moved Jan 9 → 📐 **Fri Jan 8** · [[LRMR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 9 submission: Larimar Therapeutics Completes Rolling BLA Submission — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-01 06:10 AM CT
 
 - 🆕 New: ✅ **now–Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
@@ -174,17 +182,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 ## 2026-11-18 03:06 AM CT
 
 - 🆕 New: 📐 **Sat Jan 2** · [[VCRE]] · SPAC merger / direct listing lock-up ends
-
-## 2026-11-17 07:22 PM CT
-
-- 🆕 New: 📐 **Sat Jan 16** · [[IDYA]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 17 submission: Ideaya Biosciences: Staying Bullish On Darovasertib ND — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-
-## 2026-11-17 12:28 PM CT
-
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[MTVA]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MTVA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-11-17 03:04 AM CT
-
-- 🆕 New: ✅ **Fri Nov 20** · [[ERAS]] · Erasca to Host Virtual Investor Event Highlighting Clinical Momentum Across Its RAS-Targeting Franchise
-    - 📏 $15.11 · MC $4.8B · options ±16% by Nov 20 · volatility 82% · usual day ±3.3% · biggest day +42% / −48%

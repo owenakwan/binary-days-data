@@ -1,33 +1,15 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Tue Dec 01, 06:16 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Wed Dec 02, 04:50 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
 
-## Tuesday, December 1
-
-- ✅ [[NIO]] NIO Inc. · before open · 2x: NIOG
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (confirmed): 2026-12-01
-- ✅ [[CRDO]] Credo Technology Group Holding Ltd · after close · 2x: CRD, CRDU
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (confirmed): 2026-12-01
-- ✅ [[MRVL]] Marvell Technology, Inc. · after close · 2x: MRVU, MRVX, MVLL
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (confirmed): 2026-12-01
-- ✅ [[NTAP]] NetApp, Inc. · after close · 2x: NTAL
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (confirmed): 2026-12-01
-- ✅ [[OKTA]] Okta, Inc. · after close · 2x: OKTG
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (confirmed): 2026-12-01
-- ❓ [[CRWD]] CrowdStrike Holdings, Inc. · time not given · 2x: CRWC, CRWL
-    - Finnhub calendar: 2026-12-01
-    - Yahoo (estimate): 2026-12-01
-
 ## Wednesday, December 2
 
+- ❓ [[CRDO]] Credo Technology Group Holding Ltd · after close · 2x: CRD, CRDU
+    - Finnhub calendar: 2026-12-02
+    - Yahoo (estimate): 2027-03-03
 - ✅ [[CRM]] Salesforce, Inc. · after close · 2x: CRMG
     - Finnhub calendar: 2026-12-02
     - Yahoo (confirmed): 2026-12-02
@@ -37,7 +19,7 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 
 ## Thursday, December 3
 
-- ✅ [[PATH]] UiPath, Inc. · time not given · 2x: PATX
+- ✅ [[PATH]] UiPath, Inc. · after close · 2x: PATX
     - Finnhub calendar: 2026-12-03
     - Yahoo (confirmed): 2026-12-03
 
@@ -45,11 +27,11 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 
 - ❓ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU
     - Finnhub calendar: 2026-12-07
-    - Yahoo (estimate): 2026-12-07
+    - Yahoo (estimate): 2026-12-08
 
 ## Tuesday, December 8
 
-- ✅ [[AVAV]] AeroVironment, Inc. · time not given · 2x: AVXX
+- ✅ [[AVAV]] AeroVironment, Inc. · after close · 2x: AVXX
     - Finnhub calendar: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
 - ✅ [[LULU]] lululemon athletica inc. · time not given · 2x: LULG — _The bulk calendar said 2026-12-09; Yahoo confirms 2026-12-08._
