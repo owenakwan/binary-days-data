@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-03 07:01 AM CT
+
+- 🆕 New: ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on
+    - 📏 $0.84 · MC $33M · volatility 126% · usual day ±5.7% · biggest day +39% / −24%
+- 🆕 New: 📐 **Wed Jan 13** · [[AARTX]] · SPAC merger / direct listing lock-up ends
+
 ## 2026-12-02 04:47 AM CT
 
 - 🆕 New: ✅ **Wed Dec 2** · [[CGON]] · CG Oncology to Host a Corporate Call to Highlight the Positive Topline Results from PIVOT-006 Phase 3 Clinical Trial in Intermediate-Risk an
@@ -178,7 +184,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $119.80 · MC $23.0B · options ±34% by Feb 19 · volatility 54% · usual day ±2.2% · biggest day +34% / −23%
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Nov 30** · [[PYXS]] · Data expected November 2026 — _A window the company gave, not an exact day._
     - 📏 $1.41 · MC $242M · options ±15% by Nov 20 · volatility 71% · usual day ±4.2% · biggest day +26% / −49%
-
-## 2026-11-18 03:06 AM CT
-
-- 🆕 New: 📐 **Sat Jan 2** · [[VCRE]] · SPAC merger / direct listing lock-up ends

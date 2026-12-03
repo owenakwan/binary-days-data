@@ -1,21 +1,9 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Wed Dec 02, 04:50 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Thu Dec 03, 07:06 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
-
-## Wednesday, December 2
-
-- ❓ [[CRDO]] Credo Technology Group Holding Ltd · after close · 2x: CRD, CRDU
-    - Finnhub calendar: 2026-12-02
-    - Yahoo (estimate): 2027-03-03
-- ✅ [[CRM]] Salesforce, Inc. · after close · 2x: CRMG
-    - Finnhub calendar: 2026-12-02
-    - Yahoo (confirmed): 2026-12-02
-- ✅ [[SNOW]] Snowflake Inc. · after close · 2x: SNOU
-    - Finnhub calendar: 2026-12-02
-    - Yahoo (confirmed): 2026-12-02
 
 ## Thursday, December 3
 
@@ -27,7 +15,7 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 
 - ❓ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU
     - Finnhub calendar: 2026-12-07
-    - Yahoo (estimate): 2026-12-08
+    - Yahoo (estimate): 2026-12-07
 
 ## Tuesday, December 8
 
@@ -58,9 +46,3 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[PL]] Planet Labs PBC · time not given · 2x: PLU
     - Finnhub calendar: 2026-12-10
     - Yahoo (confirmed): 2026-12-10
-
-## Wednesday, December 16
-
-- ✅ [[JBL]] Jabil Inc. · time not given · 2x: JBLG — _The bulk calendar said 2026-12-10; Yahoo confirms 2026-12-16._
-    - stock's own lookup: 2026-12-16
-    - Yahoo (confirmed): 2026-12-16
