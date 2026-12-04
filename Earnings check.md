@@ -1,20 +1,17 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Fri Dec 04, 02:29 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Fri Dec 04, 11:28 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
-
-## Monday, December 7
-
-- ❓ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU
-    - Finnhub calendar: 2026-12-07
-    - Yahoo (estimate): 2026-12-07
 
 ## Tuesday, December 8
 
 - ✅ [[AVAV]] AeroVironment, Inc. · after close · 2x: AVXX
     - Finnhub calendar: 2026-12-08
+    - Yahoo (confirmed): 2026-12-08
+- ✅ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU — _The bulk calendar said 2026-12-07; Yahoo confirms 2026-12-08._
+    - stock's own lookup: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
 - ✅ [[LULU]] lululemon athletica inc. · time not given · 2x: LULG — _The bulk calendar said 2026-12-09; Yahoo confirms 2026-12-08._
     - stock's own lookup: 2026-12-08
