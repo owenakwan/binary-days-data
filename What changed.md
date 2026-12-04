@@ -2,6 +2,15 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-04 02:26 AM CT
+
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **Fri Feb 12** · [[BLTE]] · FDA decision (significant)
+    - 📏 $145.53 · MC $6.1B · options ±31% by Mar 19 · volatility 73% · usual day ±2.4% · biggest day +13% / −16%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[FSEA]] · SPAC merger / direct listing lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[NSTS]] · SPAC merger / direct listing lock-up ends
+
 ## 2026-12-03 07:01 AM CT
 
 - 🆕 New: ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on
@@ -175,12 +184,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $1.68 · MC $242M · options ±73% by Dec 18 · volatility 89% · usual day ±4.4% · biggest day +26% / −49%
 - 🆕 New: ✅ **Fri Jan 29** · [[PRAX]] · FDA decision (ulixacaltamide)
     - 📏 $310.90 · MC $7.3B · options ±34% by Jan 15 · volatility 80% · usual day ±2.8% · biggest day +31% / −23%
-
-## 2026-11-19 01:20 AM CT
-
-- 🆕 New: ✅ **Thu Nov 19** · [[PYXS]] · Pyxis Oncology to Host Live Webcast on Updated MICVO Phase 1...
-    - 📏 $1.41 · MC $242M · options ±15% by Nov 20 · volatility 71% · usual day ±4.2% · biggest day +26% / −49%
-- 🆕 New: ✅ **Thu Jan 28** · [[INSM]] · FDA decision (arikayce, macld, pmda)
-    - 📏 $119.80 · MC $23.0B · options ±34% by Feb 19 · volatility 54% · usual day ±2.2% · biggest day +34% / −23%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Nov 30** · [[PYXS]] · Data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.41 · MC $242M · options ±15% by Nov 20 · volatility 71% · usual day ±4.2% · biggest day +26% / −49%

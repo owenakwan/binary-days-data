@@ -1,15 +1,9 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Thu Dec 03, 07:06 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Fri Dec 04, 02:29 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
-
-## Thursday, December 3
-
-- ✅ [[PATH]] UiPath, Inc. · after close · 2x: PATX
-    - Finnhub calendar: 2026-12-03
-    - Yahoo (confirmed): 2026-12-03
 
 ## Monday, December 7
 
@@ -40,9 +34,15 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[CIEN]] Ciena Corporation · before open · 2x: CIEG, CIEX
     - Finnhub calendar: 2026-12-10
     - Yahoo (confirmed): 2026-12-10
-- ✅ [[COST]] Costco Wholesale Corporation · time not given · 2x: COTG
+- ✅ [[COST]] Costco Wholesale Corporation · after close · 2x: COTG
     - Finnhub calendar: 2026-12-10
     - Yahoo (confirmed): 2026-12-10
-- ✅ [[PL]] Planet Labs PBC · time not given · 2x: PLU
+- ✅ [[PL]] Planet Labs PBC · after close · 2x: PLU
     - Finnhub calendar: 2026-12-10
     - Yahoo (confirmed): 2026-12-10
+
+## Monday, December 14
+
+- ✅ [[ORCL]] Oracle Corporation · time not given · 2x: ORAC, ORCU, ORCX
+    - Finnhub calendar: 2026-12-14
+    - Yahoo (confirmed): 2026-12-14
