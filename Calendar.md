@@ -1,6 +1,6 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Dec 05, 01:32 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Nov 30
@@ -8,11 +8,10 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
     - 📏 $0.18 · MC $128M · options ±225% by Dec 18 · volatility 700% · usual day ±6.0% · biggest day +31% / −91%
 - ✅ **now–Dec 10** · [[BHVN]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
     - 📏 $14.42 · MC $1.6B · options ±16% by Dec 18 · volatility 78% · usual day ±3.9% · biggest day +25% / −15%
+- 📐 **Sat Dec 5** · [[FRTT]] · SPAC merger / direct listing lock-up ends
 - 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
     - 📏 $10.53 · MC $69M · options ±65% by Jan 15 · volatility 114% · usual day ±4.7% · biggest day +46% / −80%
-- 📐 **Fri Dec 4** · [[STOK]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 5 submission: Stoke Therapeutics aligns with FDA on zorevunersen NDA  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $36.59 · MC $1.7B · options ±15% by Dec 18 · volatility 62% · usual day ±2.8% · biggest day +17% / −11%
-- 📐 **Sat Dec 5** · [[FRTT]] · SPAC merger / direct listing lock-up ends
+- 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sat Dec 5** · [[NHIV]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sun Dec 6** · [[AIBZ]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sun Dec 6** · [[ELOX]] · IPO lock-up ends
@@ -25,7 +24,7 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Tue Dec 8** · [[FRBT]] · IPO lock-up ends
 - ✅ **Tue Dec 8** · [[OCS]] · Oculis to Host In-Person and Virtual R&D Day: Advancing a Differentiated Late-Stage Development Pipeline
     - 📏 $9.04 · MC $443M · volatility 65% · usual day ±3.1% · biggest day +11% / −36%
-- ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on Simufilam as a Potential Novel Treatment for TSC-Related Epilepsy on December 9, 2026
+- ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on
     - 📏 $0.96 · MC $33M · volatility 127% · usual day ±5.9% · biggest day +39% / −24%
 - 📐 **Wed Dec 9** · [[SPCX]] · IPO lock-up ends
 - ✅ **Thu Dec 10** · [[CDIO]] · Cardio Diagnostics to Unveil Non-Obstructive Coronary Artery Disease Data, FDA Breakthrough Device Designation Strategy, and India Launch Up
@@ -64,6 +63,7 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Wed Dec 23** · [[SIND]] · IPO lock-up ends
 - 📐 **Wed Dec 23** · [[USDE]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $289.55 · MC $481.4B · options ±6% by Dec 31 · volatility 23% · usual day ±1.0% · biggest day +6% / −5%
 - ✅ **Sun Dec 27** · [[PRAX]] · FDA decision (relutrigine, scn2a, scn8a)
     - 📏 $392.43 · MC $7.3B · options ±27% by Jan 15 · volatility 83% · usual day ±3.2% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
@@ -99,7 +99,6 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Wed Jan 13** · [[HUBCZ]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Jan 13** · [[SHOT]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Jan 13** · [[SUNC]] · SPAC merger / direct listing lock-up ends
-- 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Jan 13** · [[VSEE]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sat Jan 16** · [[IDYA]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 17 submission: Ideaya Biosciences: Staying Bullish On Darovasertib ND — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 
@@ -122,7 +121,7 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
     - 📏 $33.04 · MC $1.8B · options ±35% by Feb 19 · volatility 81% · usual day ±2.6% · biggest day +19% / −23%
 - ✅ **Tue Feb 2** · [[GILD]] · FDA decision
     - 📏 $174.92 · MC $178.8B · options ±6% by Dec 24 · volatility 30% · usual day ±1.3% · biggest day +6% / −4%
-- ✅ **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib)
+- 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
     - 📏 $90.75 · MC $14.5B · options ±16% by Feb 19 · volatility 46% · usual day ±1.9% · biggest day +15% / −15%
 
 ## Week of Feb 8
@@ -134,7 +133,7 @@ Updated Fri Dec 04, 06:10 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 The company gave a window, not a day. Sorted by when the window closes.
 
 - 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
-    - 📏 $9.12 · options ±38% by Feb 19 · volatility 82% · usual day ±3.5% · biggest day +25% / −12%
+    - 📏 $9.12 · volatility 82% · usual day ±3.5% · biggest day +25% / −12%
 - 📐 **now–Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
     - 📏 $15.30 · MC $909M · options ±25% by Jan 15 · volatility 77% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **Dec 8–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
@@ -282,7 +281,7 @@ The company gave a window, not a day. Sorted by when the window closes.
 - ✅ **now–Dec 31** · [[XNCR]] · Data expected by year end — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[ZNTL]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[ZURA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- ❓ **now–Jan 3** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 4** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 13–Jan 7** · [[CLNN]] · FDA acceptance expected Dec 13–Jan 7, 2027 (submitted Oct 19) — _A window the company gave, not an exact day._
 - 📐 **Dec 15–Jan 9** · [[SUPN]] · FDA acceptance expected Dec 15–Jan 9, 2027 (submitted Oct 21) — _A window the company gave, not an exact day._
 - 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
@@ -358,7 +357,6 @@ The company gave a window, not a day. Sorted by when the window closes.
 - ✅ **Jan 1–Mar 31** · [[SNDX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[SPRY]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[STOK]] · Rolling NDA filing (Ph3 data guided Q3 2027)
-    - 📏 $36.59 · MC $1.7B · options ±15% by Dec 18 · volatility 62% · usual day ±2.8% · biggest day +17% / −11%
 - ✅ **Jan 1–Mar 31** · [[TCRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[TECX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[TRAX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._

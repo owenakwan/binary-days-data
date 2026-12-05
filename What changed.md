@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-05 01:32 AM CT
+
+- 🆕 New: 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
+- 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
+    - 📏 $90.75 · MC $14.5B · options ±16% by Feb 19 · volatility 46% · usual day ±1.9% · biggest day +15% / −15%
+- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
+
 ## 2026-12-04 02:26 AM CT
 
 - 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
@@ -169,18 +176,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $1.60 · MC $5M · volatility 58% · usual day ±2.6% · biggest day +79% / −39%
 - 🆕 New: ✅ **Sat Jan 30** · [[PHAR]] · FDA decision
     - 📏 $11.54 · MC $619M · volatility 59% · usual day ±2.5% · biggest day +11% / −27%
-
-## 2026-11-20 08:47 PM CT
-
-- 📆 Date moved Jan 8 → 📐 **Fri Jan 15** · [[LRMR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 16 submission: Larimar Therapeutics Announces Completion of BLA Submi — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-
-## 2026-11-20 03:34 PM CT
-
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[TPST]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-20 07:37 AM CT
-
-- 🆕 New: ✅ **now–Nov 30** · [[PYXS]] · Data expected November 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.68 · MC $242M · options ±73% by Dec 18 · volatility 89% · usual day ±4.4% · biggest day +26% / −49%
-- 🆕 New: ✅ **Fri Jan 29** · [[PRAX]] · FDA decision (ulixacaltamide)
-    - 📏 $310.90 · MC $7.3B · options ±34% by Jan 15 · volatility 80% · usual day ±2.8% · biggest day +31% / −23%
