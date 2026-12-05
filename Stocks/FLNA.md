@@ -8,9 +8,9 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=FLNA)
 
-- ✅ **Wed Dec 9** · FLNA · Filana Therapeutics to Host Virtual Investor Event on
+- ✅ **Wed Dec 9** · FLNA · Filana Therapeutics to Host Virtual Investor Event on Simufilam as a Potential Novel Treatment for TSC-Related Epilepsy on December 9, 2026
     - 📏 $0.96 · MC $33M · volatility 127% · usual day ±5.9% · biggest day +39% / −24%
-    - Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNWktRNjJBeWdrMkJYWU9tSmY4RFZXUFN0Z3Baa2RFZlM1aTJVM0w0VFp2MzlqYlNlOG5DYmFfLXZ5QlJIak1kZzF1bHhycktwMVFabnFiN3FsNXlaSURTeUtSVjdXUHhxZ3VCTmpLMGRMWWVXb2VJNmpSTVdRTTV3dzA4S2s0QmYtM203enZ4cWFISTFvMDFfMzR4NkRyLUVmZFR6czMyMHh4R0FVeUVoYXN5T0k3TEU3c2o3RnN1eEZBbFBPRl9kNUs5TEZVc3BVZkdvOGE5aE5xSDNMbXRvQzVvenpfZzY1Tm5GLVhqclpvS2VfeXRRMloxRFltNkJNOHRSaV93akxuYUozel9rVG9VUjNnODUwMlZ4V2xrcWZTcDBQZUxiU0FzdEY2eXlEZ2V2S2RacG8?oc=5) — "Filana Therapeutics to Host Virtual Investor Event on"
+    - Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUFfYkxuOV95U043V2JIaml4UElwUHlEeklBSjBQOUwtSmw0bklSRVVMQTFPdUZyN3FmQ09uUnZYZHRYNHBWdTRLR0ZtRlFUSzM3U0lVamlfSlZzS2xWenRGdzZfSGthU24zNzY4VnhsdWpVUXR1UzNvMDNPei1OQnN6dXBHZEhRRm5GWGtqY3FkYUNI?oc=5) — "Filana Therapeutics to Host Virtual Investor Event on Simufilam as a Potential Novel Treatment for TSC-Related Epilepsy on December 9, 2026"
 
 ## My notes
 
