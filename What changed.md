@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-06 07:11 AM CT
+
+- 🆕 New: 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Wed Jan 20** · [[SCTX]] · IPO lock-up ends
+
 ## 2026-12-05 01:32 AM CT
 
 - 🆕 New: 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
@@ -164,15 +169,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Wed Jan 6** · [[SKHY]] · IPO lock-up ends
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
     - 📏 $10.72 · MC $69M · options ±64% by Jan 15 · volatility 84% · usual day ±4.0% · biggest day +46% / −80%
-
-## 2026-11-21 08:59 PM CT
-
-- 🆕 New: ✅ **Tue Dec 1** · [[NUWE]] · Nuwellis to Host Webinar Discussing ULTRA-Peds Registry Results and Aquadex Performance in Critically Ill Pediatric Patients
-    - 📏 $3.41 · MC $2M · volatility 846% · usual day ±32.3% · biggest day +1591% / −61%
-
-## 2026-11-21 04:56 AM CT
-
-- 🆕 New: ✅ **Thu Dec 10** · [[CDIO]] · Cardio Diagnostics to Unveil Non-Obstructive Coronary Artery Disease Data, FDA Breakthrough Device Designation Strategy, and India Launch Up
-    - 📏 $1.60 · MC $5M · volatility 58% · usual day ±2.6% · biggest day +79% / −39%
-- 🆕 New: ✅ **Sat Jan 30** · [[PHAR]] · FDA decision
-    - 📏 $11.54 · MC $619M · volatility 59% · usual day ±2.5% · biggest day +11% / −27%

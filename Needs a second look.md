@@ -1,6 +1,6 @@
 # Needs a second look
 
-Updated Sat Dec 05, 09:49 PM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
+Updated Sun Dec 06, 07:11 AM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
 
 
 ## 🔧 Corrected (sheet was wrong) (1)
@@ -10,5 +10,5 @@ Updated Sat Dec 05, 09:49 PM CT. Dates where sources disagree, only one source s
 ## ❓ One source only (4)
 - ❓ **now–Dec 31** · [[ROIV]] · Phase 3 topline — _Only on your sheet; not in the company's filings._
 - ❓ **now–Dec 31** · [[CYBN]] · Phase 3 APPROACH topline — _Only on your sheet; not in the company's filings._
-- ❓ **now–Jan 4** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 5** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - ❓ **now–Dec 31** · [[IMMX]] · NEXICART-2 cohort expansion readouts — _Only on your sheet; not in the company's filings._

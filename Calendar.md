@@ -1,20 +1,17 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Sat Dec 05, 09:49 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 06, 07:11 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Nov 30
 - ✅ **now–Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
     - 📏 $0.18 · MC $128M · options ±225% by Dec 18 · volatility 700% · usual day ±6.0% · biggest day +31% / −91%
+- 📐 **Sun Dec 6** · [[AIBZ]] · SPAC merger / direct listing lock-up ends
 - ✅ **now–Dec 10** · [[BHVN]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
     - 📏 $14.42 · MC $1.6B · options ±16% by Dec 18 · volatility 78% · usual day ±3.9% · biggest day +25% / −15%
-- 📐 **Sat Dec 5** · [[FRTT]] · SPAC merger / direct listing lock-up ends
+- 📐 **Sun Dec 6** · [[ELOX]] · IPO lock-up ends
 - 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
     - 📏 $10.53 · MC $69M · options ±65% by Jan 15 · volatility 114% · usual day ±4.7% · biggest day +46% / −80%
-- 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
-- 📐 **Sat Dec 5** · [[NHIV]] · SPAC merger / direct listing lock-up ends
-- 📐 **Sun Dec 6** · [[AIBZ]] · SPAC merger / direct listing lock-up ends
-- 📐 **Sun Dec 6** · [[ELOX]] · IPO lock-up ends
 - 📐 **Sun Dec 6** · [[WHK]] · IPO lock-up ends
 
 ## Week of Dec 7
@@ -103,6 +100,8 @@ Updated Sat Dec 05, 09:49 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Sat Jan 16** · [[IDYA]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 17 submission: Ideaya Biosciences: Staying Bullish On Darovasertib ND — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 
 ## Week of Jan 18
+- 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
+- 📐 **Wed Jan 20** · [[SCTX]] · IPO lock-up ends
 - ✅ **Thu Jan 21** · [[DYN]] · FDA decision
     - 📏 $18.57 · MC $3.4B · options ±66% by Mar 19 · volatility 56% · usual day ±2.8% · biggest day +19% / −17%
 - 📐 **Fri Jan 22** · [[ENLV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 23 submission: Enlivex to Align with FDA on Allocetra™ Clinical Path  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -281,7 +280,7 @@ The company gave a window, not a day. Sorted by when the window closes.
 - ✅ **now–Dec 31** · [[XNCR]] · Data expected by year end — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[ZNTL]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[ZURA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- ❓ **now–Jan 4** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 5** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 13–Jan 7** · [[CLNN]] · FDA acceptance expected Dec 13–Jan 7, 2027 (submitted Oct 19) — _A window the company gave, not an exact day._
 - 📐 **Dec 15–Jan 9** · [[SUPN]] · FDA acceptance expected Dec 15–Jan 9, 2027 (submitted Oct 21) — _A window the company gave, not an exact day._
 - 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
@@ -374,7 +373,6 @@ The company gave a window, not a day. Sorted by when the window closes.
 
 ## Drug-company earnings
 
-- ❓ **Sat Dec 5** · [[ALP]] · Earnings
 - ❓ **Mon Dec 7** · [[ALZN]] · Earnings
 - ❓ **Wed Dec 9** · [[ANEB]] · Earnings
 - ❓ **Wed Dec 9** · [[HLSQ]] · Earnings

@@ -1,19 +1,19 @@
-# Today · Saturday, December 5
+# Today · Sunday, December 6
 
-Updated Sat Dec 05, 09:49 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 06, 07:11 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
-
-- 📐 **Sat Dec 5** · [[FRTT]] · SPAC merger / direct listing lock-up ends
-- 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
-- 📐 **Sat Dec 5** · [[NHIV]] · SPAC merger / direct listing lock-up ends
-- 📊 Earnings: [[ALP]]
-
-## Tomorrow · Sun Dec 6
 
 - 📐 **Sun Dec 6** · [[AIBZ]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sun Dec 6** · [[ELOX]] · IPO lock-up ends
 - 📐 **Sun Dec 6** · [[WHK]] · IPO lock-up ends
+
+## Tomorrow · Mon Dec 7
+
+- 📐 **Mon Dec 7** · [[ENRD]] · SPAC merger / direct listing lock-up ends
+- 📐 **Mon Dec 7** · [[EROC]] · IPO lock-up ends
+- 📐 **Mon Dec 7** · [[PBLS]] · IPO lock-up ends
+- 📊 Earnings: [[ALZN]]
 
 ## Windows closing within a week (could land any day)
 
