@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Sun Dec 06, 03:19 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Sun Dec 06, 08:52 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -55,4 +55,4 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅✅ [[FCEL]] FuelCell Energy, Inc. · time not given · 2x: FCEX — _The bulk calendar said 2026-12-16; Yahoo confirms 2026-12-17._
     - stock's own lookup: 2026-12-17
     - Yahoo (confirmed): 2026-12-17
-    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finance.yahoo.com/energy/articles/fuelcell-energy-release-fourth-quarter-123000366.html?.tsrc=rss)
+    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finnhub.io/api/news?id=4c97ec958d31bed2f5f08446b33711edf89c0c6619eb8b29c630e176cb8eb98e)
