@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-07 08:59 PM CT
+
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[DNLI]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-06 07:11 AM CT
 
 - 🆕 New: 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
@@ -157,15 +161,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $39.29 · MC $2.1B · volatility 80% · usual day ±3.4% · biggest day +17% / −25%
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[AUTL]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ENTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-22 05:49 PM CT
-
-- 🆕 New: ✅ **Mon Nov 23** · [[IVVD]] · Invivyd to Host Conference Call to Announce Results from Interim Analysis of Phase 3 DECLARATION Clinical Trial on November 23, 2026
-    - 📏 $0.41 · MC $158M · options ±38% by Dec 18 · volatility 81% · usual day ±4.9% · biggest day +35% / −21%
-
-## 2026-11-22 05:06 AM CT
-
-- 🆕 New: 📐 **Wed Jan 6** · [[DBHL]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 6** · [[SKHY]] · IPO lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
-    - 📏 $10.72 · MC $69M · options ±64% by Jan 15 · volatility 84% · usual day ±4.0% · biggest day +46% / −80%
