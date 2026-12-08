@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Mon Dec 07, 09:02 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Tue Dec 08, 08:18 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -10,8 +10,8 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅ [[AVAV]] AeroVironment, Inc. · after close · 2x: AVXX
     - Finnhub calendar: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
-- ✅ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU — _The bulk calendar said 2026-12-07; Yahoo confirms 2026-12-08._
-    - stock's own lookup: 2026-12-08
+- ✅ [[GME]] GameStop Corp. · time not given · 2x: GMEC, GMEU
+    - Finnhub calendar: 2026-12-08
     - Yahoo (confirmed): 2026-12-08
 - ✅ [[LULU]] lululemon athletica inc. · time not given · 2x: LULG — _The bulk calendar said 2026-12-09; Yahoo confirms 2026-12-08._
     - stock's own lookup: 2026-12-08
@@ -62,4 +62,4 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅✅ [[FCEL]] FuelCell Energy, Inc. · time not given · 2x: FCEX — _The bulk calendar said 2026-12-16; Yahoo confirms 2026-12-17._
     - stock's own lookup: 2026-12-17
     - Yahoo (confirmed): 2026-12-17
-    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finance.yahoo.com/energy/articles/fuelcell-energy-release-fourth-quarter-123000366.html?.tsrc=rss)
+    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finnhub.io/api/news?id=4c97ec958d31bed2f5f08446b33711edf89c0c6619eb8b29c630e176cb8eb98e)

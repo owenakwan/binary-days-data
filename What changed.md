@@ -2,6 +2,15 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-08 08:13 AM CT
+
+- 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-11-05) says Dec 30, 2026._
+    - 📏 $38.47 · MC $7.0B · options ±18% by Jan 15 · volatility 79% · usual day ±2.8% · biggest day +17% / −8%
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[JSPR]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[JSPR]] · Initial data expected by year-end 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.34 · MC $446M · options ±36% by Jan 15 · volatility 76% · usual day ±3.4% · biggest day +29% / −87%
+
 ## 2026-12-07 08:59 PM CT
 
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[DNLI]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
@@ -131,33 +140,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[DMAC]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
     - 📏 $9.76 · options ±75% by Feb 19 · volatility 70% · usual day ±3.3% · biggest day +25% / −12%
-
-## 2026-11-23 10:22 PM CT
-
-- 🆕 New: ✅ **Mon Nov 23** · [[KYMR]] · Kymera Therapeutics to Report BROADEN2 Phase 2b Results for KT-621 in Atopic Dermatitis on November 23, 2026
-    - 📏 $150.37 · MC $9.0B · options ±13% by Dec 18 · volatility 92% · usual day ±2.5% · biggest day +42% / −9%
-- 📆 Date moved Jan 15 → 📐 **Sat Jan 9** · [[LRMR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 10 submission: Larimar Therapeutics completes rolling BLA submission  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- 🆕 New: 📐 **Fri Jan 22** · [[ENLV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 23 submission: Enlivex to Align with FDA on Allocetra™ Clinical Path  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[KYMR]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $150.37 · MC $9.0B · options ±13% by Dec 18 · volatility 92% · usual day ±2.5% · biggest day +42% / −9%
-
-## 2026-11-23 01:14 PM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[CLYD]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[KYMR]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[IVVD]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.51 · MC $158M · options ±34% by Dec 18 · volatility 103% · usual day ±5.2% · biggest day +35% / −21%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[DWTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[KYMR]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-23 01:02 AM CT
-
-- 🆕 New: 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
-    - 📏 $10.72 · MC $69M · options ±64% by Jan 15 · volatility 84% · usual day ±4.0% · biggest day +46% / −80%
-- 🆕 New: ✅ **Mon Feb 1** · [[AGIO]] · FDA decision
-    - 📏 $27.60 · MC $1.8B · options ±41% by Feb 19 · volatility 86% · usual day ±2.6% · biggest day +19% / −23%
-- 🆕 New: ✅ **Feb 1–Feb 28** · [[ALNY]] · Data expected February 2027 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Feb 1–Feb 28** · [[COAG]] · Data expected February 2027 — _A window the company gave, not an exact day._
-    - 📏 $39.29 · MC $2.1B · volatility 80% · usual day ±3.4% · biggest day +17% / −25%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[AUTL]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ENTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
