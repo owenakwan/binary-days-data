@@ -1,15 +1,9 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Tue Dec 08, 06:50 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Wed Dec 09, 06:42 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
-
-## Tuesday, December 8
-
-- ❓ [[AVAV]] AeroVironment, Inc. · after close · 2x: AVXX
-    - Finnhub calendar: 2026-12-08
-    - Yahoo (estimate): 2027-03-08
 
 ## Wednesday, December 9
 

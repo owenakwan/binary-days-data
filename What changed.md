@@ -2,6 +2,15 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-09 06:37 AM CT
+
+- 🆕 New: 📐 **Wed Jan 13** · [[RITR]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sat Jan 23** · [[IPVV]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sat Jan 23** · [[LTGR]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sat Jan 23** · [[OBX]] · SPAC merger / direct listing lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $48.99 · MC $2.8B · options ±42% by Dec 18 · volatility 85% · usual day ±3.5% · biggest day +20% / −16%
+
 ## 2026-12-08 06:46 PM CT
 
 - 🆕 New: ✅ **Wed Dec 9** · [[MBX]] · MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9
@@ -133,17 +142,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: ✅ **Wed Dec 2** · [[HELP]] · Helus Pharma to Host Clinical Perspectives Discussion on APPROACH Topline Results with Key Opinion Leaders
     - 📏 $7.67 · options ±24% by Dec 18 · volatility 108% · usual day ±4.4% · biggest day +22% / −34%
 - 🆕 New: 📐 **Sat Jan 9** · [[RACD]] · IPO lock-up ends
-
-## 2026-11-24 06:12 PM CT
-
-- 🆕 New: 📐 **Sat Jan 23** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 24 submission: Abivax Announces Additional Investor Fireside Chat as  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Sat Nov 28** · [[PYPD]] · FDA decision (corporate, financial, november, polypid)
-
-## 2026-11-24 09:21 AM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[KYMR]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-- 📆 Date moved Dec 23 → ✅ **Tue Feb 2** · [[GILD]] · FDA decision
-    - 📏 $176.53 · MC $178.8B · options ±8% by Dec 24 · volatility 32% · usual day ±1.4% · biggest day +6% / −4%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[DMAC]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $9.76 · options ±75% by Feb 19 · volatility 70% · usual day ±3.3% · biggest day +25% / −12%
