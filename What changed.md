@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-08 06:46 PM CT
+
+- 🆕 New: ✅ **Wed Dec 9** · [[MBX]] · MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9
+    - 📏 $48.99 · MC $2.8B · options ±25% by Dec 18 · volatility 85% · usual day ±3.5% · biggest day +20% / −16%
+- 🆕 New: ✅ **Tue Dec 15** · [[NBIX]] · Neurocrine Biosciences to Host R&D Day on December 15
+    - 📏 $163.65 · MC $14.4B · options ±5% by Dec 18 · volatility 53% · usual day ±1.9% · biggest day +13% / −10%
+
 ## 2026-12-08 08:13 AM CT
 
 - 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-11-05) says Dec 30, 2026._
