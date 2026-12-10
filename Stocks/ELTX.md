@@ -9,6 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ELTX)
 
 - ✅ **now–Dec 31** · ELTX · Data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $0.92 · MC $43M · volatility 101% · usual day ±4.2% · biggest day +71% / −73%
     - Source: [ELTX SEC 8-K (2026-08-13)](https://www.sec.gov/Archives/edgar/data/1601485/000160148526000055/eltx2q26pr.htm) — "Initiation of the Phase 1 combination trial for ELI-002 7P in combination with a RAS small molecule inhibitor with or without an anti-PD-1 inhibitor in metastatic mKRAS pancreatic cancer anticipated in Q4 2026 Second Qua"
 
 ## My notes

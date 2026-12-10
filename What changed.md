@@ -2,6 +2,34 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-10 12:57 PM CT
+
+- 🆕 New: ✅ **Thu Dec 10** · [[ARTL]] · Artelo Biosciences to Present New Data Showing ART27.13 Combined with Semaglutide Doubled Weight Loss and Produced the Largest Improvements 
+    - 📏 $1.68 · MC $1M · volatility 112% · usual day ±6.2% · biggest day +230% / −34%
+- 🆕 New: ✅ **now–Dec 31** · [[CRVO]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $1.93 · MC $35M · volatility 169% · usual day ±5.7% · biggest day +82% / −22%
+- 🆕 New: ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $85.35 · MC $2.8B · options ±16% by Jan 15 · volatility 167% · usual day ±4.6% · biggest day +64% / −16%
+- 🆕 New: ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.10 · MC $446M · options ±37% by Jan 15 · volatility 75% · usual day ±3.4% · biggest day +29% / −87%
+- 🆕 New: 📐 **Mon Dec 28** · [[RFL]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 29 submission: Rafael Holdings Announces Submission of New Drug Appli — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $0.76 · MC $48M · options ±161% by Feb 19 · volatility 75% · usual day ±4.0% · biggest day +19% / −35%
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[CRVO]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $1.93 · MC $35M · volatility 169% · usual day ±5.7% · biggest day +82% / −22%
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[NMRA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $0.30 · MC $69M · volatility 157% · usual day ±6.8% · biggest day +70% / −49%
+- 🆕 New: 📐 **Sun Jan 10** · [[LDXC]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sun Jan 24** · [[IOND]] · IPO lock-up ends
+- 🆕 New: 📐 **Sun Jan 24** · [[MSOL]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sun Jan 24** · [[MSSE]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Mon Feb 8** · [[MNPR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Monopar Therapeutics Announces Completion of Rolling N — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[CRVO]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $1.93 · MC $35M · volatility 169% · usual day ±5.7% · biggest day +82% / −22%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[VYGR]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[CRVO]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $1.93 · MC $35M · volatility 169% · usual day ±5.7% · biggest day +82% / −22%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[VYGR]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-09 09:37 PM CT
 
 - 🆕 New: ✅ **now–Dec 31** · [[ALZN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
@@ -142,13 +170,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[CYCN]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[AKTS]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[NMRA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-11-25 08:03 PM CT
-
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Nov 30** · [[DARE]] · Initial data expected this month — _A window the company gave, not an exact day._
-
-## 2026-11-25 02:00 AM CT
-
-- 🆕 New: ✅ **Wed Dec 2** · [[HELP]] · Helus Pharma to Host Clinical Perspectives Discussion on APPROACH Topline Results with Key Opinion Leaders
-    - 📏 $7.67 · options ±24% by Dec 18 · volatility 108% · usual day ±4.4% · biggest day +22% / −34%
-- 🆕 New: 📐 **Sat Jan 9** · [[RACD]] · IPO lock-up ends

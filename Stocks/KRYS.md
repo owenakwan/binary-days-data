@@ -9,6 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=KRYS)
 
 - ✅ **now–Dec 31** · KRYS · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+    - 📏 $353.23 · MC $9.8B · options ±11% by Jan 15 · volatility 50% · usual day ±1.8% · biggest day +8% / −11%
     - Source: [KRYS SEC 8-K (2026-08-03)](https://www.sec.gov/Archives/edgar/data/1711279/000171127926000058/a2q26-ex991xpressrelease.htm) — "Ophthalmology KB803 for the treatment and prevention of corneal abrasions in DEB patients The Company’s registrational, intra-patient, double-blind, de-centralized, placebo-controlled study (IOLITE) with crossover design"
 
 ## My notes

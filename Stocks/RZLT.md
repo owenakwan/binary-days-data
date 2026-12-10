@@ -8,9 +8,9 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=RZLT)
 
-- ✅ **Wed Dec 9** · RZLT · Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism
-    - 📏 $4.32 · MC $446M · options ±23% by Dec 18 · volatility 74% · usual day ±3.4% · biggest day +29% / −87%
-    - Source: [The Manila Times](https://news.google.com/rss/articles/CBMilgJBVV95cUxPV0tIbTZER3F3RmpMcmdXV1M3c1V5bzE2SnJvVHVRTTJsMHlJc3dWTEFJUG8wSEYwdzZRY3VIWXdfekUzTTJ1aDRlNWdqXzNUWlpGTUktT3NPVG5fdDdIRXFPbk1BbmxGTHZtNUotUWsyUXJNVWNTVVViUlJBTzgyR0xkT2oyN2x5UnNuZ3ZtMmY3LWxHaS1EWG10MjJWUWxidDUzSDdiV2l1NjVCa3BFSEM1dWYtZ3dBSWZnMG91YzRNV1l0QjlKOUxZZjEtSF9ISjFCTTJZYTJDd1NNOWt1cVhfUGM2Sk1lVEUzUlpDNHExRC0zbjh4RWxJT0w4dHVtNmhuMXhXRlZiZjVpZHRfeXg5YUQtUdIBmwJBVV95cUxNUjQ5MWQ5cWd6T0JXSGtaaTc4YWFWYzZOeUtGcGVtbzJiVXBveU9pTjE1YVlleFBxemptOENfQ2lfUjNvaVN2S1lsVkgwMTlheGd3em80N25NNjhQcjBFcHcyTTBUYVlvVjBnVmNxZUtHMVdFLTZtb3BSaTdvaElmQ1NsdkVWeGFWUUFaS0NuNDYxelNXSGwwRi11eWxmOU5UQVN5T0JqMG1CdlFNUTFtRTB1Zlk3T3ZnVTY1NURjZWhTcVNEYVdlbUhqb09jdjYtZTJaSXRpN0YxSHlJX2xjaERrVEdUaEZlMEJqRWhzWVk0QVgwSDBERUF6anVoc1BnaFBqb3VhS1pQcVBhVHpvemJULVRJTlViTV9r?oc=5) — "Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism"
+- ✅ **now–Dec 24** · RZLT · Data expected mid December 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.10 · MC $446M · options ±37% by Jan 15 · volatility 75% · usual day ±3.4% · biggest day +29% / −87%
+    - Source: [RZLT SEC 8-K (2026-11-24)](https://www.sec.gov/Archives/edgar/data/1509261/000110465926131220/tm2630524d1_ex99-1.htm) — "Results for the completed study, including statistical analysis of the primary endpoint, are expected by mid-December 2026"
 
 ## My notes
 
