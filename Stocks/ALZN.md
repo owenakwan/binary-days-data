@@ -8,8 +8,8 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ALZN)
 
-- ✅ **now–Dec 31** · ALZN · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - Source: [ALZN SEC 10-Q (2026-09-10)](https://www.sec.gov/Archives/edgar/data/1677077/000121465926011572/alz9226210q.htm) — "Full pharmacokinetic and pharmacodynamic results are expected in the fourth quarter of 2026. 19 In March 2026, we announced the initiation of the Phase II Clinical Trial of AL001 “Lithium in Brain” Study in Patients with"
+- ✅ **now–Dec 31** · ALZN · Data expected Q4 2026 — _A window the company gave, not an exact day._
+    - Source: [ALZN SEC 10-Q (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzn12426210q.htm) — "Full pharmacokinetic and pharmacodynamic results are expected in the fourth quarter of 2026. 22 In March 2026, we initiated a Phase II clinical trial relating to BD (the “BD Clinical Trial”)."
 
 ## My notes
 

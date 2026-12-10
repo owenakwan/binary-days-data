@@ -2,6 +2,16 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-09 09:37 PM CT
+
+- 🆕 New: ✅ **now–Dec 31** · [[ALZN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- 🆕 New: ✅ **Wed Dec 9** · [[RZLT]] · Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism
+    - 📏 $4.32 · MC $446M · options ±23% by Dec 18 · volatility 74% · usual day ±3.4% · biggest day +29% / −87%
+- 🆕 New: 📐 **Feb 2–Feb 27** · [[ALMS]] · FDA acceptance expected Feb 2–Feb 27, 2027 (submitted Dec 9) — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ALZN]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.32 · MC $446M · options ±23% by Dec 18 · volatility 74% · usual day ±3.4% · biggest day +29% / −87%
+
 ## 2026-12-09 06:37 AM CT
 
 - 🆕 New: 📐 **Wed Jan 13** · [[RITR]] · SPAC merger / direct listing lock-up ends

@@ -1,21 +1,19 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Wed Dec 09, 06:42 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Wed Dec 09, 09:40 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
 
 ## Wednesday, December 9
 
-- ✅ [[ADBE]] Adobe Inc. · after close · 2x: ADBG, ADBU
+- ❓ [[ADBE]] Adobe Inc. · after close · 2x: ADBG, ADBU
     - Finnhub calendar: 2026-12-09
-    - Yahoo (confirmed): 2026-12-09
-- ✅ [[AVGO]] Broadcom Inc. · after close · 2x: AVGC, AVGG, AVGU
+- ❓ [[AVGO]] Broadcom Inc. · after close · 2x: AVGC, AVGG, AVGU
     - Finnhub calendar: 2026-12-09
-    - Yahoo (confirmed): 2026-12-09
 - ❓ [[LULU]] lululemon athletica inc. · after close · 2x: LULG
     - Finnhub calendar: 2026-12-09
-    - Yahoo (estimate): 2026-12-09
+    - Yahoo (estimate): 2027-03-16
 
 ## Thursday, December 10
 
@@ -37,7 +35,7 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 
 ## Wednesday, December 16
 
-- ✅ [[JBL]] Jabil Inc. · time not given · 2x: JBLG
+- ✅ [[JBL]] Jabil Inc. · before open · 2x: JBLG
     - Finnhub calendar: 2026-12-16
     - Yahoo (confirmed): 2026-12-16
 
