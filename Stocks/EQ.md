@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=EQ)
 
 - ✅ **now–Dec 31** · EQ · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.09 · MC $88M · options ±126% by Jan 15 · volatility 92% · usual day ±4.4% · biggest day +25% / −18%
+    - 📏 $1.07 · MC $88M · options ±129% by Jan 15 · volatility 93% · usual day ±4.4% · biggest day +22% / −18%
     - Source: [EQ SEC 8-K (2026-08-13)](https://www.sec.gov/Archives/edgar/data/1746466/000119312526349182/eq-ex99_1.htm) — "We expect to initiate this study in the fourth quarter of 2026 and report topline data approximately six months thereafter."
 
 ## My notes

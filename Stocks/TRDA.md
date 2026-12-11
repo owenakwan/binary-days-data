@@ -9,10 +9,10 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=TRDA)
 
 - ✅ **now–Dec 31** · TRDA · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.96 · MC $177M · volatility 126% · usual day ±5.4% · biggest day +17% / −57%
+    - 📏 $4.66 · MC $177M · volatility 129% · usual day ±5.5% · biggest day +17% / −57%
     - Source: [TRDA SEC 10-Q (2026-11-05)](https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm) — "In addition to the ELEVATE-45-201 Cohort 1 results included in this Quarterly Report, we anticipate additional ELEVATE-44-201 Cohort 1 open-label data by the end of 2026."
 - ✅ **Jan 1–Mar 31** · TRDA · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $4.96 · MC $177M · volatility 126% · usual day ±5.4% · biggest day +17% / −57%
+    - 📏 $4.66 · MC $177M · volatility 129% · usual day ±5.5% · biggest day +17% / −57%
     - Source: [TRDA SEC 10-Q (2026-11-05)](https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm) — "We anticipate topline data from Cohort 2 of our ELEVATE-44-201 multiple ascending dose ("MAD") trial in the first quarter of 2027 and to report our Cohort 2 ELEVATE-45-201 MAD data in the first half of 2027."
 
 ## My notes

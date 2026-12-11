@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-11 03:46 AM CT
+
+- 🆕 New: 📐 **Mon Jan 25** · [[IMC]] · IPO lock-up ends
+- 🆕 New: 📐 **Mon Feb 8** · [[ANNX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon, Inc. (ANNX) Targets U.S. BLA Submission in Q1 — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $2.60 · MC $646M · options ±95% by Jan 15 · volatility 128% · usual day ±3.8% · biggest day +18% / −31%
+
 ## 2026-12-10 12:57 PM CT
 
 - 🆕 New: ✅ **Thu Dec 10** · [[ARTL]] · Artelo Biosciences to Present New Data Showing ART27.13 Combined with Semaglutide Doubled Weight Loss and Produced the Largest Improvements 
@@ -160,13 +166,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 
 - 🆕 New: ✅ **Mon Nov 30** · [[SLGL]] · Sol-Gel Technologies to Host Conference Call on November 30 to Discuss Top-Line Phase 3 Results for SGT-610 in Gorlin Syndrome
     - 📏 $54.78 · MC $223M · volatility 55% · usual day ±2.7% · biggest day +21% / −13%
-
-## 2026-11-26 04:47 AM CT
-
-- 🆕 New: 📐 **Sun Jan 10** · [[APTN]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Sun Jan 10** · [[OYCG]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: ✅ **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib)
-    - 📏 $89.79 · MC $14.5B · options ±10% by Dec 18 · volatility 44% · usual day ±1.8% · biggest day +15% / −15%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[CYCN]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[AKTS]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[NMRA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._

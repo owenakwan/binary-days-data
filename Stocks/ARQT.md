@@ -9,10 +9,10 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ARQT)
 
 - ✅ **now–Dec 31** · ARQT · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $29.70 · MC $3.2B · options ±16% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
+    - 📏 $29.50 · MC $3.2B · options ±19% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
     - Source: [ARQT SEC 8-K (2026-11-04)](https://www.sec.gov/Archives/edgar/data/1787306/000178730626000056/pressreleaseex991q32026.htm) — "• The Company remains on track to disclose topline results from the Phase 2 proof-of-concept study of ZORYVE foam 0.3% for the treatment of vitiligo and share its decision on program advancement by the end of 2026."
 - ✅ **Jan 1–Mar 31** · ARQT · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $29.70 · MC $3.2B · options ±16% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
+    - 📏 $29.50 · MC $3.2B · options ±19% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
     - Source: [ARQT SEC 8-K (2026-11-04)](https://www.sec.gov/Archives/edgar/data/1787306/000178730626000056/pressreleaseex991q32026.htm) — "• The Company continues to enroll patients in the Phase 2 proof-of-concept studies of ZORYVE foam 0.3% for the treatment of hidradenitis suppurativa, and expects to report results, as well as a decision on program advanc"
 
 ## My notes

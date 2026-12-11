@@ -1,21 +1,9 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Thu Dec 10, 01:03 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Fri Dec 11, 03:49 AM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
-
-## Thursday, December 10
-
-- ✅ [[CIEN]] Ciena Corporation · before open · 2x: CIEG, CIEX
-    - Finnhub calendar: 2026-12-10
-    - Yahoo (confirmed): 2026-12-10
-- ✅ [[COST]] Costco Wholesale Corporation · after close · 2x: COTG
-    - Finnhub calendar: 2026-12-10
-    - Yahoo (confirmed): 2026-12-10
-- ✅ [[PL]] Planet Labs PBC · after close · 2x: PLU
-    - Finnhub calendar: 2026-12-10
-    - Yahoo (confirmed): 2026-12-10
 
 ## Monday, December 14
 
@@ -37,8 +25,8 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 - ✅✅ [[BB]] BlackBerry Limited · time not given · 2x: BBUL
     - Finnhub calendar: 2026-12-17
     - Yahoo (confirmed): 2026-12-17
-    - company announcement: 2026-12-17 — [BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 17, 2026](https://finnhub.io/api/news?id=65cfa586c00cb677e1f73c9576f4fcf003a1c0b341c33d54343d08f60f1b88f9)
+    - company announcement: 2026-12-17 — [BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 17, 2026](https://finance.yahoo.com/markets/stocks/articles/blackberry-announce-fiscal-third-quarter-115800484.html?.tsrc=rss)
 - ✅✅ [[FCEL]] FuelCell Energy, Inc. · time not given · 2x: FCEX — _The bulk calendar said 2026-12-16; Yahoo confirms 2026-12-17._
     - stock's own lookup: 2026-12-17
     - Yahoo (confirmed): 2026-12-17
-    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finnhub.io/api/news?id=4c97ec958d31bed2f5f08446b33711edf89c0c6619eb8b29c630e176cb8eb98e)
+    - company announcement: 2026-12-17 — [FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026](https://finance.yahoo.com/energy/articles/fuelcell-energy-release-fourth-quarter-123000366.html?.tsrc=rss)

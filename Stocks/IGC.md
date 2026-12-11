@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=IGC)
 
 - ✅ **now–Dec 31** · IGC · Topline data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.17 · MC $29M · volatility 120% · usual day ±3.5% · biggest day +11% / −21%
+    - 📏 $0.16 · MC $29M · volatility 119% · usual day ±3.4% · biggest day +11% / −21%
     - Source: [IGC SEC 10-Q (2026-11-06)](https://www.sec.gov/Archives/edgar/data/1326205/000118518526005237/igc10q093026.htm) — "The Company anticipates reporting topline results during the December 2026/January 2027 timeframe, subject to clinical trial and data management uncertainties."
 
 ## My notes
