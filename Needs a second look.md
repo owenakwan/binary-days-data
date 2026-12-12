@@ -1,6 +1,6 @@
 # Needs a second look
 
-Updated Fri Dec 11, 09:20 PM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
+Updated Sat Dec 12, 12:07 PM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
 
 
 ## 🔧 Corrected (sheet was wrong) (2)
@@ -13,6 +13,6 @@ Updated Fri Dec 11, 09:20 PM CT. Dates where sources disagree, only one source s
 - ❓ **now–Dec 31** · [[ROIV]] · Phase 3 topline — _Only on your sheet; not in the company's filings._
     - 📏 $43.69 · MC $34.2B · options ±12% by Jan 15 · volatility 48% · usual day ±2.1% · biggest day +22% / −8%
 - ❓ **now–Dec 31** · [[CYBN]] · Phase 3 APPROACH topline — _Only on your sheet; not in the company's filings._
-- ❓ **now–Jan 10** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 11** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - ❓ **now–Dec 31** · [[IMMX]] · NEXICART-2 cohort expansion readouts — _Only on your sheet; not in the company's filings._
     - 📏 $7.08 · MC $639M · volatility 74% · usual day ±3.5% · biggest day +15% / −15%

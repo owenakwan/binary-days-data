@@ -2,6 +2,17 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-12 12:07 PM CT
+
+- 🆕 New: ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Host Conference Call to Report Week 52 Data...
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
+- 🆕 New: 📐 **Tue Jan 26** · [[ADIG]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Tue Jan 26** · [[GYGY]] · IPO lock-up ends
+- 🆕 New: 📐 **Tue Jan 26** · [[JMKE]] · IPO lock-up ends
+- 🆕 New: 📐 **Tue Jan 26** · [[REF]] · IPO lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
+
 ## 2026-12-11 09:20 PM CT
 
 - 🆕 New: ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026
@@ -168,8 +179,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Tue Jan 12** · [[TKNZ]] · SPAC merger / direct listing lock-up ends
 - 🆕 New: 📐 **Tue Jan 12** · [[YSAG]] · SPAC merger / direct listing lock-up ends
 - 🆕 New: 📐 **Tue Jan 12** · [[YSAU]] · SPAC merger / direct listing lock-up ends
-
-## 2026-11-27 03:05 PM CT
-
-- 🆕 New: ✅ **Mon Nov 30** · [[SLGL]] · Sol-Gel Technologies to Host Conference Call on November 30 to Discuss Top-Line Phase 3 Results for SGT-610 in Gorlin Syndrome
-    - 📏 $54.78 · MC $223M · volatility 55% · usual day ±2.7% · biggest day +21% / −13%

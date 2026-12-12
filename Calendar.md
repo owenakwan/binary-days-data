@@ -1,20 +1,18 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Fri Dec 11, 09:20 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Dec 12, 12:07 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 7
-- ✅ **Fri Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
-    - 📏 $0.19 · MC $128M · options ±226% by Dec 18 · volatility 698% · usual day ±6.0% · biggest day +31% / −91%
-- 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
-    - 📏 $8.57 · volatility 89% · usual day ±3.5% · biggest day +25% / −12%
-- 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
-    - 📏 $8.53 · MC $69M · options ±81% by Jan 15 · volatility 111% · usual day ±4.7% · biggest day +46% / −80%
-- 📐 **now–Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $14.10 · MC $909M · options ±17% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **Sat Dec 12** · [[ANAB]] · FDA decision
     - 📏 $51.24 · MC $1.5B · options ±16% by Dec 18 · volatility 37% · usual day ±2.0% · biggest day +15% / −13%
+- 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
+    - 📏 $8.57 · volatility 89% · usual day ±3.5% · biggest day +25% / −12%
+- 📐 **Sat Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
+    - 📏 $8.53 · MC $69M · options ±81% by Jan 15 · volatility 111% · usual day ±4.7% · biggest day +46% / −80%
 - 📐 **Sat Dec 12** · [[HONA]] · SPAC merger / direct listing lock-up ends
+- 📐 **now–Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
+    - 📏 $14.10 · MC $909M · options ±17% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **Sat Dec 12** · [[VNDA]] · FDA decision
     - 📏 $5.82 · MC $260M · options ±19% by Dec 18 · volatility 105% · usual day ±3.2% · biggest day +41% / −18%
 - 📐 **Sun Dec 13** · [[BITA]] · SPAC merger / direct listing lock-up ends
@@ -26,7 +24,7 @@ Updated Fri Dec 11, 09:20 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Mon Dec 14** · [[CAES]] · IPO lock-up ends
 - ✅ **Mon Dec 14** · [[IMNM]] · Data expected December 14, 2026 — _A window the company gave, not an exact day._
     - 📏 $16.41 · MC $2.2B · options ±21% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
-- ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026
+- ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Host Conference Call to Report Week 52 Data...
     - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 - 📐 **Tue Dec 15** · [[FCBM]] · IPO lock-up ends
 - 📐 **Tue Dec 15** · [[FISN]] · IPO lock-up ends
@@ -114,6 +112,10 @@ Updated Fri Dec 11, 09:20 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 
 ## Week of Jan 25
 - 📐 **Mon Jan 25** · [[IMC]] · IPO lock-up ends
+- 📐 **Tue Jan 26** · [[ADIG]] · SPAC merger / direct listing lock-up ends
+- 📐 **Tue Jan 26** · [[GYGY]] · IPO lock-up ends
+- 📐 **Tue Jan 26** · [[JMKE]] · IPO lock-up ends
+- 📐 **Tue Jan 26** · [[REF]] · IPO lock-up ends
 - ✅ **Thu Jan 28** · [[INSM]] · FDA decision (arikayce, macld, pmda)
     - 📏 $170.09 · MC $23.0B · options ±2% by Dec 31 · volatility 73% · usual day ±2.5% · biggest day +34% / −23%
 - ✅ **Fri Jan 29** · [[PRAX]] · FDA decision (ulixacaltamide)
@@ -159,7 +161,7 @@ The company gave a window, not a day. Sorted by when the window closes.
 - ✅ **now–Dec 31** · [[ANNX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $3.04 · MC $646M · options ±120% by Jan 15 · volatility 138% · usual day ±4.0% · biggest day +18% / −31%
 - ✅ **now–Dec 31** · [[ANTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
+    - 📏 $6.02 · MC $173M · options ±2% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **now–Dec 31** · [[APRE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $1.65 · MC $7M · volatility 243% · usual day ±5.6% · biggest day +35% / −54%
 - ✅ **now–Dec 31** · [[ARQT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
@@ -405,7 +407,7 @@ The company gave a window, not a day. Sorted by when the window closes.
     - 📏 $0.88 · MC $322M · options ±24% by Jan 15 · volatility 357% · usual day ±5.7% · biggest day +26% / −70%
 - 📐 **Dec 13–Jan 7** · [[CLNN]] · FDA acceptance expected Dec 13–Jan 7, 2027 (submitted Oct 19) — _A window the company gave, not an exact day._
 - 📐 **Dec 15–Jan 9** · [[SUPN]] · FDA acceptance expected Dec 15–Jan 9, 2027 (submitted Oct 21) — _A window the company gave, not an exact day._
-- ❓ **now–Jan 10** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 11** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
     - 📏 $33.88 · MC $1.8B · options ±35% by Feb 19 · volatility 81% · usual day ±2.7% · biggest day +19% / −23%
 - 📐 **Dec 30–Jan 24** · [[CLYM]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
@@ -413,7 +415,7 @@ The company gave a window, not a day. Sorted by when the window closes.
 - 📐 **Dec 30–Jan 24** · [[PVLA]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
     - 📏 $163.35 · MC $1.7B · options ±14% by Jan 15 · volatility 64% · usual day ±2.9% · biggest day +37% / −21%
 - 📐 **Jan 3–Jan 28** · [[ANTX]] · FDA acceptance expected Jan 3–Jan 28, 2027 (submitted Nov 9) — _A window the company gave, not an exact day._
-    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
+    - 📏 $6.02 · MC $173M · options ±2% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **Jan 1–Jan 31** · [[ANVS]] · Data expected January 2027 — _A window the company gave, not an exact day._
 - 📐 **Jan 6–Jan 31** · [[ARWR]] · FDA acceptance expected Jan 6–Jan 31, 2027 (submitted Nov 12) — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Jan 31** · [[HROW]] · Data expected January 2027 — _A window the company gave, not an exact day._
