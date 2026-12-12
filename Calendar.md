@@ -1,56 +1,60 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Fri Dec 11, 03:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Fri Dec 11, 09:20 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 7
 - ✅ **Fri Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
-    - 📏 $0.21 · MC $128M · options ±209% by Dec 18 · volatility 698% · usual day ±5.9% · biggest day +31% / −91%
+    - 📏 $0.19 · MC $128M · options ±226% by Dec 18 · volatility 698% · usual day ±6.0% · biggest day +31% / −91%
 - 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
-    - 📏 $8.26 · volatility 88% · usual day ±3.6% · biggest day +25% / −12%
+    - 📏 $8.57 · volatility 89% · usual day ±3.5% · biggest day +25% / −12%
 - 📐 **now–Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
-    - 📏 $8.71 · MC $69M · options ±79% by Jan 15 · volatility 111% · usual day ±4.8% · biggest day +46% / −80%
+    - 📏 $8.53 · MC $69M · options ±81% by Jan 15 · volatility 111% · usual day ±4.7% · biggest day +46% / −80%
 - 📐 **now–Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $13.88 · MC $909M · options ±31% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
+    - 📏 $14.10 · MC $909M · options ±17% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **Sat Dec 12** · [[ANAB]] · FDA decision
-    - 📏 $50.66 · MC $1.5B · options ±22% by Dec 18 · volatility 38% · usual day ±2.0% · biggest day +15% / −13%
+    - 📏 $51.24 · MC $1.5B · options ±16% by Dec 18 · volatility 37% · usual day ±2.0% · biggest day +15% / −13%
 - 📐 **Sat Dec 12** · [[HONA]] · SPAC merger / direct listing lock-up ends
 - ✅ **Sat Dec 12** · [[VNDA]] · FDA decision
-    - 📏 $5.62 · MC $260M · options ±18% by Dec 18 · volatility 104% · usual day ±3.2% · biggest day +41% / −18%
+    - 📏 $5.82 · MC $260M · options ±19% by Dec 18 · volatility 105% · usual day ±3.2% · biggest day +41% / −18%
 - 📐 **Sun Dec 13** · [[BITA]] · SPAC merger / direct listing lock-up ends
 - ✅ **Sun Dec 13** · [[COAG]] · Initial data expected December 13, 2026 — _A window the company gave, not an exact day._
-    - 📏 $41.38 · MC $2.1B · volatility 72% · usual day ±3.3% · biggest day +17% / −25%
+    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
 - 📐 **Sun Dec 13** · [[TCRG]] · SPAC merger / direct listing lock-up ends
 
 ## Week of Dec 14
 - 📐 **Mon Dec 14** · [[CAES]] · IPO lock-up ends
 - ✅ **Mon Dec 14** · [[IMNM]] · Data expected December 14, 2026 — _A window the company gave, not an exact day._
-    - 📏 $17.44 · MC $2.2B · options ±20% by Dec 18 · volatility 73% · usual day ±3.2% · biggest day +16% / −16%
+    - 📏 $16.41 · MC $2.2B · options ±21% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
+- ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 - 📐 **Tue Dec 15** · [[FCBM]] · IPO lock-up ends
 - 📐 **Tue Dec 15** · [[FISN]] · IPO lock-up ends
 - 📐 **Tue Dec 15** · [[KARD]] · IPO lock-up ends
+- ✅ **Tue Dec 15** · [[LYEL]] · Lyell Immunopharma to Host Webcast to Discuss Ronde-Cel Clinical Data from Patients with Relapsed/Refractory Large B-Cell Lymphoma to Be Pre
+    - 📏 $15.56 · MC $199M · options ±14% by Dec 18 · volatility 136% · usual day ±4.7% · biggest day +43% / −16%
 - ✅ **Tue Dec 15** · [[NBIX]] · Neurocrine Biosciences to Host R&D Day on December 15
-    - 📏 $165.35 · MC $14.4B · options ±6% by Dec 18 · volatility 54% · usual day ±1.9% · biggest day +13% / −10%
+    - 📏 $166.64 · MC $14.4B · options ±5% by Dec 18 · volatility 54% · usual day ±1.9% · biggest day +13% / −10%
 - ✅ **Thu Dec 17** · [[CORT]] · FDA decision (easd, important)
-    - 📏 $69.05 · MC $12.7B · options ±27% by Dec 18 · volatility 58% · usual day ±2.9% · biggest day +27% / −50%
+    - 📏 $74.55 · MC $12.7B · options ±8% by Dec 18 · volatility 63% · usual day ±2.9% · biggest day +27% / −50%
 - 📐 **Sat Dec 19** · [[MTNE]] · SPAC merger / direct listing lock-up ends
 
 ## Week of Dec 21
 - 📐 **Tue Dec 22** · [[DPC]] · IPO lock-up ends
 - 📐 **Tue Dec 22** · [[DSC]] · IPO lock-up ends
 - ✅ **Tue Dec 22** · [[MLYS]] · FDA decision (lorundrostat, resistant)
-    - 📏 $13.40 · MC $1.3B · options ±41% by Jan 15 · volatility 90% · usual day ±3.6% · biggest day +15% / −14%
+    - 📏 $13.25 · MC $1.3B · options ±42% by Jan 15 · volatility 90% · usual day ±3.6% · biggest day +15% / −14%
 - ✅ **Wed Dec 23** · [[ACLX]] · FDA decision
 - ✅ **Wed Dec 23** · [[GILD]] · FDA decision
-    - 📏 $169.39 · MC $178.8B · options ±5% by Dec 24 · volatility 30% · usual day ±1.3% · biggest day +6% / −4%
+    - 📏 $166.23 · MC $178.8B · options ±5% by Dec 24 · volatility 29% · usual day ±1.3% · biggest day +6% / −4%
 - 📐 **Wed Dec 23** · [[MBGL]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Dec 23** · [[MFP]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Dec 23** · [[SIND]] · IPO lock-up ends
 - 📐 **Wed Dec 23** · [[USDE]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $293.04 · MC $481.4B · options ±7% by Dec 31 · volatility 23% · usual day ±1.0% · biggest day +6% / −5%
+    - 📏 $290.78 · MC $481.4B · options ±5% by Dec 31 · volatility 23% · usual day ±1.0% · biggest day +6% / −5%
 - ✅ **Sun Dec 27** · [[PRAX]] · FDA decision (relutrigine, scn2a, scn8a)
-    - 📏 $368.11 · MC $11.0B · options ±24% by Jan 15 · volatility 82% · usual day ±3.1% · biggest day +20% / −23%
+    - 📏 $385.18 · MC $11.0B · options ±26% by Jan 15 · volatility 83% · usual day ±3.2% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
 
 ## Week of Dec 28
@@ -58,10 +62,10 @@ Updated Fri Dec 11, 03:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Mon Dec 28** · [[ITG]] · IPO lock-up ends
 - 📐 **Mon Dec 28** · [[LIME]] · IPO lock-up ends
 - 📐 **Mon Dec 28** · [[RFL]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 29 submission: Rafael Holdings Announces Submission of New Drug Appli — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $0.69 · MC $48M · options ±176% by Feb 19 · volatility 78% · usual day ±4.2% · biggest day +19% / −35%
+    - 📏 $0.69 · MC $48M · options ±177% by Feb 19 · volatility 76% · usual day ±4.2% · biggest day +19% / −35%
 - 📐 **Tue Dec 29** · [[SECZ]] · SPAC merger / direct listing lock-up ends
 - 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-11-05) says Dec 30, 2026._
-    - 📏 $25.46 · MC $7.0B · options ±16% by Jan 15 · volatility 138% · usual day ±3.3% · biggest day +17% / −32%
+    - 📏 $24.90 · MC $7.0B · options ±15% by Jan 15 · volatility 138% · usual day ±3.3% · biggest day +17% / −32%
 - 📐 **Sat Jan 2** · [[VCRE]] · SPAC merger / direct listing lock-up ends
 
 ## Week of Jan 4
@@ -75,9 +79,9 @@ Updated Fri Dec 11, 03:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 
 ## Week of Jan 11
 - 📐 **Mon Jan 11** · [[CGEM]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 12 submission: Cullinan Therapeutics completes FDA NDA submission for — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $9.81 · MC $667M · options ±71% by Jan 15 · volatility 105% · usual day ±4.3% · biggest day +15% / −22%
+    - 📏 $10.22 · MC $667M · options ±68% by Jan 15 · volatility 107% · usual day ±4.3% · biggest day +15% / −22%
 - 📐 **Mon Jan 11** · [[KYTX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 12 submission: Kyverna Therapeutics Announces Completion of BLA Submi — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $4.61 · MC $361M · options ±32% by Jan 15 · volatility 67% · usual day ±3.1% · biggest day +23% / −33%
+    - 📏 $4.58 · MC $361M · options ±35% by Jan 15 · volatility 67% · usual day ±3.1% · biggest day +23% / −33%
 - 📐 **Tue Jan 12** · [[CSQR]] · IPO lock-up ends
 - 📐 **Tue Jan 12** · [[QMLS]] · IPO lock-up ends
 - 📐 **Tue Jan 12** · [[STDN]] · IPO lock-up ends
@@ -92,13 +96,13 @@ Updated Fri Dec 11, 03:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Wed Jan 13** · [[SUNC]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Jan 13** · [[VSEE]] · SPAC merger / direct listing lock-up ends
 - 📐 **Sat Jan 16** · [[IDYA]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 17 submission: Ideaya Biosciences: Staying Bullish On Darovasertib ND — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $26.90 · MC $3.5B · options ±25% by Jan 15 · volatility 58% · usual day ±2.5% · biggest day +11% / −11%
+    - 📏 $27.07 · MC $3.5B · options ±27% by Jan 15 · volatility 58% · usual day ±2.4% · biggest day +11% / −11%
 
 ## Week of Jan 18
 - 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Jan 20** · [[SCTX]] · IPO lock-up ends
 - ✅ **Thu Jan 21** · [[DYN]] · FDA decision
-    - 📏 $18.73 · MC $3.4B · options ±66% by Mar 19 · volatility 58% · usual day ±2.8% · biggest day +19% / −16%
+    - 📏 $18.78 · MC $3.4B · options ±67% by Mar 19 · volatility 58% · usual day ±2.8% · biggest day +19% / −16%
 - 📐 **Fri Jan 22** · [[ENLV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 23 submission: Enlivex to Align with FDA on Allocetra™ Clinical Path  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - 📐 **Sat Jan 23** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 24 submission: Abivax Announces Additional Investor Fireside Chat as  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - 📐 **Sat Jan 23** · [[IPVV]] · SPAC merger / direct listing lock-up ends
@@ -111,422 +115,422 @@ Updated Fri Dec 11, 03:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 ## Week of Jan 25
 - 📐 **Mon Jan 25** · [[IMC]] · IPO lock-up ends
 - ✅ **Thu Jan 28** · [[INSM]] · FDA decision (arikayce, macld, pmda)
-    - 📏 $170.40 · MC $23.0B · options ±2% by Dec 31 · volatility 81% · usual day ±2.5% · biggest day +34% / −23%
+    - 📏 $170.09 · MC $23.0B · options ±2% by Dec 31 · volatility 73% · usual day ±2.5% · biggest day +34% / −23%
 - ✅ **Fri Jan 29** · [[PRAX]] · FDA decision (ulixacaltamide)
-    - 📏 $368.11 · MC $11.0B · options ±24% by Jan 15 · volatility 82% · usual day ±3.1% · biggest day +20% / −23%
+    - 📏 $385.18 · MC $11.0B · options ±26% by Jan 15 · volatility 83% · usual day ±3.2% · biggest day +20% / −23%
 - ✅ **Sat Jan 30** · [[PHAR]] · FDA decision
-    - 📏 $11.12 · MC $619M · volatility 108% · usual day ±3.3% · biggest day +17% / −27%
+    - 📏 $10.62 · MC $619M · volatility 108% · usual day ±3.4% · biggest day +17% / −27%
 
 ## Week of Feb 1
 - ✅ **Mon Feb 1** · [[AGIO]] · FDA decision
-    - 📏 $33.97 · MC $1.8B · options ±33% by Feb 19 · volatility 82% · usual day ±2.7% · biggest day +19% / −23%
+    - 📏 $33.88 · MC $1.8B · options ±35% by Feb 19 · volatility 81% · usual day ±2.7% · biggest day +19% / −23%
 - ✅ **Tue Feb 2** · [[GILD]] · FDA decision
-    - 📏 $169.39 · MC $178.8B · options ±5% by Dec 24 · volatility 30% · usual day ±1.3% · biggest day +6% / −4%
+    - 📏 $166.23 · MC $178.8B · options ±5% by Dec 24 · volatility 29% · usual day ±1.3% · biggest day +6% / −4%
 - 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
-    - 📏 $88.98 · MC $17.7B · options ±18% by Feb 19 · volatility 47% · usual day ±1.9% · biggest day +15% / −15%
+    - 📏 $89.86 · MC $17.7B · options ±16% by Feb 19 · volatility 46% · usual day ±1.9% · biggest day +15% / −15%
 
 ## Week of Feb 8
 - 📐 **Mon Feb 8** · [[ANNX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon, Inc. (ANNX) Targets U.S. BLA Submission in Q1 — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $2.60 · MC $646M · options ±95% by Jan 15 · volatility 128% · usual day ±3.8% · biggest day +18% / −31%
+    - 📏 $3.04 · MC $646M · options ±120% by Jan 15 · volatility 138% · usual day ±4.0% · biggest day +18% / −31%
 - 📐 **Mon Feb 8** · [[MNPR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Monopar Therapeutics Announces Completion of Rolling N — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - ✅ **Fri Feb 12** · [[BLTE]] · FDA decision (significant)
-    - 📏 $128.62 · MC $6.1B · options ±51% by Mar 19 · volatility 75% · usual day ±2.5% · biggest day +13% / −16%
+    - 📏 $128.49 · MC $6.1B · options ±25% by Mar 19 · volatility 75% · usual day ±2.5% · biggest day +13% / −16%
 
 ## Open windows: could land any day
 
 The company gave a window, not a day. Sorted by when the window closes.
 
 - ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.24 · MC $446M · options ±35% by Jan 15 · volatility 73% · usual day ±3.4% · biggest day +29% / −14%
+    - 📏 $4.20 · MC $446M · options ±34% by Jan 15 · volatility 73% · usual day ±3.4% · biggest day +24% / −14%
 - ✅ **now–Dec 31** · [[ABCL]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $11.07 · MC $3.8B · options ±19% by Jan 15 · volatility 84% · usual day ±3.9% · biggest day +35% / −15%
+    - 📏 $10.52 · MC $3.8B · options ±18% by Jan 15 · volatility 84% · usual day ±3.8% · biggest day +35% / −15%
 - ✅ **now–Dec 31** · [[ABSI]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $10.62 · MC $1.7B · options ±49% by Jan 15 · volatility 113% · usual day ±6.1% · biggest day +36% / −16%
+    - 📏 $10.53 · MC $1.7B · options ±51% by Jan 15 · volatility 113% · usual day ±5.9% · biggest day +36% / −16%
 - ✅ **now–Dec 31** · [[ADCT]] · LOTIS-5 full Phase 3 data
-    - 📏 $1.50 · MC $236M · options ±113% by Jan 15 · volatility 98% · usual day ±5.4% · biggest day +13% / −57%
+    - 📏 $1.63 · MC $236M · options ±104% by Jan 15 · volatility 98% · usual day ±5.6% · biggest day +13% / −57%
 - ✅ **now–Dec 31** · [[ALMS]] · FDA filing expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.29 · MC $881M · options ±57% by Jan 15 · volatility 109% · usual day ±4.0% · biggest day +95% / −57%
+    - 📏 $4.19 · MC $881M · options ±36% by Jan 15 · volatility 133% · usual day ±4.4% · biggest day +95% / −57%
 - ✅ **now–Dec 31** · [[ALXO]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.17 · MC $138M · options ±49% by Jan 15 · volatility 133% · usual day ±5.8% · biggest day +31% / −22%
+    - 📏 $1.16 · MC $138M · options ±49% by Jan 15 · volatility 133% · usual day ±5.8% · biggest day +31% / −22%
 - ✅ **now–Dec 31** · [[ALZN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.93 · MC $6M · volatility 138% · usual day ±4.4% · biggest day +31% / −30%
+    - 📏 $0.92 · MC $6M · volatility 138% · usual day ±4.4% · biggest day +31% / −30%
 - ✅ **now–Dec 31** · [[ANAB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $50.66 · MC $1.5B · options ±22% by Dec 18 · volatility 38% · usual day ±2.0% · biggest day +15% / −13%
+    - 📏 $51.24 · MC $1.5B · options ±16% by Dec 18 · volatility 37% · usual day ±2.0% · biggest day +15% / −13%
 - ✅ **now–Dec 31** · [[ANNX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.60 · MC $646M · options ±95% by Jan 15 · volatility 128% · usual day ±3.8% · biggest day +18% / −31%
+    - 📏 $3.04 · MC $646M · options ±120% by Jan 15 · volatility 138% · usual day ±4.0% · biggest day +18% / −31%
 - ✅ **now–Dec 31** · [[ANTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.3% · biggest day +84% / −16%
+    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **now–Dec 31** · [[APRE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.66 · MC $7M · volatility 244% · usual day ±5.6% · biggest day +35% / −54%
+    - 📏 $1.65 · MC $7M · volatility 243% · usual day ±5.6% · biggest day +35% / −54%
 - ✅ **now–Dec 31** · [[ARQT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $29.50 · MC $3.2B · options ±19% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
+    - 📏 $32.15 · MC $3.2B · options ±46% by Jan 15 · volatility 89% · usual day ±3.2% · biggest day +11% / −21%
 - ✅ **now–Dec 31** · [[ARTV]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.93 · MC $288M · options ±31% by Jan 15 · volatility 29% · usual day ±2.8% · biggest day +91% / −31%
+    - 📏 $4.62 · MC $288M · options ±14% by Jan 15 · volatility 56% · usual day ±3.0% · biggest day +91% / −31%
 - ✅ **now–Dec 31** · [[ARVN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $7.30 · MC $446M · options ±23% by Jan 15 · volatility 84% · usual day ±3.0% · biggest day +12% / −14%
+    - 📏 $7.43 · MC $446M · options ±22% by Jan 15 · volatility 84% · usual day ±3.0% · biggest day +12% / −14%
 - ✅ **now–Dec 31** · [[ASMB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $23.58 · MC $409M · options ±23% by Jan 15 · volatility 54% · usual day ±2.2% · biggest day +11% / −11%
+    - 📏 $23.49 · MC $409M · options ±21% by Jan 15 · volatility 54% · usual day ±2.2% · biggest day +11% / −11%
 - ✅ **now–Dec 31** · [[ATAI]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[AVIR]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.94 · MC $345M · options ±27% by Jan 15 · volatility 61% · usual day ±2.5% · biggest day +13% / −17%
+    - 📏 $4.07 · MC $345M · options ±26% by Jan 15 · volatility 62% · usual day ±2.5% · biggest day +13% / −17%
 - ✅ **now–Dec 31** · [[AXSM]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $147.69 · MC $8.8B · options ±13% by Jan 15 · volatility 52% · usual day ±2.2% · biggest day +23% / −7%
+    - 📏 $147.12 · MC $8.8B · options ±12% by Jan 15 · volatility 52% · usual day ±2.2% · biggest day +23% / −7%
 - ✅ **now–Dec 31** · [[AZTR]] · Initial data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $0.63 · volatility 146% · usual day ±8.3% · biggest day +112% / −39%
+    - 📏 $0.68 · volatility 139% · usual day ±8.3% · biggest day +112% / −39%
 - ✅ **now–Dec 31** · [[BCRX]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $7.12 · MC $2.1B · options ±15% by Jan 15 · volatility 40% · usual day ±1.9% · biggest day +13% / −9%
+    - 📏 $7.21 · MC $2.1B · options ±13% by Jan 15 · volatility 39% · usual day ±1.9% · biggest day +13% / −9%
 - ✅ **now–Dec 31** · [[BIOA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $6.77 · MC $249M · options ±41% by Jan 15 · volatility 111% · usual day ±4.4% · biggest day +27% / −64%
+    - 📏 $7.29 · MC $249M · options ±35% by Jan 15 · volatility 113% · usual day ±4.5% · biggest day +27% / −64%
 - ✅ **now–Dec 31** · [[BMEA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.50 · MC $41M · options ±70% by Jan 15 · volatility 121% · usual day ±6.0% · biggest day +26% / −34%
+    - 📏 $0.51 · MC $41M · options ±83% by Jan 15 · volatility 120% · usual day ±6.0% · biggest day +26% / −34%
 - ✅ **now–Dec 31** · [[BRNS]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[CALC]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.02 · MC $7M · volatility 122% · usual day ±5.2% · biggest day +30% / −76%
+    - 📏 $1.03 · MC $7M · volatility 121% · usual day ±5.2% · biggest day +30% / −76%
 - ✅ **now–Dec 31** · [[CBIO]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $22.40 · MC $480M · options ±61% by Jan 15 · volatility 147% · usual day ±4.6% · biggest day +45% / −19%
+    - 📏 $22.57 · MC $480M · options ±37% by Jan 15 · volatility 147% · usual day ±4.6% · biggest day +45% / −19%
 - ✅ **now–Dec 31** · [[CELC]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $66.45 · MC $2.8B · options ±29% by Jan 15 · volatility 79% · usual day ±3.4% · biggest day +18% / −26%
+    - 📏 $64.30 · MC $2.8B · options ±17% by Jan 15 · volatility 80% · usual day ±3.4% · biggest day +18% / −26%
 - ✅ **now–Dec 31** · [[CGEM]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $9.81 · MC $667M · options ±71% by Jan 15 · volatility 105% · usual day ±4.3% · biggest day +15% / −22%
+    - 📏 $10.22 · MC $667M · options ±68% by Jan 15 · volatility 107% · usual day ±4.3% · biggest day +15% / −22%
 - ✅ **now–Dec 31** · [[CING]] · FDA filing expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.78 · volatility 109% · usual day ±3.5% · biggest day +26% / −31%
+    - 📏 $4.49 · volatility 110% · usual day ±3.6% · biggest day +26% / −31%
 - ✅ **now–Dec 31** · [[CLRB]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.71 · MC $12M · volatility 77% · usual day ±4.0% · biggest day +23% / −15%
+    - 📏 $0.72 · MC $12M · volatility 78% · usual day ±4.0% · biggest day +23% / −15%
 - ✅ **now–Dec 31** · [[CLYD]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[CLYM]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $11.52 · MC $620M · options ±45% by Jan 15 · volatility 90% · usual day ±4.1% · biggest day +30% / −14%
+    - 📏 $11.78 · MC $620M · options ±43% by Jan 15 · volatility 90% · usual day ±4.1% · biggest day +27% / −14%
 - ✅ **now–Dec 31** · [[CMPS]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $8.27 · MC $1.6B · options ±24% by Jan 15 · volatility 121% · usual day ±3.9% · biggest day +42% / −27%
+    - 📏 $8.45 · MC $1.6B · options ±24% by Jan 15 · volatility 122% · usual day ±3.7% · biggest day +42% / −27%
 - ✅ **now–Dec 31** · [[CMPX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.67 · MC $139M · options ±42% by Jan 15 · volatility 113% · usual day ±5.0% · biggest day +12% / −64%
+    - 📏 $0.72 · MC $139M · options ±62% by Jan 15 · volatility 116% · usual day ±5.1% · biggest day +12% / −64%
 - ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $41.38 · MC $2.1B · volatility 72% · usual day ±3.3% · biggest day +17% / −25%
+    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
 - ✅ **now–Dec 31** · [[CRIS]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $5.03 · MC $3M · volatility 249% · usual day ±8.4% · biggest day +56% / −38%
+    - 📏 $4.45 · MC $3M · volatility 243% · usual day ±8.6% · biggest day +56% / −38%
 - ✅ **now–Dec 31** · [[CRVO]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.93 · MC $35M · volatility 168% · usual day ±5.7% · biggest day +82% / −22%
+    - 📏 $1.73 · MC $35M · volatility 157% · usual day ±5.8% · biggest day +82% / −22%
 - ✅ **now–Dec 31** · [[CTMX]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.05 · MC $486M · options ±43% by Jan 15 · volatility 76% · usual day ±3.5% · biggest day +44% / −19%
+    - 📏 $2.12 · MC $486M · options ±39% by Jan 15 · volatility 76% · usual day ±3.5% · biggest day +44% / −19%
 - ❓ **now–Dec 31** · [[CYBN]] · Phase 3 APPROACH topline — _Only on your sheet; not in the company's filings._
 - ✅ **now–Dec 31** · [[CYTK]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $52.32 · MC $7.5B · options ±26% by Jan 15 · volatility 77% · usual day ±2.2% · biggest day +17% / −13%
+    - 📏 $49.64 · MC $7.5B · options ±13% by Jan 15 · volatility 77% · usual day ±2.3% · biggest day +17% / −13%
 - ✅ **now–Dec 31** · [[DNLI]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $22.46 · MC $2.9B · options ±19% by Jan 15 · volatility 53% · usual day ±2.3% · biggest day +13% / −14%
+    - 📏 $22.76 · MC $2.9B · options ±17% by Jan 15 · volatility 53% · usual day ±2.4% · biggest day +13% / −14%
 - ✅ **now–Dec 31** · [[DTIL]] · Initial data expected year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $8.00 · MC $185M · options ±47% by Jan 15 · volatility 113% · usual day ±4.3% · biggest day +22% / −12%
+    - 📏 $7.33 · MC $185M · options ±51% by Jan 15 · volatility 116% · usual day ±4.4% · biggest day +22% / −12%
 - ✅ **now–Dec 31** · [[ELTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.91 · MC $43M · options ±155% by Feb 19 · volatility 102% · usual day ±4.2% · biggest day +71% / −73%
+    - 📏 $0.78 · MC $43M · options ±265% by Feb 19 · volatility 109% · usual day ±4.4% · biggest day +71% / −73%
 - ✅ **now–Dec 31** · [[ENSC]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.32 · MC $10M · volatility 72% · usual day ±3.8% · biggest day +58% / −27%
+    - 📏 $0.28 · MC $10M · volatility 79% · usual day ±4.0% · biggest day +58% / −27%
 - ✅ **now–Dec 31** · [[ENTA]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $9.23 · MC $339M · options ±22% by Jan 15 · volatility 90% · usual day ±3.4% · biggest day +9% / −19%
+    - 📏 $9.35 · MC $339M · options ±21% by Jan 15 · volatility 89% · usual day ±3.4% · biggest day +9% / −19%
 - ✅ **now–Dec 31** · [[EOLS]] · Data expected by year-end — _A window the company gave, not an exact day._
-    - 📏 $7.28 · MC $477M · options ±25% by Jan 15 · volatility 66% · usual day ±2.8% · biggest day +35% / −12%
+    - 📏 $7.25 · MC $477M · options ±17% by Jan 15 · volatility 65% · usual day ±2.8% · biggest day +35% / −12%
 - ✅ **now–Dec 31** · [[EQ]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.07 · MC $88M · options ±129% by Jan 15 · volatility 93% · usual day ±4.4% · biggest day +22% / −18%
+    - 📏 $1.17 · MC $88M · options ±118% by Jan 15 · volatility 97% · usual day ±4.5% · biggest day +22% / −18%
 - ✅ **now–Dec 31** · [[EWTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $44.85 · MC $4.0B · options ±17% by Jan 15 · volatility 72% · usual day ±2.7% · biggest day +26% / −18%
+    - 📏 $45.39 · MC $4.0B · options ±20% by Jan 15 · volatility 71% · usual day ±2.6% · biggest day +26% / −18%
 - ✅ **now–Dec 31** · [[FDMT]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $10.41 · MC $679M · options ±31% by Jan 15 · volatility 77% · usual day ±3.9% · biggest day +19% / −20%
+    - 📏 $10.13 · MC $679M · options ±28% by Jan 15 · volatility 78% · usual day ±3.8% · biggest day +19% / −20%
 - ✅ **now–Dec 31** · [[GANX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.88 · MC $55M · volatility 107% · usual day ±4.1% · biggest day +31% / −44%
+    - 📏 $0.89 · MC $55M · volatility 107% · usual day ±4.1% · biggest day +31% / −44%
 - ✅ **now–Dec 31** · [[GLUE]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $11.11 · MC $839M · options ±29% by Jan 15 · volatility 82% · usual day ±3.2% · biggest day +45% / −27%
+    - 📏 $10.59 · MC $839M · options ±27% by Jan 15 · volatility 83% · usual day ±3.3% · biggest day +45% / −27%
 - ✅ **now–Dec 31** · [[GPCR]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $21.71 · MC $1.4B · options ±26% by Jan 15 · volatility 73% · usual day ±3.3% · biggest day +13% / −15%
+    - 📏 $19.97 · MC $1.4B · options ±22% by Jan 15 · volatility 77% · usual day ±3.4% · biggest day +13% / −15%
 - ✅ **now–Dec 31** · [[GUTS]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.66 · MC $12M · volatility 154% · usual day ±7.8% · biggest day +29% / −68%
+    - 📏 $0.71 · MC $12M · volatility 152% · usual day ±7.8% · biggest day +29% / −68%
 - ✅ **now–Dec 31** · [[HCWB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.84 · MC $2M · volatility 114% · usual day ±5.2% · biggest day +262% / −30%
+    - 📏 $0.93 · MC $2M · volatility 119% · usual day ±5.4% · biggest day +262% / −30%
 - ✅ **now–Dec 31** · [[HRMY]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $34.20 · MC $2.2B · options ±16% by Jan 15 · volatility 40% · usual day ±1.7% · biggest day +10% / −15%
+    - 📏 $34.41 · MC $2.2B · options ±16% by Jan 15 · volatility 40% · usual day ±1.7% · biggest day +10% / −15%
 - ✅ **now–Dec 31** · [[HROW]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $33.95 · MC $1.0B · options ±11% by Jan 15 · volatility 68% · usual day ±2.5% · biggest day +11% / −28%
+    - 📏 $35.60 · MC $1.0B · options ±33% by Jan 15 · volatility 69% · usual day ±2.5% · biggest day +11% / −28%
 - ✅ **now–Dec 31** · [[IDYA]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $26.90 · MC $3.5B · options ±25% by Jan 15 · volatility 58% · usual day ±2.5% · biggest day +11% / −11%
+    - 📏 $27.07 · MC $3.5B · options ±27% by Jan 15 · volatility 58% · usual day ±2.4% · biggest day +11% / −11%
 - ✅ **now–Dec 31** · [[IGC]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.16 · MC $29M · volatility 119% · usual day ±3.4% · biggest day +11% / −21%
+    - 📏 $0.16 · MC $29M · volatility 108% · usual day ±3.4% · biggest day +11% / −21%
 - ✅ **now–Dec 31** · [[IMCR]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $30.10 · MC $1.5B · options ±17% by Jan 15 · volatility 53% · usual day ±2.3% · biggest day +9% / −6%
+    - 📏 $29.33 · MC $1.5B · options ±18% by Jan 15 · volatility 52% · usual day ±2.3% · biggest day +9% / −6%
 - ❓ **now–Dec 31** · [[IMMX]] · NEXICART-2 cohort expansion readouts — _Only on your sheet; not in the company's filings._
-    - 📏 $7.06 · MC $639M · volatility 74% · usual day ±3.6% · biggest day +15% / −15%
+    - 📏 $7.08 · MC $639M · volatility 74% · usual day ±3.5% · biggest day +15% / −15%
 - ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $17.44 · MC $2.2B · options ±20% by Dec 18 · volatility 73% · usual day ±3.2% · biggest day +16% / −16%
+    - 📏 $16.41 · MC $2.2B · options ±21% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
 - ✅ **now–Dec 31** · [[IMRX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.85 · MC $221M · options ±44% by Jan 15 · volatility 75% · usual day ±3.0% · biggest day +24% / −43%
+    - 📏 $3.39 · MC $221M · options ±45% by Jan 15 · volatility 83% · usual day ±3.2% · biggest day +24% / −43%
 - ✅ **now–Dec 31** · [[IMUX]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.89 · MC $101M · options ±176% by Jan 15 · volatility 575% · usual day ±5.7% · biggest day +17% / −86%
+    - 📏 $0.76 · MC $101M · options ±225% by Jan 15 · volatility 576% · usual day ±6.0% · biggest day +17% / −86%
 - ✅ **now–Dec 31** · [[INAB]] · Initial data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.72 · MC $12M · volatility 85% · usual day ±4.0% · biggest day +28% / −17%
+    - 📏 $0.71 · MC $12M · volatility 85% · usual day ±3.9% · biggest day +28% / −17%
 - ✅ **now–Dec 31** · [[INBX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $76.08 · MC $1.4B · options ±41% by Jan 15 · volatility 85% · usual day ±3.9% · biggest day +37% / −23%
+    - 📏 $76.25 · MC $1.4B · options ±41% by Jan 15 · volatility 85% · usual day ±3.9% · biggest day +37% / −23%
 - ✅ **now–Dec 31** · [[INCY]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $116.45 · MC $22.9B · options ±12% by Jan 15 · volatility 34% · usual day ±1.6% · biggest day +9% / −8%
+    - 📏 $116.58 · MC $22.9B · options ±9% by Jan 15 · volatility 34% · usual day ±1.5% · biggest day +9% / −8%
 - ✅ **now–Dec 31** · [[INSM]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $170.40 · MC $23.0B · options ±2% by Dec 31 · volatility 81% · usual day ±2.5% · biggest day +34% / −23%
+    - 📏 $170.09 · MC $23.0B · options ±2% by Dec 31 · volatility 73% · usual day ±2.5% · biggest day +34% / −23%
 - ✅ **now–Dec 31** · [[IRLA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $52.70 · volatility 78% · usual day ±4.8% · biggest day +306% / −92%
+    - 📏 $48.51 · volatility 81% · usual day ±4.9% · biggest day +306% / −92%
 - ✅ **now–Dec 31** · [[IRON]] · FDA filing expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $83.17 · MC $2.1B · options ±17% by Jan 15 · volatility 58% · usual day ±2.8% · biggest day +39% / −22%
+    - 📏 $82.68 · MC $2.1B · options ±12% by Jan 15 · volatility 58% · usual day ±2.8% · biggest day +39% / −22%
 - ✅ **now–Dec 31** · [[JAZZ]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $247.67 · MC $13.6B · options ±9% by Jan 15 · volatility 41% · usual day ±1.7% · biggest day +13% / −5%
+    - 📏 $245.63 · MC $13.6B · options ±7% by Jan 15 · volatility 41% · usual day ±1.7% · biggest day +13% / −5%
 - ✅ **now–Dec 31** · [[JBIO]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $17.18 · MC $945M · volatility 68% · usual day ±2.9% · biggest day +16% / −16%
+    - 📏 $17.51 · MC $945M · volatility 67% · usual day ±2.9% · biggest day +16% / −16%
 - ✅ **now–Dec 31** · [[KLRA]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $13.85 · MC $1.4B · volatility 70% · usual day ±3.9% · biggest day +16% / −13%
+    - 📏 $13.10 · MC $1.4B · volatility 72% · usual day ±4.0% · biggest day +16% / −13%
 - ✅ **now–Dec 31** · [[KNSA]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $101.17 · MC $6.0B · options ±15% by Jan 15 · volatility 58% · usual day ±2.6% · biggest day +25% / −9%
+    - 📏 $103.05 · MC $6.0B · options ±23% by Jan 15 · volatility 58% · usual day ±2.6% · biggest day +25% / −9%
 - ✅ **now–Dec 31** · [[KOD]] · Phase 3 PEAK, Pivotal Analysis 1 topline
-    - 📏 $116.82 · MC $7.8B · options ±24% by Jan 15 · volatility 68% · usual day ±6.3% · biggest day +178% / −12%
+    - 📏 $118.65 · MC $7.8B · options ±23% by Jan 15 · volatility 68% · usual day ±6.3% · biggest day +178% / −12%
 - ✅ **now–Dec 31** · [[KPTI]] · XPORT-MM-031 (EMN29) Phase 3 topline
 - ✅ **now–Dec 31** · [[KRYS]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $351.40 · MC $9.8B · options ±13% by Jan 15 · volatility 51% · usual day ±1.8% · biggest day +8% / −11%
+    - 📏 $353.03 · MC $9.8B · options ±10% by Jan 15 · volatility 51% · usual day ±1.8% · biggest day +8% / −11%
 - ✅ **now–Dec 31** · [[KYMR]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $159.17 · MC $9.0B · options ±16% by Jan 15 · volatility 100% · usual day ±2.9% · biggest day +30% / −9%
+    - 📏 $153.05 · MC $9.0B · options ±12% by Jan 15 · volatility 101% · usual day ±2.9% · biggest day +30% / −9%
 - ✅ **now–Dec 31** · [[KYNB]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.90 · MC $8M · volatility 188% · usual day ±5.4% · biggest day +34% / −36%
+    - 📏 $1.77 · MC $8M · volatility 189% · usual day ±5.4% · biggest day +34% / −36%
 - ✅ **now–Dec 31** · [[KYTX]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.61 · MC $361M · options ±32% by Jan 15 · volatility 67% · usual day ±3.1% · biggest day +23% / −33%
+    - 📏 $4.58 · MC $361M · options ±35% by Jan 15 · volatility 67% · usual day ±3.1% · biggest day +23% / −33%
 - ✅ **now–Dec 31** · [[LGND]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $287.62 · MC $5.9B · options ±16% by Jan 15 · volatility 43% · usual day ±2.0% · biggest day +9% / −10%
+    - 📏 $285.45 · MC $5.9B · options ±9% by Jan 15 · volatility 43% · usual day ±1.9% · biggest day +9% / −10%
 - ✅ **now–Dec 31** · [[LONA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.70 · MC $30M · volatility 180% · usual day ±7.6% · biggest day +63% / −35%
+    - 📏 $2.61 · MC $30M · volatility 181% · usual day ±7.7% · biggest day +63% / −35%
 - ✅ **now–Dec 31** · [[LXEO]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.19 · MC $244M · volatility 98% · usual day ±4.4% · biggest day +17% / −23%
+    - 📏 $3.13 · MC $244M · volatility 98% · usual day ±4.4% · biggest day +17% / −23%
 - ✅ **now–Dec 31** · [[LXRX]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.86 · MC $703M · options ±25% by Jan 15 · volatility 81% · usual day ±3.4% · biggest day +19% / −19%
+    - 📏 $1.84 · MC $703M · options ±23% by Jan 15 · volatility 81% · usual day ±3.4% · biggest day +19% / −19%
 - ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $15.34 · MC $199M · options ±58% by Jan 15 · volatility 137% · usual day ±4.6% · biggest day +43% / −16%
+    - 📏 $15.56 · MC $199M · options ±14% by Dec 18 · volatility 136% · usual day ±4.7% · biggest day +43% / −16%
 - ✅ **now–Dec 31** · [[MBRX]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $7.36 · MC $111M · volatility 84% · usual day ±6.0% · biggest day +2087% / −61%
+    - 📏 $7.26 · MC $111M · volatility 84% · usual day ±5.9% · biggest day +2087% / −61%
 - ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $82.95 · MC $2.8B · options ±17% by Jan 15 · volatility 167% · usual day ±4.5% · biggest day +64% / −16%
+    - 📏 $78.91 · MC $2.8B · options ±16% by Jan 15 · volatility 168% · usual day ±4.5% · biggest day +64% / −16%
 - ✅ **now–Dec 31** · [[MLTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $13.88 · MC $909M · options ±31% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
+    - 📏 $14.10 · MC $909M · options ±17% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **now–Dec 31** · [[MTVA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.75 · MC $9M · volatility 144% · usual day ±5.1% · biggest day +69% / −39%
+    - 📏 $0.75 · MC $9M · volatility 144% · usual day ±5.0% · biggest day +69% / −39%
 - ✅ **now–Dec 31** · [[NAMS]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $22.68 · MC $2.4B · options ±50% by Jan 15 · volatility 83% · usual day ±3.1% · biggest day +17% / −11%
+    - 📏 $23.00 · MC $2.4B · options ±24% by Jan 15 · volatility 83% · usual day ±3.1% · biggest day +17% / −11%
 - ✅ **now–Dec 31** · [[NGNE]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $21.30 · MC $508M · options ±100% by Jan 15 · volatility 54% · usual day ±3.6% · biggest day +19% / −12%
+    - 📏 $21.36 · MC $508M · options ±99% by Jan 15 · volatility 53% · usual day ±3.5% · biggest day +19% / −12%
 - ✅ **now–Dec 31** · [[NMRA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.28 · MC $69M · volatility 158% · usual day ±6.9% · biggest day +70% / −49%
+    - 📏 $0.25 · MC $69M · volatility 162% · usual day ±7.1% · biggest day +70% / −49%
 - ✅ **now–Dec 31** · [[ONCY]] · Initial data expected by year-end — _A window the company gave, not an exact day._
-    - 📏 $0.24 · volatility 126% · usual day ±5.0% · biggest day +28% / −16%
+    - 📏 $0.21 · volatility 130% · usual day ±5.2% · biggest day +28% / −16%
 - ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $94.72 · MC $4.9B · options ±20% by Jan 15 · volatility 52% · usual day ±2.8% · biggest day +25% / −9%
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 - ✅ **now–Dec 31** · [[PCRX]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[PDSB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.57 · MC $90M · options ±53% by Dec 31 · volatility 161% · usual day ±9.8% · biggest day +69% / −65%
+    - 📏 $0.61 · MC $90M · options ±61% by Dec 31 · volatility 164% · usual day ±9.7% · biggest day +69% / −65%
 - ✅ **now–Dec 31** · [[PMN]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.41 · MC $74M · volatility 364% · usual day ±5.8% · biggest day +24% / −70%
+    - 📏 $3.10 · MC $74M · volatility 364% · usual day ±5.9% · biggest day +24% / −70%
 - ✅ **now–Dec 31** · [[PVLA]] · Data expected by year-end — _A window the company gave, not an exact day._
-    - 📏 $153.73 · MC $1.7B · options ±19% by Jan 15 · volatility 62% · usual day ±2.8% · biggest day +37% / −21%
+    - 📏 $163.35 · MC $1.7B · options ±14% by Jan 15 · volatility 64% · usual day ±2.9% · biggest day +37% / −21%
 - ✅ **now–Dec 31** · [[PYXS]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.79 · MC $242M · options ±61% by Jan 15 · volatility 98% · usual day ±4.4% · biggest day +26% / −49%
+    - 📏 $1.93 · MC $242M · options ±49% by Jan 15 · volatility 99% · usual day ±4.5% · biggest day +26% / −49%
 - ✅ **now–Dec 31** · [[QNRX]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.42 · MC $9M · volatility 106% · usual day ±4.1% · biggest day +25% / −26%
+    - 📏 $4.27 · MC $9M · volatility 107% · usual day ±4.1% · biggest day +25% / −26%
 - ✅ **now–Dec 31** · [[RANI]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.62 · MC $73M · options ±29% by Jan 15 · volatility 110% · usual day ±4.3% · biggest day +30% / −25%
+    - 📏 $0.62 · MC $73M · options ±32% by Jan 15 · volatility 109% · usual day ±4.1% · biggest day +30% / −25%
 - ✅ **now–Dec 31** · [[RAPP]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $22.69 · MC $1.4B · options ±39% by Jan 15 · volatility 61% · usual day ±3.7% · biggest day +13% / −18%
+    - 📏 $22.79 · MC $1.4B · options ±16% by Jan 15 · volatility 57% · usual day ±3.6% · biggest day +13% / −18%
 - ✅ **now–Dec 31** · [[RARE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $18.99 · MC $1.5B · options ±13% by Dec 31 · volatility 58% · usual day ±2.9% · biggest day +16% / −44%
+    - 📏 $18.96 · MC $1.5B · options ±12% by Dec 31 · volatility 58% · usual day ±2.7% · biggest day +16% / −44%
 - ✅ **now–Dec 31** · [[REPL]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $24.33 · MC $1.1B · options ±19% by Dec 31 · volatility 76% · usual day ±3.8% · biggest day +107% / −64%
+    - 📏 $24.04 · MC $1.1B · options ±20% by Dec 31 · volatility 74% · usual day ±3.8% · biggest day +107% / −64%
 - ✅ **now–Dec 31** · [[RGNX]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $6.96 · MC $454M · options ±52% by Jan 15 · volatility 78% · usual day ±3.5% · biggest day +20% / −38%
+    - 📏 $7.33 · MC $454M · options ±43% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +20% / −38%
 - ❓ **now–Dec 31** · [[ROIV]] · Phase 3 topline — _Only on your sheet; not in the company's filings._
-    - 📏 $43.25 · MC $34.2B · options ±16% by Jan 15 · volatility 48% · usual day ±2.1% · biggest day +22% / −8%
+    - 📏 $43.69 · MC $34.2B · options ±12% by Jan 15 · volatility 48% · usual day ±2.1% · biggest day +22% / −8%
 - ✅ **now–Dec 31** · [[RVMD]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $181.04 · MC $41.5B · options ±13% by Jan 15 · volatility 65% · usual day ±2.6% · biggest day +41% / −17%
+    - 📏 $178.87 · MC $41.5B · options ±12% by Jan 15 · volatility 65% · usual day ±2.7% · biggest day +41% / −17%
 - ✅ **now–Dec 31** · [[SABS]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.12 · MC $262M · options ±32% by Jan 15 · volatility 69% · usual day ±3.6% · biggest day +17% / −10%
+    - 📏 $3.15 · MC $262M · options ±39% by Jan 15 · volatility 69% · usual day ±3.5% · biggest day +17% / −10%
 - ✅ **now–Dec 31** · [[SKYE]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.12 · MC $7M · options ±204% by Mar 19 · volatility 236% · usual day ±7.8% · biggest day +29% / −30%
+    - 📏 $0.97 · MC $7M · options ±237% by Mar 19 · volatility 236% · usual day ±7.9% · biggest day +29% / −30%
 - ✅ **now–Dec 31** · [[SLDB]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $6.55 · MC $737M · options ±34% by Jan 15 · volatility 69% · usual day ±3.6% · biggest day +20% / −13%
+    - 📏 $6.51 · MC $737M · options ±34% by Jan 15 · volatility 69% · usual day ±3.6% · biggest day +20% / −13%
 - ✅ **now–Dec 31** · [[SLS]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $16.77 · MC $2.1B · options ±19% by Dec 31 · volatility 298% · usual day ±7.3% · biggest day +156% / −18%
+    - 📏 $16.56 · MC $2.1B · options ±21% by Dec 31 · volatility 298% · usual day ±7.3% · biggest day +156% / −18%
 - ✅ **now–Dec 31** · [[SNDX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $9.12 · MC $859M · options ±24% by Jan 15 · volatility 114% · usual day ±3.4% · biggest day +9% / −27%
+    - 📏 $9.08 · MC $859M · options ±24% by Jan 15 · volatility 114% · usual day ±3.3% · biggest day +9% / −27%
 - ✅ **now–Dec 31** · [[SNSE]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[SPRY]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.38 · MC $400M · options ±34% by Jan 15 · volatility 126% · usual day ±4.8% · biggest day +19% / −24%
+    - 📏 $3.53 · MC $400M · options ±33% by Jan 15 · volatility 127% · usual day ±4.9% · biggest day +19% / −24%
 - ✅ **now–Dec 31** · [[SRPT]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $13.80 · MC $1.7B · options ±18% by Dec 31 · volatility 55% · usual day ±2.9% · biggest day +35% / −14%
+    - 📏 $14.02 · MC $1.7B · options ±19% by Dec 31 · volatility 56% · usual day ±2.8% · biggest day +35% / −14%
 - ✅ **now–Dec 31** · [[SRRK]] · Topline data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $48.60 · MC $5.1B · options ±13% by Jan 15 · volatility 63% · usual day ±2.7% · biggest day +14% / −7%
+    - 📏 $47.76 · MC $5.1B · options ±15% by Jan 15 · volatility 63% · usual day ±2.7% · biggest day +14% / −7%
 - ✅ **now–Dec 31** · [[STTK]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.44 · MC $539M · options ±109% by Mar 19 · volatility 73% · usual day ±3.3% · biggest day +21% / −15%
+    - 📏 $4.30 · MC $539M · options ±112% by Mar 19 · volatility 73% · usual day ±3.3% · biggest day +21% / −15%
 - ✅ **now–Dec 31** · [[TARA]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.68 · MC $136M · options ±17% by Jan 15 · volatility 94% · usual day ±4.1% · biggest day +14% / −26%
+    - 📏 $2.59 · MC $136M · options ±17% by Jan 15 · volatility 95% · usual day ±4.1% · biggest day +14% / −26%
 - ✅ **now–Dec 31** · [[TCRX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.12 · MC $14M · volatility 105% · usual day ±5.0% · biggest day +20% / −43%
+    - 📏 $0.12 · MC $14M · volatility 105% · usual day ±5.1% · biggest day +20% / −43%
 - ✅ **now–Dec 31** · [[TECX]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $21.93 · MC $410M · options ±43% by Jan 15 · volatility 55% · usual day ±2.3% · biggest day +29% / −16%
+    - 📏 $19.87 · MC $410M · options ±49% by Jan 15 · volatility 62% · usual day ±2.5% · biggest day +29% / −16%
 - ✅ **now–Dec 31** · [[TEVA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $37.22 · options ±11% by Dec 31 · volatility 41% · usual day ±1.6% · biggest day +12% / −9%
+    - 📏 $37.24 · options ±13% by Dec 31 · volatility 40% · usual day ±1.5% · biggest day +12% / −9%
 - ✅ **now–Dec 31** · [[TGTX]] · Topline data expected year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $67.52 · MC $9.8B · options ±14% by Jan 15 · volatility 54% · usual day ±2.1% · biggest day +16% / −11%
+    - 📏 $64.70 · MC $9.8B · options ±15% by Jan 15 · volatility 55% · usual day ±2.2% · biggest day +16% / −11%
 - ✅ **now–Dec 31** · [[TOVX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.80 · MC $9M · volatility 145% · usual day ±3.7% · biggest day +58% / −33%
+    - 📏 $1.82 · MC $9M · volatility 145% · usual day ±3.6% · biggest day +58% / −33%
 - ✅ **now–Dec 31** · [[TRAX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $47.78 · MC $2.0B · options ±43% by Jan 15 · volatility 68% · usual day ±3.6% · biggest day +56% / −17%
+    - 📏 $46.96 · MC $2.0B · options ±37% by Jan 15 · volatility 68% · usual day ±3.7% · biggest day +56% / −17%
 - ✅ **now–Dec 31** · [[TRDA]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.66 · MC $177M · volatility 129% · usual day ±5.5% · biggest day +17% / −57%
+    - 📏 $4.71 · MC $177M · volatility 126% · usual day ±5.5% · biggest day +17% / −57%
 - ✅ **now–Dec 31** · [[TRVI]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $14.06 · MC $1.8B · options ±22% by Jan 15 · volatility 73% · usual day ±2.7% · biggest day +12% / −12%
+    - 📏 $14.27 · MC $1.8B · options ±17% by Jan 15 · volatility 73% · usual day ±2.7% · biggest day +12% / −12%
 - ✅ **now–Dec 31** · [[TVRD]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.05 · MC $14M · volatility 145% · usual day ±5.5% · biggest day +61% / −36%
+    - 📏 $1.05 · MC $14M · volatility 144% · usual day ±5.4% · biggest day +61% / −36%
 - ✅ **now–Dec 31** · [[TYRA]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $23.95 · MC $1.5B · volatility 58% · usual day ±2.6% · biggest day +15% / −21%
+    - 📏 $23.96 · MC $1.5B · volatility 58% · usual day ±2.6% · biggest day +15% / −21%
 - ✅ **now–Dec 31** · [[VRTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $524.58 · MC $129.3B · options ±7% by Dec 31 · volatility 39% · usual day ±1.5% · biggest day +8% / −5%
+    - 📏 $521.38 · MC $129.3B · options ±6% by Dec 31 · volatility 39% · usual day ±1.5% · biggest day +8% / −5%
 - ✅ **now–Dec 31** · [[VSTM]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $8.44 · MC $759M · options ±21% by Jan 15 · volatility 95% · usual day ±4.2% · biggest day +20% / −14%
+    - 📏 $7.92 · MC $759M · options ±26% by Jan 15 · volatility 96% · usual day ±4.3% · biggest day +20% / −14%
 - ✅ **now–Dec 31** · [[WVE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.81 · MC $1.1B · options ±40% by Jan 15 · volatility 82% · usual day ±3.4% · biggest day +15% / −50%
+    - 📏 $2.70 · MC $1.1B · options ±67% by Jan 15 · volatility 83% · usual day ±3.5% · biggest day +15% / −50%
 - ✅ **now–Dec 31** · [[XENE]] · Topline trial updates
-    - 📏 $40.38 · MC $3.6B · options ±16% by Jan 15 · volatility 37% · usual day ±2.5% · biggest day +50% / −31%
+    - 📏 $41.32 · MC $3.6B · options ±17% by Jan 15 · volatility 37% · usual day ±2.5% · biggest day +50% / −31%
 - ✅ **now–Dec 31** · [[XERS]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $18.53 · MC $1.5B · options ±21% by Jan 15 · volatility 81% · usual day ±3.0% · biggest day +25% / −9%
+    - 📏 $18.20 · MC $1.5B · options ±23% by Jan 15 · volatility 82% · usual day ±2.9% · biggest day +25% / −9%
 - ✅ **now–Dec 31** · [[XFOR]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.69 · MC $377M · volatility 63% · usual day ±3.1% · biggest day +19% / −13%
+    - 📏 $2.64 · MC $377M · volatility 63% · usual day ±3.1% · biggest day +19% / −13%
 - ✅ **now–Dec 31** · [[XNCR]] · Data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $39.94 · MC $1.6B · volatility 71% · usual day ±3.2% · biggest day +17% / −12%
+    - 📏 $37.91 · MC $1.6B · volatility 72% · usual day ±3.2% · biggest day +17% / −12%
 - ✅ **now–Dec 31** · [[ZNTL]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.45 · MC $350M · options ±87% by Jan 15 · volatility 89% · usual day ±4.1% · biggest day +60% / −21%
+    - 📏 $1.43 · MC $350M · options ±87% by Jan 15 · volatility 88% · usual day ±4.1% · biggest day +60% / −21%
 - ✅ **now–Dec 31** · [[ZURA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.93 · MC $322M · options ±27% by Jan 15 · volatility 357% · usual day ±5.6% · biggest day +26% / −70%
+    - 📏 $0.88 · MC $322M · options ±24% by Jan 15 · volatility 357% · usual day ±5.7% · biggest day +26% / −70%
 - 📐 **Dec 13–Jan 7** · [[CLNN]] · FDA acceptance expected Dec 13–Jan 7, 2027 (submitted Oct 19) — _A window the company gave, not an exact day._
 - 📐 **Dec 15–Jan 9** · [[SUPN]] · FDA acceptance expected Dec 15–Jan 9, 2027 (submitted Oct 21) — _A window the company gave, not an exact day._
 - ❓ **now–Jan 10** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
-    - 📏 $33.97 · MC $1.8B · options ±33% by Feb 19 · volatility 82% · usual day ±2.7% · biggest day +19% / −23%
+    - 📏 $33.88 · MC $1.8B · options ±35% by Feb 19 · volatility 81% · usual day ±2.7% · biggest day +19% / −23%
 - 📐 **Dec 30–Jan 24** · [[CLYM]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
-    - 📏 $11.52 · MC $620M · options ±45% by Jan 15 · volatility 90% · usual day ±4.1% · biggest day +30% / −14%
+    - 📏 $11.78 · MC $620M · options ±43% by Jan 15 · volatility 90% · usual day ±4.1% · biggest day +27% / −14%
 - 📐 **Dec 30–Jan 24** · [[PVLA]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
-    - 📏 $153.73 · MC $1.7B · options ±19% by Jan 15 · volatility 62% · usual day ±2.8% · biggest day +37% / −21%
+    - 📏 $163.35 · MC $1.7B · options ±14% by Jan 15 · volatility 64% · usual day ±2.9% · biggest day +37% / −21%
 - 📐 **Jan 3–Jan 28** · [[ANTX]] · FDA acceptance expected Jan 3–Jan 28, 2027 (submitted Nov 9) — _A window the company gave, not an exact day._
-    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.3% · biggest day +84% / −16%
+    - 📏 $6.02 · MC $173M · options ±95% by Jan 15 · volatility 98% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **Jan 1–Jan 31** · [[ANVS]] · Data expected January 2027 — _A window the company gave, not an exact day._
 - 📐 **Jan 6–Jan 31** · [[ARWR]] · FDA acceptance expected Jan 6–Jan 31, 2027 (submitted Nov 12) — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Jan 31** · [[HROW]] · Data expected January 2027 — _A window the company gave, not an exact day._
-    - 📏 $33.95 · MC $1.0B · options ±11% by Jan 15 · volatility 68% · usual day ±2.5% · biggest day +11% / −28%
+    - 📏 $35.60 · MC $1.0B · options ±33% by Jan 15 · volatility 69% · usual day ±2.5% · biggest day +11% / −28%
 - ✅ **Jan 1–Jan 31** · [[PEPG]] · Initial data expected January 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Jan 31** · [[SXTP]] · Data expected January 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 18–Jan 31** · [[TECX]] · Topline data expected end of January 2027 — _A window the company gave, not an exact day._
-    - 📏 $21.93 · MC $410M · options ±43% by Jan 15 · volatility 55% · usual day ±2.3% · biggest day +29% / −16%
+    - 📏 $19.87 · MC $410M · options ±49% by Jan 15 · volatility 62% · usual day ±2.5% · biggest day +29% / −16%
 - 📐 **Feb 2–Feb 27** · [[ALMS]] · FDA acceptance expected Feb 2–Feb 27, 2027 (submitted Dec 9) — _A window the company gave, not an exact day._
-    - 📏 $3.29 · MC $881M · options ±57% by Jan 15 · volatility 109% · usual day ±4.0% · biggest day +95% / −57%
+    - 📏 $4.19 · MC $881M · options ±36% by Jan 15 · volatility 133% · usual day ±4.4% · biggest day +95% / −57%
 - ✅ **Feb 1–Feb 28** · [[ALNY]] · Data expected February 2027 — _A window the company gave, not an exact day._
 - ✅ **Feb 1–Feb 28** · [[COAG]] · Data expected February 2027 — _A window the company gave, not an exact day._
-    - 📏 $41.38 · MC $2.1B · volatility 72% · usual day ±3.3% · biggest day +17% / −25%
+    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
 - ✅ **Jan 1–Mar 31** · [[AARD]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[ACET]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[ANNX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $2.60 · MC $646M · options ±95% by Jan 15 · volatility 128% · usual day ±3.8% · biggest day +18% / −31%
+    - 📏 $3.04 · MC $646M · options ±120% by Jan 15 · volatility 138% · usual day ±4.0% · biggest day +18% / −31%
 - ✅ **Jan 1–Mar 31** · [[ARCT]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[ARQT]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $29.50 · MC $3.2B · options ±19% by Jan 15 · volatility 85% · usual day ±3.1% · biggest day +11% / −21%
+    - 📏 $32.15 · MC $3.2B · options ±46% by Jan 15 · volatility 89% · usual day ±3.2% · biggest day +11% / −21%
 - ✅ **Jan 1–Mar 31** · [[ATYR]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[AURA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[AVIR]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $3.94 · MC $345M · options ±27% by Jan 15 · volatility 61% · usual day ±2.5% · biggest day +13% / −17%
+    - 📏 $4.07 · MC $345M · options ±26% by Jan 15 · volatility 62% · usual day ±2.5% · biggest day +13% / −17%
 - ✅ **Jan 1–Mar 31** · [[AXSM]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $147.69 · MC $8.8B · options ±13% by Jan 15 · volatility 52% · usual day ±2.2% · biggest day +23% / −7%
+    - 📏 $147.12 · MC $8.8B · options ±12% by Jan 15 · volatility 52% · usual day ±2.2% · biggest day +23% / −7%
 - ✅ **Jan 1–Mar 31** · [[BMEA]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.50 · MC $41M · options ±70% by Jan 15 · volatility 121% · usual day ±6.0% · biggest day +26% / −34%
+    - 📏 $0.51 · MC $41M · options ±83% by Jan 15 · volatility 120% · usual day ±6.0% · biggest day +26% / −34%
 - ✅ **Jan 1–Mar 31** · [[CBIO]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $22.40 · MC $480M · options ±61% by Jan 15 · volatility 147% · usual day ±4.6% · biggest day +45% / −19%
+    - 📏 $22.57 · MC $480M · options ±37% by Jan 15 · volatility 147% · usual day ±4.6% · biggest day +45% / −19%
 - ✅ **Jan 1–Mar 31** · [[CRBP]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[CRVO]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $1.93 · MC $35M · volatility 168% · usual day ±5.7% · biggest day +82% / −22%
+    - 📏 $1.73 · MC $35M · volatility 157% · usual day ±5.8% · biggest day +82% / −22%
 - ✅ **Jan 1–Mar 31** · [[DMAC]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[DYN]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $18.73 · MC $3.4B · options ±66% by Mar 19 · volatility 58% · usual day ±2.8% · biggest day +19% / −16%
+    - 📏 $18.78 · MC $3.4B · options ±67% by Mar 19 · volatility 58% · usual day ±2.8% · biggest day +19% / −16%
 - ✅ **Jan 1–Mar 31** · [[ENTA]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $9.23 · MC $339M · options ±22% by Jan 15 · volatility 90% · usual day ±3.4% · biggest day +9% / −19%
+    - 📏 $9.35 · MC $339M · options ±21% by Jan 15 · volatility 89% · usual day ±3.4% · biggest day +9% / −19%
 - ✅ **Jan 1–Mar 31** · [[EVMN]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[EXEL]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[GUTS]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.66 · MC $12M · volatility 154% · usual day ±7.8% · biggest day +29% / −68%
+    - 📏 $0.71 · MC $12M · volatility 152% · usual day ±7.8% · biggest day +29% / −68%
 - ✅ **Jan 1–Mar 31** · [[GYRE]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[HCWB]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.84 · MC $2M · volatility 114% · usual day ±5.2% · biggest day +262% / −30%
+    - 📏 $0.93 · MC $2M · volatility 119% · usual day ±5.4% · biggest day +262% / −30%
 - ✅ **Jan 1–Mar 31** · [[HRMY]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $34.20 · MC $2.2B · options ±16% by Jan 15 · volatility 40% · usual day ±1.7% · biggest day +10% / −15%
+    - 📏 $34.41 · MC $2.2B · options ±16% by Jan 15 · volatility 40% · usual day ±1.7% · biggest day +10% / −15%
 - ✅ **Jan 1–Mar 31** · [[IKT]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[INBX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $76.08 · MC $1.4B · options ±41% by Jan 15 · volatility 85% · usual day ±3.9% · biggest day +37% / −23%
+    - 📏 $76.25 · MC $1.4B · options ±41% by Jan 15 · volatility 85% · usual day ±3.9% · biggest day +37% / −23%
 - ✅ **Jan 1–Mar 31** · [[INCY]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $116.45 · MC $22.9B · options ±12% by Jan 15 · volatility 34% · usual day ±1.6% · biggest day +9% / −8%
+    - 📏 $116.58 · MC $22.9B · options ±9% by Jan 15 · volatility 34% · usual day ±1.5% · biggest day +9% / −8%
 - ✅ **Jan 1–Mar 31** · [[INM]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[IRLA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $52.70 · volatility 78% · usual day ±4.8% · biggest day +306% / −92%
+    - 📏 $48.51 · volatility 81% · usual day ±4.9% · biggest day +306% / −92%
 - ✅ **Jan 1–Mar 31** · [[IVVD]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[JSPR]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[KPRX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[LCTX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[LXRX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $1.86 · MC $703M · options ±25% by Jan 15 · volatility 81% · usual day ±3.4% · biggest day +19% / −19%
+    - 📏 $1.84 · MC $703M · options ±23% by Jan 15 · volatility 81% · usual day ±3.4% · biggest day +19% / −19%
 - ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $7.36 · MC $111M · volatility 84% · usual day ±6.0% · biggest day +2087% / −61%
+    - 📏 $7.26 · MC $111M · volatility 84% · usual day ±5.9% · biggest day +2087% / −61%
 - ✅ **Jan 1–Mar 31** · [[MIRM]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[MLTX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $13.88 · MC $909M · options ±31% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
+    - 📏 $14.10 · MC $909M · options ±17% by Jan 15 · volatility 79% · usual day ±3.5% · biggest day +29% / −11%
 - ✅ **Jan 1–Mar 31** · [[MTVA]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.75 · MC $9M · volatility 144% · usual day ±5.1% · biggest day +69% / −39%
+    - 📏 $0.75 · MC $9M · volatility 144% · usual day ±5.0% · biggest day +69% / −39%
 - ✅ **Jan 1–Mar 31** · [[NMRA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.28 · MC $69M · volatility 158% · usual day ±6.9% · biggest day +70% / −49%
+    - 📏 $0.25 · MC $69M · volatility 162% · usual day ±7.1% · biggest day +70% / −49%
 - ✅ **Jan 1–Mar 31** · [[OBX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[OCGN]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[OCUL]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[OLMA]] · OPERA-01 Phase 3 topline
 - ✅ **Jan 1–Mar 31** · [[ORKA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $94.72 · MC $4.9B · options ±20% by Jan 15 · volatility 52% · usual day ±2.8% · biggest day +25% / −9%
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 - ✅ **Jan 1–Mar 31** · [[OVID]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PALI]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PBLS]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PMN]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $3.41 · MC $74M · volatility 364% · usual day ±5.8% · biggest day +24% / −70%
+    - 📏 $3.10 · MC $74M · volatility 364% · usual day ±5.9% · biggest day +24% / −70%
 - ✅ **Jan 1–Mar 31** · [[PROK]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PSTV]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PTCT]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[PTGX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[QNCX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[RAPP]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $22.69 · MC $1.4B · options ±39% by Jan 15 · volatility 61% · usual day ±3.7% · biggest day +13% / −18%
+    - 📏 $22.79 · MC $1.4B · options ±16% by Jan 15 · volatility 57% · usual day ±3.6% · biggest day +13% / −18%
 - ✅ **Jan 1–Mar 31** · [[RNAC]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[RVPH]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[SLDB]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $6.55 · MC $737M · options ±34% by Jan 15 · volatility 69% · usual day ±3.6% · biggest day +20% / −13%
+    - 📏 $6.51 · MC $737M · options ±34% by Jan 15 · volatility 69% · usual day ±3.6% · biggest day +20% / −13%
 - ✅ **Jan 1–Mar 31** · [[SNDX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $9.12 · MC $859M · options ±24% by Jan 15 · volatility 114% · usual day ±3.4% · biggest day +9% / −27%
+    - 📏 $9.08 · MC $859M · options ±24% by Jan 15 · volatility 114% · usual day ±3.3% · biggest day +9% / −27%
 - ✅ **Jan 1–Mar 31** · [[SPRY]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $3.38 · MC $400M · options ±34% by Jan 15 · volatility 126% · usual day ±4.8% · biggest day +19% / −24%
+    - 📏 $3.53 · MC $400M · options ±33% by Jan 15 · volatility 127% · usual day ±4.9% · biggest day +19% / −24%
 - ✅ **Jan 1–Mar 31** · [[STOK]] · Rolling NDA filing (Ph3 data guided Q3 2027)
 - ✅ **Jan 1–Mar 31** · [[TCRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.12 · MC $14M · volatility 105% · usual day ±5.0% · biggest day +20% / −43%
+    - 📏 $0.12 · MC $14M · volatility 105% · usual day ±5.1% · biggest day +20% / −43%
 - ✅ **Jan 1–Mar 31** · [[TECX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $21.93 · MC $410M · options ±43% by Jan 15 · volatility 55% · usual day ±2.3% · biggest day +29% / −16%
+    - 📏 $19.87 · MC $410M · options ±49% by Jan 15 · volatility 62% · usual day ±2.5% · biggest day +29% / −16%
 - ✅ **Jan 1–Mar 31** · [[TRAX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $47.78 · MC $2.0B · options ±43% by Jan 15 · volatility 68% · usual day ±3.6% · biggest day +56% / −17%
+    - 📏 $46.96 · MC $2.0B · options ±37% by Jan 15 · volatility 68% · usual day ±3.7% · biggest day +56% / −17%
 - ✅ **Jan 1–Mar 31** · [[TRDA]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $4.66 · MC $177M · volatility 129% · usual day ±5.5% · biggest day +17% / −57%
+    - 📏 $4.71 · MC $177M · volatility 126% · usual day ±5.5% · biggest day +17% / −57%
 - ✅ **Jan 1–Mar 31** · [[TRVI]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $14.06 · MC $1.8B · options ±22% by Jan 15 · volatility 73% · usual day ±2.7% · biggest day +12% / −12%
+    - 📏 $14.27 · MC $1.8B · options ±17% by Jan 15 · volatility 73% · usual day ±2.7% · biggest day +12% / −12%
 - ✅ **Jan 1–Mar 31** · [[TTRX]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[TVRD]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $1.05 · MC $14M · volatility 145% · usual day ±5.5% · biggest day +61% / −36%
+    - 📏 $1.05 · MC $14M · volatility 144% · usual day ±5.4% · biggest day +61% / −36%
 - ✅ **Jan 1–Mar 31** · [[UPB]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[VERA]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[VIR]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[VRCA]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[VRDN]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
 - ✅ **Jan 1–Mar 31** · [[XFOR]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $2.69 · MC $377M · volatility 63% · usual day ±3.1% · biggest day +19% / −13%
+    - 📏 $2.64 · MC $377M · volatility 63% · usual day ±3.1% · biggest day +19% / −13%
 
 ## Drug-company earnings
 

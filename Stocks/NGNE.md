@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=NGNE)
 
 - ✅ **now–Dec 31** · NGNE · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $21.30 · MC $508M · options ±100% by Jan 15 · volatility 54% · usual day ±3.6% · biggest day +19% / −12%
+    - 📏 $21.36 · MC $508M · options ±99% by Jan 15 · volatility 53% · usual day ±3.5% · biggest day +19% / −12%
     - Source: [NGNE SEC 10-Q (2026-11-09)](https://www.sec.gov/Archives/edgar/data/1404644/000140464426000069/ngne-20260930.htm) — "We expect to complete the PPQ runs by the end of 2026. -23- Table of Contents In February 2026, we announced that NGN-401 received Breakthrough Therapy designation based on the FDA’s review of interim efficacy and safety"
 
 ## My notes

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=LXEO)
 
 - ✅ **now–Dec 31** · LXEO · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.19 · MC $244M · volatility 98% · usual day ±4.4% · biggest day +17% / −23%
+    - 📏 $3.13 · MC $244M · volatility 98% · usual day ±4.4% · biggest day +17% / −23%
     - Source: [LXEO SEC 8-K (2026-08-12)](https://www.sec.gov/Archives/edgar/data/1907108/000119312526345722/lxeo-ex99_1.htm) — "• Anticipated milestones for the program include: o 12-month data update for all high dose participants in Q4 2026"
 
 ## My notes

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ABOS)
 
 - ✅ **Fri Dec 11** · ABOS · Data expected in the coming weeks — _A window the company gave, not an exact day._
-    - 📏 $0.21 · MC $128M · options ±209% by Dec 18 · volatility 698% · usual day ±5.9% · biggest day +31% / −91%
+    - 📏 $0.19 · MC $128M · options ±226% by Dec 18 · volatility 698% · usual day ±6.0% · biggest day +31% / −91%
     - Source: [ABOS SEC 8-K (2026-10-30)](https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030xexx991.htm) — "Acumen expects to receive and analyze additional data from ALTITUDE-AD in the coming weeks, including fluid biomarker and additional imaging data, but does not expect these data to change the efficacy conclusions of the "
 
 ## My notes

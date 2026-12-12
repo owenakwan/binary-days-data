@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ARTV)
 
 - ✅ **now–Dec 31** · ARTV · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.93 · MC $288M · options ±31% by Jan 15 · volatility 29% · usual day ±2.8% · biggest day +91% / −31%
+    - 📏 $4.62 · MC $288M · options ±14% by Jan 15 · volatility 56% · usual day ±3.0% · biggest day +91% / −31%
     - Source: [ARTV SEC 10-Q (2026-11-09)](https://www.sec.gov/Archives/edgar/data/1817241/000119312526453549/artv-20260930.htm) — "Although we expect our ongoing operating expenses to decrease, we expect to incur substantial Wind Down costs as described under “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Rece"
 
 ## My notes

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=TOVX)
 
 - ✅ **now–Dec 31** · TOVX · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.80 · MC $9M · volatility 145% · usual day ±3.7% · biggest day +58% / −33%
+    - 📏 $1.82 · MC $9M · volatility 145% · usual day ±3.6% · biggest day +58% / −33%
     - Source: [TOVX SEC 8-K (2026-11-12)](https://www.sec.gov/Archives/edgar/data/894158/000110465926125912/tm2629526d1_ex99-1.htm) — "VIRAGE2 is expected to complete enrollment in Q4 2026, with initial pharmacodynamic and safety/tolerability data anticipated by Q3 2027."
 
 ## My notes

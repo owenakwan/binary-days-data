@@ -9,7 +9,7 @@ tags: [catalyst]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=CING)
 
 - ✅ **now–Dec 31** · CING · FDA filing expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.78 · volatility 109% · usual day ±3.5% · biggest day +26% / −31%
+    - 📏 $4.49 · volatility 110% · usual day ±3.6% · biggest day +26% / −31%
     - Source: [CING SEC 8-K (2026-11-13)](https://www.sec.gov/Archives/edgar/data/1862150/000149315226051841/ex99-1.htm) — "The Company expects to resubmit the new drug application (NDA) for CTx-1301 between December 2026 and January 2027. “With the manufacturing work substantially complete, we are now finalizing the data and documentation ne"
 
 ## My notes
