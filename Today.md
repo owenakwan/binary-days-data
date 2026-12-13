@@ -1,23 +1,21 @@
-# Today · Saturday, December 12
+# Today · Sunday, December 13
 
-Updated Sat Dec 12, 12:07 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 13, 01:34 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
-
-- ✅ **Sat Dec 12** · [[ANAB]] · FDA decision
-    - 📏 $51.24 · MC $1.5B · options ±16% by Dec 18 · volatility 37% · usual day ±2.0% · biggest day +15% / −13%
-- 📐 **Sat Dec 12** · [[GOSS]] · FDA acceptance expected Nov 17–Dec 12, 2026 (submitted Sep 23) — _A window the company gave, not an exact day._
-    - 📏 $8.53 · MC $69M · options ±81% by Jan 15 · volatility 111% · usual day ±4.7% · biggest day +46% / −80%
-- 📐 **Sat Dec 12** · [[HONA]] · SPAC merger / direct listing lock-up ends
-- ✅ **Sat Dec 12** · [[VNDA]] · FDA decision
-    - 📏 $5.82 · MC $260M · options ±19% by Dec 18 · volatility 105% · usual day ±3.2% · biggest day +41% / −18%
-
-## Tomorrow · Sun Dec 13
 
 - 📐 **Sun Dec 13** · [[BITA]] · SPAC merger / direct listing lock-up ends
 - ✅ **Sun Dec 13** · [[COAG]] · Initial data expected December 13, 2026 — _A window the company gave, not an exact day._
     - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
 - 📐 **Sun Dec 13** · [[TCRG]] · SPAC merger / direct listing lock-up ends
+
+## Tomorrow · Mon Dec 14
+
+- 📐 **Mon Dec 14** · [[CAES]] · IPO lock-up ends
+- ✅ **Mon Dec 14** · [[IMNM]] · Data expected December 14, 2026 — _A window the company gave, not an exact day._
+    - 📏 $16.41 · MC $2.2B · options ±21% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
+- ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026
+    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 
 ## Windows closing within a week (could land any day)
 

@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-13 01:34 AM CT
+
+- 🆕 New: 📐 **Wed Jan 27** · [[APMD]] · IPO lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
+    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
+
 ## 2026-12-12 12:07 PM CT
 
 - 🆕 New: ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Host Conference Call to Report Week 52 Data...
@@ -170,12 +176,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Wed Jan 13** · [[VSEE]] · SPAC merger / direct listing lock-up ends
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
     - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
-
-## 2026-11-28 06:19 AM CT
-
-- 🆕 New: 📐 **Tue Jan 12** · [[CSQR]] · IPO lock-up ends
-- 🆕 New: 📐 **Tue Jan 12** · [[QMLS]] · IPO lock-up ends
-- 🆕 New: 📐 **Tue Jan 12** · [[STDN]] · IPO lock-up ends
-- 🆕 New: 📐 **Tue Jan 12** · [[TKNZ]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Tue Jan 12** · [[YSAG]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Tue Jan 12** · [[YSAU]] · SPAC merger / direct listing lock-up ends
