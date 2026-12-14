@@ -2,6 +2,16 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-14 04:44 AM CT
+
+- 🆕 New: ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
+    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
+    - 📏 $16.41 · MC $2.2B · options ±16% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
+    - 📏 $94.07 · MC $4.9B · options ±15% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[TRVI]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+
 ## 2026-12-13 01:34 AM CT
 
 - 🆕 New: 📐 **Wed Jan 27** · [[APMD]] · IPO lock-up ends
@@ -163,16 +173,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[VRTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
     - 📏 $534.57 · MC $129.3B · options ±6% by Dec 4 · volatility 37% · usual day ±1.4% · biggest day +8% / −5%
-
-## 2026-11-29 03:21 AM CT
-
-- 🆕 New: 📐 **Wed Jan 13** · [[ALCE]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[FSEA]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[HUBCZ]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[NSTS]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[SHOT]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[SUNC]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 13** · [[VSEE]] · SPAC merger / direct listing lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
-    - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
