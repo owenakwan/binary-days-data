@@ -2,6 +2,23 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-15 02:06 AM CT
+
+- 🆕 New: ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
+    - 📏 $13.99 · MC $2.2B · options ±38% by Jan 15 · volatility 87% · usual day ±3.5% · biggest day +13% / −16%
+- 🆕 New: ✅ **Tue Dec 15** · [[KOD]] · Kodiak Sciences to Report PEAK Phase 3 Results Dec. 15
+    - 📏 $119.04 · MC $7.8B · options ±15% by Dec 18 · volatility 67% · usual day ±6.3% · biggest day +178% / −12%
+- 🆕 New: ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
+    - 📏 $109.37 · MC $4.9B · options ±16% by Jan 15 · volatility 68% · usual day ±2.9% · biggest day +25% / −9%
+- 🆕 New: 📐 **Dec 22–Jan 16** · [[RFL]] · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
+    - 📏 $0.69 · MC $48M · options ±176% by Feb 19 · volatility 76% · usual day ±4.2% · biggest day +19% / −35%
+- 🆕 New: ✅ **Wed Jan 6** · [[PGEN]] · Precigen to Host R&D Day on January 6, 2027
+- 🆕 New: ✅ **Tue Feb 23** · [[ARQT]] · FDA decision (zoryve)
+    - 📏 $32.06 · MC $3.2B · options ±46% by Jan 15 · volatility 89% · usual day ±3.2% · biggest day +11% / −21%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ANAB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
+    - 📏 $13.12 · MC $199M · options ±17% by Dec 18 · volatility 146% · usual day ±4.9% · biggest day +43% / −16%
+
 ## 2026-12-14 04:44 AM CT
 
 - 🆕 New: ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
@@ -161,15 +178,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[IMUX]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PYXS]] · Data expected December 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-30 05:24 PM CT
-
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PHAT]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ZBIO]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-
-## 2026-11-30 03:46 AM CT
-
-- 🆕 New: 📐 **now–Dec 18** · [[DBVT]] · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
-    - 📏 $10.42 · options ±70% by Feb 19 · volatility 73% · usual day ±3.3% · biggest day +25% / −12%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[VRTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $534.57 · MC $129.3B · options ±6% by Dec 4 · volatility 37% · usual day ±1.4% · biggest day +8% / −5%
