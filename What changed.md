@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-16 04:41 PM CT
+
+- 🆕 New: ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.04 · MC $446M · options ±40% by Jan 15 · volatility 72% · usual day ±3.3% · biggest day +23% / −14%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
+    - 📏 $4.04 · MC $446M · options ±40% by Jan 15 · volatility 72% · usual day ±3.3% · biggest day +23% / −14%
+
 ## 2026-12-16 08:57 AM CT
 
 - 🆕 New: ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
