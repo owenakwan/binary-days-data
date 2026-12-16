@@ -2,6 +2,16 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-15 09:47 PM CT
+
+- 🆕 New: ❓ **Tue Dec 15** · [[MLTX]] · FDA decision (dated, december, press, release) — _Only one filing states this date._
+    - 📏 $14.30 · MC $909M · options ±10% by Dec 18 · volatility 76% · usual day ±3.5% · biggest day +29% / −11%
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[ANNX]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $2.77 · MC $646M · options ±79% by Jan 15 · volatility 139% · usual day ±4.1% · biggest day +18% / −31%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[KYTX]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[ANNX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $2.77 · MC $646M · options ±79% by Jan 15 · volatility 139% · usual day ±4.1% · biggest day +18% / −31%
+
 ## 2026-12-15 02:06 AM CT
 
 - 🆕 New: ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
