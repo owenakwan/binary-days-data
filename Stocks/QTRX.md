@@ -1,10 +1,10 @@
 ---
 ticker: QTRX
-company: "Quanterix Corp"
+company: "Quanterix Corporation"
 tags: [catalyst, biotech]
 ---
 
-# QTRX · Quanterix Corp
+# QTRX · Quanterix Corporation
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=QTRX)
 

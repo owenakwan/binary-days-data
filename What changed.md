@@ -2,6 +2,17 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-16 08:57 AM CT
+
+- 🆕 New: ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
+    - 📏 $13.74 · MC $199M · options ±33% by Jan 15 · volatility 148% · usual day ±5.1% · biggest day +43% / −16%
+- 🆕 New: 📐 **Sat Jan 30** · [[CSBA]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sun Feb 14** · [[CMPS]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Compass Pathways submits FDA NDA for psilocybin depres — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $9.76 · MC $1.6B · options ±21% by Jan 15 · volatility 81% · usual day ±3.9% · biggest day +42% / −27%
+- 🆕 New: 📐 **Sun Feb 14** · [[SPRB]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Spruce Biosciences files BLA with FDA for Sanfilippo s — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MTVA]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+    - 📏 $0.65 · MC $9M · volatility 142% · usual day ±5.0% · biggest day +69% / −39%
+
 ## 2026-12-15 09:47 PM CT
 
 - 🆕 New: ❓ **Tue Dec 15** · [[MLTX]] · FDA decision (dated, december, press, release) — _Only one filing states this date._
@@ -170,21 +181,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - 📆 Date moved Jan 9 → 📐 **Fri Jan 8** · [[LRMR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 9 submission: Larimar Therapeutics Completes Rolling BLA Submission — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-12-01 06:10 AM CT
-
-- 🆕 New: ✅ **now–Dec 11** · [[ABOS]] · Data expected in the coming weeks — _A window the company gave, not an exact day._
-    - 📏 $0.19 · MC $128M · options ±226% by Dec 18 · volatility 702% · usual day ±5.9% · biggest day +31% / −91%
-- 🆕 New: ✅ **now–Dec 31** · [[APRE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[ARVN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[KLRA]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Tue Dec 1** · [[PCVX]] · Vaxcyte to Host Webcast and Conference Call to Present Topline Post-Dose 3 Data from Infant Phase 2 Study of VAX-31, the Company's 31-Valent
-    - 📏 $65.04 · MC $10.6B · options ±10% by Dec 18 · volatility 61% · usual day ±3.1% · biggest day +31% / −10%
-- 🆕 New: ✅ **now–Dec 31** · [[PYXS]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[VRTX]] · Data expected end of 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **now–Dec 31** · [[ZNTL]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ABSI]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[IMUX]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[PYXS]] · Data expected December 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected December 2026 — _A window the company gave, not an exact day._
