@@ -14,9 +14,9 @@ tags: [catalyst, biotech]
 - ✅ **Jan 1–Mar 31** · ANNX · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
     - 📏 $1.54 · MC $646M · options ±36% by Jan 15 · volatility 215% · usual day ±4.9% · biggest day +18% / −44%
     - Source: [ANNX SEC 8-K (2026-12-15)](https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm) — "The planned BLA package, including data from the International Guillain-Barré Syndrome Outcome Study, a large, prospective, observational study of GBS, is anticipated to be submitted in the first quarter of 2027."
-- 📐 **Mon Feb 8** · ANNX · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon (ANNX) Targets Q1 2027 U.S. BLA Submission for — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- 📐 **Mon Feb 8** · ANNX · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon, Inc. (ANNX) Targets U.S. BLA Submission in Q1 — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
     - 📏 $1.54 · MC $646M · options ±36% by Jan 15 · volatility 215% · usual day ±4.9% · biggest day +18% / −44%
-    - Source: [TradingView](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVAxN0JOMVltakZEb1NjSENsaXJVUEU2d2J2MF9ZbEE2WlllelE3eUJNMDV6T0Y4NXMxSUNtblRMZDdGRFVMOU1SWDVLTHZRUGFMOTRlaE1jSExZN1pZRVZmcUNSb2RyOGcxZ2ZZdVdrbFpvU05ZeWxDMG9FLTluOTdDQlc5UmxIWVBSZVVlTS1UcmlyLXlXbFZBcGdJeTBCY2hCNVdnZlFDMlhJZXJES0lYNFZ5ajBXbnRzenozZE9lZEpu?oc=5) — "FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon (ANNX) Targets Q1 2027 U.S. BLA Submission for Tanruprubart"
+    - Source: [TradingView](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYm1ySHpmd2YzSE1TbGVRUU9nSi1JRXNEaXc5bWF3bUxtb2dpdUZucHVuazI1ZURLX1VkYnNhNzBTZ1FRLU1GUEpma1Q0bzI5ZEdkYnhYR1ctRlJ4bGpHVkFQYmlLTTc2RVJOZ2JVTDBQV2FWbm0tS0FTZEc5ZFVubERwQ3F1TFZRMWxZcXdZZ20yV1g3V0VDSzIwRnpqN1FjWUZBcTNTeHMzMkdSai12bE1pTEcxWmM?oc=5) — "FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Annexon, Inc. (ANNX) Targets U.S. BLA Submission in Q1 2027"
 
 ## My notes
 

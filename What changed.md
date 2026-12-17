@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-17 03:36 AM CT
+
+- 🆕 New: 📐 **Sun Jan 31** · [[CIGL]] · SPAC merger / direct listing lock-up ends
+
 ## 2026-12-16 04:41 PM CT
 
 - 🆕 New: ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
@@ -180,11 +184,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on
     - 📏 $0.84 · MC $33M · volatility 126% · usual day ±5.7% · biggest day +39% / −24%
 - 🆕 New: 📐 **Wed Jan 13** · [[AARTX]] · SPAC merger / direct listing lock-up ends
-
-## 2026-12-02 04:47 AM CT
-
-- 🆕 New: ✅ **Wed Dec 2** · [[CGON]] · CG Oncology to Host a Corporate Call to Highlight the Positive Topline Results from PIVOT-006 Phase 3 Clinical Trial in Intermediate-Risk an
-    - 📏 $90.81 · MC $5.5B · options ±9% by Dec 18 · volatility 77% · usual day ±2.9% · biggest day +29% / −7%
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-- 📆 Date moved Jan 9 → 📐 **Fri Jan 8** · [[LRMR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 9 submission: Larimar Therapeutics Completes Rolling BLA Submission — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._

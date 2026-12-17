@@ -1,15 +1,13 @@
 ---
 ticker: RFL
-company: "Rafael Holdings Inc"
+company: "Rafael Holdings, Inc."
 tags: [catalyst, biotech]
 ---
 
-# RFL · Rafael Holdings Inc
+# RFL · Rafael Holdings, Inc.
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=RFL)
 
-- ❓ **Wed Dec 16** · RFL · Earnings
-    - Source: Finnhub earnings calendar
 - 📐 **Dec 22–Jan 16** · RFL · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
     - 📏 $0.61 · MC $48M · options ±201% by Feb 19 · volatility 73% · usual day ±4.4% · biggest day +19% / −35%
     - Source: [RFL SEC 10-Q (2026-12-14)](https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea0314744-10q_rafael.htm) — "On October 28, 2026, Cyclo submitted a New Drug Application to FDA seeking approval of Trappsol® Cyclo™ (remibetadex) for the treatment of the neurovisceral manifestations of NPC in adult and pediatric patients from birt"
