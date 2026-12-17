@@ -1,6 +1,6 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Wed Dec 16, 04:41 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Wed Dec 16, 08:49 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 14
@@ -180,7 +180,7 @@ The company gave a window, not a day. Sorted by when the window closes.
 - ✅ **now–Dec 31** · [[CING]] · FDA filing expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $4.59 · volatility 108% · usual day ±3.6% · biggest day +26% / −31%
 - ✅ **now–Dec 31** · [[CLRB]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.63 · MC $12M · volatility 76% · usual day ±4.1% · biggest day +23% / −15%
+    - 📏 $0.63 · MC $12M · volatility 77% · usual day ±4.1% · biggest day +23% / −15%
 - ✅ **now–Dec 31** · [[CLYD]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✅ **now–Dec 31** · [[CLYM]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $12.38 · MC $620M · options ±41% by Jan 15 · volatility 88% · usual day ±4.1% · biggest day +18% / −14%

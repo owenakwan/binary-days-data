@@ -14,7 +14,7 @@ tags: [catalyst, biotech]
     - Source: your sheet
 - ✅ **Fri Jan 29** · PRAX · FDA decision (ulixacaltamide)
     - 📏 $355.35 · MC $11.0B · options ±17% by Jan 15 · volatility 90% · usual day ±3.5% · biggest day +20% / −23%
-    - Source: [PRAX SEC 8-K (2026-11-09) + 6 more filings](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/praxisq32026pr.htm) — "• The New Drug Application (NDA) for ulixacaltamide remains under FDA review, with a Prescription Drug User Fee Act (PDUFA) target action date of January 29, 2027."
+    - Source: [PRAX SEC 8-K (2026-12-16) + 7 more filings](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm) — "• The ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date."
 
 ## My notes
 
