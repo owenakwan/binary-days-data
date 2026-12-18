@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-18 05:11 AM CT
+
+- 🆕 New: 📐 **Mon Feb 1** · [[ATTO]] · IPO lock-up ends
+
 ## 2026-12-17 03:36 AM CT
 
 - 🆕 New: 📐 **Sun Jan 31** · [[CIGL]] · SPAC merger / direct listing lock-up ends
@@ -178,9 +182,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[FSEA]] · SPAC merger / direct listing lock-up ends
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[NSTS]] · SPAC merger / direct listing lock-up ends
-
-## 2026-12-03 07:01 AM CT
-
-- 🆕 New: ✅ **Wed Dec 9** · [[FLNA]] · Filana Therapeutics to Host Virtual Investor Event on
-    - 📏 $0.84 · MC $33M · volatility 126% · usual day ±5.7% · biggest day +39% / −24%
-- 🆕 New: 📐 **Wed Jan 13** · [[AARTX]] · SPAC merger / direct listing lock-up ends
