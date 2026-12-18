@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-18 10:47 AM CT
+
+- 🆕 New: 📐 **Tue Feb 16** · [[AMLX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Dru — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+
 ## 2026-12-18 05:11 AM CT
 
 - 🆕 New: 📐 **Mon Feb 1** · [[ATTO]] · IPO lock-up ends
