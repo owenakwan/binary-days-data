@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=AMLX)
 
 - 📐 **Tue Feb 16** · AMLX · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Dru — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - Source: [BioSpace](https://news.google.com/rss/articles/CBMijAJBVV95cUxNY2ttU1p0MTBxTXpZQmNWbnk1WDNBVklQR1c3cGVqaS1TNmM4VzNUY2FRaXpPRWFCNGdITzhSeFJ1N3MtVVhuMmZ4dkNXTVM0bVVXVElUUzd3WG05LW5xeG16Z3pjcDNNM0hwWXhLb0hLTkc1cWFFN0FVZloydmt5N0prSTVHVUFxRE10RDZPUy1PRDh2RWlYNC1PSWM2Xy1qeEZ3SC1FV2swUE5RU2owX2JiNEJXUXQ4ZmtkTXZQc1hLVHZDNVBMSWtLbHBXb1YzRlRkelRFWTM0WUwzLWpFZ081LVI0dFNNa2JBVkdMYVh2RURuTG9GNE5fQnFvRXRMa2s4VnFqbWFidnFT?oc=5) — "FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with "
+    - Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZXNtOXNNMmJxQTlXMmdMYWNXd3YxdlJHdm1zeEdMNFZZZ3pNWXY4aTExM0ZsSWtBQjRQZE5pZ2F4T2NEbl9valdFY3dQV3BZSXpiRmZtVWdXN1Y4SzNqei1rWWNTTWlRWGpTVzl3d2ZvSzVZRE5Dc0IwclRuRUZIWk5kbmhBMWNxQTN4M1NvU0RKd3lZQmV0NnZqTlpsazB2cXE2QzlIbHVHZHBYeW1EbVFVOFk1aHNwNVkxd01xYkVIQVFfanRxekhBUXRDTlJoM0E1V2dKQkFVTFJLLUlScEdKNC1Vczg?oc=5) — "FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with "
 
 ## My notes
 

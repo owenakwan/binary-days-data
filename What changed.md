@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-18 11:43 PM CT
+
+- 📆 Date moved Dec 27 → 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $285.17 · MC $481.4B · options ±3% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
+
 ## 2026-12-18 03:08 PM CT
 
 - 📆 Date moved Dec 26 → 📐 **Sun Dec 27** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 28 submission: AbbVie Files BLA With FDA for Etentamig in Relapsed/Re — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
