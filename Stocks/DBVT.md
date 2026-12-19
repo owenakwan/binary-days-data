@@ -8,9 +8,9 @@ tags: [catalyst]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=DBVT)
 
-- 📐 **Fri Dec 18** · DBVT · FDA acceptance expected Nov 23–Dec 18, 2026 (submitted Sep 29) — _A window the company gave, not an exact day._
+- 📐 **Sat Dec 19** · DBVT · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
     - 📏 $8.58 · options ±61% by Jan 15 · volatility 80% · usual day ±3.5% · biggest day +12% / −12%
-    - Source: [DBVT SEC 10-Q (2026-10-28)](https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm) — "Submission of BLA FDA for the VIASKIN® Peanut Patch in Children Aged 4-7 Years On September 29, 2026, the Company announced the submission of a BLA to FDA seeking approval of the VIASKIN® Peanut patch for the treatment o"
+    - Source: [DBVT SEC 8-K (2026-09-30)](https://www.sec.gov/Archives/edgar/data/1613780/000119312526408052/d118963dex991.htm) — "DBV Technologies (Euronext: DBV – ISIN: FR0010417345 – Nasdaq Stock Market: DBVT), a late-stage biopharmaceutical company, today announced that the Company has submitted a Biologics License Application (BLA) to the U.S."
 
 ## My notes
 

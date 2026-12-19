@@ -2,6 +2,16 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-19 05:51 AM CT
+
+- 🆕 New: 📐 **Sat Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
+    - 📏 $8.58 · options ±61% by Jan 15 · volatility 80% · usual day ±3.5% · biggest day +12% / −12%
+- 🆕 New: 📐 **Tue Feb 2** · [[BRVE]] · IPO lock-up ends
+- 🆕 New: ✅ **Sat Feb 27** · [[AVBP]] · FDA decision (egfr, nsclc, zipalertinib)
+    - 📏 $11.48 · MC $821M · options ±59% by Apr 16 · volatility 89% · usual day ±5.1% · biggest day +12% / −47%
+- 🆕 New: ✅ **Sat Feb 27** · [[CGEM]] · FDA decision (egfr, nsclc, zipalertinib)
+    - 📏 $8.88 · MC $667M · options ±42% by Jan 15 · volatility 77% · usual day ±4.1% · biggest day +15% / −22%
+
 ## 2026-12-18 11:43 PM CT
 
 - 📆 Date moved Dec 27 → 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -187,12 +197,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
     - 📏 $90.75 · MC $14.5B · options ±16% by Feb 19 · volatility 46% · usual day ±1.9% · biggest day +15% / −15%
 - ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
-
-## 2026-12-04 02:26 AM CT
-
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[MBRX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Fri Feb 12** · [[BLTE]] · FDA decision (significant)
-    - 📏 $145.53 · MC $6.1B · options ±31% by Mar 19 · volatility 73% · usual day ±2.4% · biggest day +13% / −16%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MBRX]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[FSEA]] · SPAC merger / direct listing lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[NSTS]] · SPAC merger / direct listing lock-up ends
