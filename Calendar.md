@@ -1,14 +1,9 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Sat Dec 19, 08:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 20, 02:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 14
-- 📐 **Sat Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $8.58 · options ±61% by Jan 15 · volatility 80% · usual day ±3.5% · biggest day +12% / −12%
-- 📐 **Sat Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $14.53 · MC $909M · options ±19% by Jan 15 · volatility 73% · usual day ±3.4% · biggest day +29% / −11%
-- 📐 **Sat Dec 19** · [[MTNE]] · SPAC merger / direct listing lock-up ends
 - ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
     - 📏 $3.78 · MC $446M · options ±50% by Jan 15 · volatility 70% · usual day ±3.4% · biggest day +23% / −14%
 
@@ -110,6 +105,9 @@ Updated Sat Dec 19, 08:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Tue Feb 2** · [[BRVE]] · IPO lock-up ends
 - ✅ **Tue Feb 2** · [[GILD]] · FDA decision
     - 📏 $156.56 · MC $178.8B · options ±4% by Dec 24 · volatility 26% · usual day ±1.4% · biggest day +6% / −4%
+- 📐 **Wed Feb 3** · [[BLSM]] · IPO lock-up ends
+- 📐 **Wed Feb 3** · [[LTGO]] · IPO lock-up ends
+- 📐 **Wed Feb 3** · [[TP]] · IPO lock-up ends
 - 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
     - 📏 $92.05 · MC $17.7B · options ±14% by Feb 19 · volatility 39% · usual day ±1.7% · biggest day +15% / −15%
 
@@ -133,6 +131,14 @@ Updated Sat Dec 19, 08:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
     - 📏 $11.48 · MC $821M · options ±59% by Apr 16 · volatility 89% · usual day ±5.1% · biggest day +12% / −47%
 - ✅ **Sat Feb 27** · [[CGEM]] · FDA decision (egfr, nsclc, zipalertinib)
     - 📏 $8.88 · MC $667M · options ±42% by Jan 15 · volatility 77% · usual day ±4.1% · biggest day +15% / −22%
+- ✅ **Sun Feb 28** · [[APMD]] · FDA decision
+    - 📏 $19.58 · MC $678M · options ±55% by Mar 19 · volatility 100% · usual day ±4.7% · biggest day +16% / −14%
+- ✅ **Sun Feb 28** · [[BMRN]] · FDA decision (voxzogo)
+    - 📏 $65.35 · MC $10.7B · options ±18% by Apr 16 · volatility 39% · usual day ±1.7% · biggest day +9% / −4%
+- ✅ **Sun Feb 28** · [[LGND]] · FDA decision
+    - 📏 $289.69 · MC $5.9B · options ±8% by Jan 15 · volatility 39% · usual day ±2.0% · biggest day +9% / −10%
+- ❓ **Sun Feb 28** · [[TRDA]] · FDA decision (amondys, vyondys) — _Only one filing states this date._
+    - 📏 $4.39 · MC $177M · options ±87% by Jan 15 · volatility 121% · usual day ±5.8% · biggest day +17% / −57%
 
 ## Open windows: could land any day
 
@@ -399,7 +405,7 @@ The company gave a window, not a day. Sorted by when the window closes.
     - 📏 $31.91 · MC $2.3B · options ±13% by Jan 15 · volatility 42% · usual day ±2.2% · biggest day +8% / −22%
 - 📐 **Dec 22–Jan 16** · [[RFL]] · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
     - 📏 $0.53 · MC $48M · options ±219% by Feb 19 · volatility 77% · usual day ±4.5% · biggest day +19% / −35%
-- ❓ **now–Jan 18** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 19** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
     - 📏 $30.04 · MC $1.8B · options ±27% by Feb 19 · volatility 55% · usual day ±2.8% · biggest day +19% / −23%
 - 📐 **Dec 30–Jan 24** · [[CLYM]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._

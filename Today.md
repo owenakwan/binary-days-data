@@ -1,14 +1,10 @@
-# Today · Saturday, December 19
+# Today · Sunday, December 20
 
-Updated Sat Dec 19, 08:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 20, 02:46 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
-## Today
+## Tomorrow · Mon Dec 21
 
-- 📐 **Sat Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $8.58 · options ±61% by Jan 15 · volatility 80% · usual day ±3.5% · biggest day +12% / −12%
-- 📐 **Sat Dec 19** · [[MLTX]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
-    - 📏 $14.53 · MC $909M · options ±19% by Jan 15 · volatility 73% · usual day ±3.4% · biggest day +29% / −11%
-- 📐 **Sat Dec 19** · [[MTNE]] · SPAC merger / direct listing lock-up ends
+- 📊 Earnings: [[BNBX]] (post), [[CTXR]] (post)
 
 ## Windows closing within a week (could land any day)
 

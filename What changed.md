@@ -2,6 +2,20 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-20 02:46 AM CT
+
+- 🆕 New: 📐 **Wed Feb 3** · [[BLSM]] · IPO lock-up ends
+- 🆕 New: 📐 **Wed Feb 3** · [[LTGO]] · IPO lock-up ends
+- 🆕 New: 📐 **Wed Feb 3** · [[TP]] · IPO lock-up ends
+- 🆕 New: ✅ **Sun Feb 28** · [[APMD]] · FDA decision
+    - 📏 $19.58 · MC $678M · options ±55% by Mar 19 · volatility 100% · usual day ±4.7% · biggest day +16% / −14%
+- 🆕 New: ✅ **Sun Feb 28** · [[BMRN]] · FDA decision (voxzogo)
+    - 📏 $65.35 · MC $10.7B · options ±18% by Apr 16 · volatility 39% · usual day ±1.7% · biggest day +9% / −4%
+- 🆕 New: ✅ **Sun Feb 28** · [[LGND]] · FDA decision
+    - 📏 $289.69 · MC $5.9B · options ±8% by Jan 15 · volatility 39% · usual day ±2.0% · biggest day +9% / −10%
+- 🆕 New: ❓ **Sun Feb 28** · [[TRDA]] · FDA decision (amondys, vyondys) — _Only one filing states this date._
+    - 📏 $4.39 · MC $177M · options ±87% by Jan 15 · volatility 121% · usual day ±5.8% · biggest day +17% / −57%
+
 ## 2026-12-19 05:51 AM CT
 
 - 🆕 New: 📐 **Sat Dec 19** · [[DBVT]] · FDA acceptance expected Nov 24–Dec 19, 2026 (submitted Sep 30) — _A window the company gave, not an exact day._
@@ -190,10 +204,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 
 - 🆕 New: 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
 - 🆕 New: 📐 **Wed Jan 20** · [[SCTX]] · IPO lock-up ends
-
-## 2026-12-05 01:32 AM CT
-
-- 🆕 New: 📐 **Sat Dec 5** · [[INIO]] · SPAC merger / direct listing lock-up ends
-- 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Thu Feb 4** · [[BBIO]] · FDA decision (infigratinib) — _Sheet said Fri Nov 27; BBIO's own SEC filing (8-K, 2026-10-29) says Feb 04, 2027._
-    - 📏 $90.75 · MC $14.5B · options ±16% by Feb 19 · volatility 46% · usual day ±1.9% · biggest day +15% / −15%
-- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **Wed Jan 13** · [[VACI]] · SPAC merger / direct listing lock-up ends
