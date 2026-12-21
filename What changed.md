@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-21 02:47 AM CT
+
+- 🆕 New: ✅ **Mar 1–Mar 31** · [[CRVO]] · Initial data expected March 2027 — _A window the company gave, not an exact day._
+    - 📏 $1.80 · MC $35M · volatility 154% · usual day ±5.9% · biggest day +82% / −22%
+- 🆕 New: ✅ **Mar 1–Mar 31** · [[CRVS]] · Data expected March 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-20 02:46 AM CT
 
 - 🆕 New: 📐 **Wed Feb 3** · [[BLSM]] · IPO lock-up ends
@@ -199,8 +205,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 ## 2026-12-07 08:59 PM CT
 
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[DNLI]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-12-06 07:11 AM CT
-
-- 🆕 New: 📐 **Wed Jan 20** · [[BIOT]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Wed Jan 20** · [[SCTX]] · IPO lock-up ends
