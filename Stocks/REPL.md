@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=REPL)
 
 - ✅ **now–Dec 31** · REPL · Initial data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $23.78 · MC $1.1B · options ±14% by Dec 31 · volatility 68% · usual day ±3.7% · biggest day +107% / −64%
+    - 📏 $24.14 · MC $1.1B · options ±14% by Dec 31 · volatility 64% · usual day ±3.7% · biggest day +107% / −64%
     - Source: [REPL SEC 10-K (2026-06-29)](https://www.sec.gov/Archives/edgar/data/1737953/000162828026045886/repl-20260331.htm) — "The protocol has been amended to include RP2 as monotherapy and we plan to release preliminary HCC data by the end of 2026."
 
 ## My notes

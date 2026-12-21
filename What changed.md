@@ -2,6 +2,19 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-21 12:54 PM CT
+
+- 🆕 New: ❓ **Tue Dec 22** · [[MLYS]] · FDA PDUFA (date confirmed in company SEC filings) — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
+    - 📏 $13.73 · MC $1.3B · options ±19% by Jan 15 · volatility 64% · usual day ±3.7% · biggest day +15% / −14%
+- 🆕 New: ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
+    - 📏 $332.79 · MC $11.0B · options ±19% by Jan 15 · volatility 97% · usual day ±3.7% · biggest day +20% / −23%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Tue Dec 22** · [[MLYS]] · FDA decision (lorundrostat, resistant)
+    - 📏 $13.73 · MC $1.3B · options ±19% by Jan 15 · volatility 64% · usual day ±3.7% · biggest day +15% / −14%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Sun Dec 27** · [[PRAX]] · FDA decision (relutrigine, scn2a, scn8a)
+    - 📏 $332.79 · MC $11.0B · options ±19% by Jan 15 · volatility 97% · usual day ±3.7% · biggest day +20% / −23%
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Fri Jan 29** · [[PRAX]] · FDA decision (ulixacaltamide)
+    - 📏 $332.79 · MC $11.0B · options ±19% by Jan 15 · volatility 97% · usual day ±3.7% · biggest day +20% / −23%
+
 ## 2026-12-21 02:47 AM CT
 
 - 🆕 New: ✅ **Mar 1–Mar 31** · [[CRVO]] · Initial data expected March 2027 — _A window the company gave, not an exact day._

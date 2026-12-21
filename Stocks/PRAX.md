@@ -1,20 +1,16 @@
 ---
 ticker: PRAX
-company: "Praxis Precision Medicines, Inc."
+company: "Praxis Precision Medicines"
 tags: [catalyst, biotech]
 ---
 
-# PRAX · Praxis Precision Medicines, Inc.
+# PRAX · Praxis Precision Medicines
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=PRAX)
 
-- ✅ **Sun Dec 27** · PRAX · FDA decision (relutrigine, scn2a, scn8a)
-    - 📏 $314.19 · MC $11.0B · options ±17% by Jan 15 · volatility 97% · usual day ±3.6% · biggest day +20% / −23%
-    - Source: [PRAX SEC 8-K (2026-11-09) + 3 more filings](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/praxisq32026pr.htm) — "• The NDA for relutrigine for the treatment of SCN2A and SCN8A DEEs remains under FDA review, with a Prescription Drug User Fee Act (PDUFA) target action date of December 27, 2026."
+- ❓ **Sun Dec 27** · PRAX · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
+    - 📏 $332.79 · MC $11.0B · options ±19% by Jan 15 · volatility 97% · usual day ±3.7% · biggest day +20% / −23%
     - Source: your sheet
-- ✅ **Fri Jan 29** · PRAX · FDA decision (ulixacaltamide)
-    - 📏 $314.19 · MC $11.0B · options ±17% by Jan 15 · volatility 97% · usual day ±3.6% · biggest day +20% / −23%
-    - Source: [PRAX SEC 8-K (2026-12-16) + 7 more filings](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm) — "• The ulixacaltamide HCl NDA continues to progress as expected with a January 29, 2027 action date."
 
 ## My notes
 

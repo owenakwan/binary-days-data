@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=SUPN)
 
 - 📐 **now–Jan 9** · SUPN · FDA acceptance expected Dec 15–Jan 9, 2027 (submitted Oct 21) — _A window the company gave, not an exact day._
-    - 📏 $31.91 · MC $2.3B · options ±11% by Jan 15 · volatility 42% · usual day ±2.2% · biggest day +8% / −22%
+    - 📏 $33.30 · MC $2.3B · options ±14% by Jan 15 · volatility 43% · usual day ±2.3% · biggest day +8% / −22%
     - Source: [SUPN SEC 8-K (2026-10-22)](https://www.sec.gov/Archives/edgar/data/1356576/000110465926117937/tm2628092d1_ex99-1.htm) — "EX-99.1 2 tm2628092d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Supernus Announces Orphan Drug Exclusivity for ONAPGO™ (apomorphine HCl) Orphan-drug exclusivity provides seven years of market exclusivity for ONAPGO Additional"
 
 ## My notes

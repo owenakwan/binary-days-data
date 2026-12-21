@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=AVBP)
 
 - ✅ **Sat Feb 27** · AVBP · FDA decision (egfr, nsclc, zipalertinib)
-    - 📏 $11.48 · MC $821M · options ±59% by Apr 16 · volatility 89% · usual day ±5.1% · biggest day +12% / −47%
+    - 📏 $11.40 · MC $821M · options ±65% by Apr 16 · volatility 83% · usual day ±5.0% · biggest day +12% / −47%
     - Source: [AVBP SEC 10-Q (2026-11-09) + 1 more filing](https://www.sec.gov/Archives/edgar/data/1868279/000110465926124513/avbp-20260930x10q.htm) — "In January 2025, Taiho Therapeutics and Cullinan Therapeutics announced that their study of the oral EGFR inhibitor zipalertinib met the primary endpoint in a Phase 2b clinical trial of patients in second or later line NSCLC patients with EGFR exon 20 insertio"
 
 ## My notes
