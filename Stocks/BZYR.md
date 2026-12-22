@@ -8,6 +8,8 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=BZYR)
 
+- ❓ **Tue Dec 22** · BZYR · Earnings
+    - Source: Finnhub earnings calendar
 - ❓ **Mon Jan 11** · BZYR · Earnings
     - Source: Finnhub earnings calendar
 
