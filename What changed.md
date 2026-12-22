@@ -214,7 +214,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[JSPR]] · Initial data expected by year-end 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
     - 📏 $4.34 · MC $446M · options ±36% by Jan 15 · volatility 76% · usual day ±3.4% · biggest day +29% / −87%
-
-## 2026-12-07 08:59 PM CT
-
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[DNLI]] · Data expected Q1 2027 — _A window the company gave, not an exact day._

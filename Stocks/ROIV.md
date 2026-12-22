@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ROIV)
 
 - ❓ **now–Dec 31** · ROIV · Phase 3 topline — _Only on your sheet; not in the company's filings._
-    - 📏 $42.00 · MC $34.2B · options ±11% by Jan 15 · volatility 43% · usual day ±2.1% · biggest day +22% / −8%
+    - 📏 $42.00 · MC $34.2B · options ±10% by Jan 15 · volatility 40% · usual day ±2.1% · biggest day +22% / −8%
     - Source: your sheet
 
 ## My notes

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=PRAX)
 
 - ❓ **Sun Dec 27** · PRAX · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
-    - 📏 $339.62 · MC $11.0B · options ±18% by Jan 15 · volatility 97% · usual day ±3.6% · biggest day +20% / −23%
+    - 📏 $339.62 · MC $11.0B · options ±16% by Jan 15 · volatility 98% · usual day ±3.8% · biggest day +20% / −23%
     - Source: your sheet
 
 ## My notes
