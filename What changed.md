@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-22 09:47 AM CT
+
+- 🆕 New: 📐 **Sun Feb 7** · [[ALMS]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 9 submission: Alumis Announces U.S. NDA Submission for Envudeucitinib — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $3.54 · MC $881M · options ±35% by Jan 15 · volatility 132% · usual day ±4.6% · biggest day +95% / −57%
+
 ## 2026-12-21 12:54 PM CT
 
 - 🆕 New: ❓ **Tue Dec 22** · [[MLYS]] · FDA PDUFA (date confirmed in company SEC filings) — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=WVE)
 
 - ✅ **now–Dec 31** · WVE · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $2.63 · MC $1.1B · options ±68% by Jan 15 · volatility 94% · usual day ±3.7% · biggest day +16% / −50%
+    - 📏 $2.62 · MC $1.1B · options ±69% by Jan 15 · volatility 93% · usual day ±3.7% · biggest day +16% / −50%
     - Source: [WVE SEC 10-Q (2026-10-27)](https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm) — "Additional data from the INLIGHT trial, including data from the 600 mg Phase 1 SAD cohort, are expected in the fourth quarter of 2026."
 
 ## My notes
