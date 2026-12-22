@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-22 03:26 PM CT
+
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[BIOA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
+
 ## 2026-12-22 09:47 AM CT
 
 - 🆕 New: 📐 **Sun Feb 7** · [[ALMS]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 9 submission: Alumis Announces U.S. NDA Submission for Envudeucitinib — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._

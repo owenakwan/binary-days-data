@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=MLYS)
 
 - ❓ **Tue Dec 22** · MLYS · FDA PDUFA (date confirmed in company SEC filings) — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
-    - 📏 $13.54 · MC $1.3B · options ±15% by Jan 15 · volatility 63% · usual day ±3.7% · biggest day +15% / −14%
+    - 📏 $13.10 · MC $1.3B · options ±8% by Jan 15 · volatility 64% · usual day ±3.7% · biggest day +15% / −14%
     - Source: your sheet
 
 ## My notes
