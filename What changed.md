@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-23 02:41 AM CT
+
+- 🆕 New: 📐 **Sat Feb 6** · [[WLCO]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: ✅ **Wed Mar 3** · [[EXEL]] · FDA decision
+    - 📏 $67.29 · MC $14.8B · options ±22% by May 21 · volatility 26% · usual day ±1.3% · biggest day +10% / −8%
+
 ## 2026-12-22 07:45 PM CT
 
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Tue Feb 23** · [[ARQT]] · FDA decision (zoryve)
@@ -212,19 +218,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Sat Jan 23** · [[OBX]] · SPAC merger / direct listing lock-up ends
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $48.99 · MC $2.8B · options ±42% by Dec 18 · volatility 85% · usual day ±3.5% · biggest day +20% / −16%
-
-## 2026-12-08 06:46 PM CT
-
-- 🆕 New: ✅ **Wed Dec 9** · [[MBX]] · MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9
-    - 📏 $48.99 · MC $2.8B · options ±25% by Dec 18 · volatility 85% · usual day ±3.5% · biggest day +20% / −16%
-- 🆕 New: ✅ **Tue Dec 15** · [[NBIX]] · Neurocrine Biosciences to Host R&D Day on December 15
-    - 📏 $163.65 · MC $14.4B · options ±5% by Dec 18 · volatility 53% · usual day ±1.9% · biggest day +13% / −10%
-
-## 2026-12-08 08:13 AM CT
-
-- 🔧 Now corrected (sheet was wrong) (was confirmed): 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-11-05) says Dec 30, 2026._
-    - 📏 $38.47 · MC $7.0B · options ±18% by Jan 15 · volatility 79% · usual day ±2.8% · biggest day +17% / −8%
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[JSPR]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[JSPR]] · Initial data expected by year-end 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[RZLT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.34 · MC $446M · options ±36% by Jan 15 · volatility 76% · usual day ±3.4% · biggest day +29% / −87%

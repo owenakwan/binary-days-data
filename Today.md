@@ -1,16 +1,8 @@
-# Today · Tuesday, December 22
+# Today · Wednesday, December 23
 
-Updated Tue Dec 22, 07:45 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Wed Dec 23, 02:41 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
-
-- 📐 **Tue Dec 22** · [[DPC]] · IPO lock-up ends
-- 📐 **Tue Dec 22** · [[DSC]] · IPO lock-up ends
-- ❓ **Tue Dec 22** · [[MLYS]] · FDA PDUFA (date confirmed in company SEC filings) — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
-    - 📏 $13.10 · MC $1.3B · options ±8% by Jan 15 · volatility 64% · usual day ±3.6% · biggest day +15% / −14%
-- 📊 Earnings: [[BTAI]], [[BZYR]], [[CBIH]], [[ENGN]]
-
-## Tomorrow · Wed Dec 23
 
 - ✅ **Wed Dec 23** · [[ACLX]] · FDA decision
 - ✅ **Wed Dec 23** · [[GILD]] · FDA decision
@@ -31,6 +23,6 @@ Updated Tue Dec 22, 07:45 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 ## Windows closing within a week (could land any day)
 
 - ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.86 · MC $446M · options ±55% by Jan 15 · volatility 68% · usual day ±3.4% · biggest day +23% / −14%
+    - 📏 $3.86 · MC $446M · options ±34% by Jan 15 · volatility 68% · usual day ±3.4% · biggest day +23% / −14%
 
 See also: [[Calendar]] · [[What changed]] · [[Needs a second look]]
