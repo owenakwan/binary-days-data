@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=PGEN)
 
 - ✅ **Wed Jan 6** · PGEN · Precigen to Host R&D Day on January 6, 2027
-    - 📏 $4.38 · MC $2.4B · options ±18% by Jan 15 · volatility 54% · usual day ±3.9% · biggest day +25% / −26%
+    - 📏 $4.45 · MC $2.4B · options ±15% by Jan 15 · volatility 54% · usual day ±3.9% · biggest day +25% / −26%
     - Source: [PR Newswire](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkJIWUVPcWlnd2N2a0lMaEZsV1ZUZjRvZkhLN3dWOER1VVNxUmxJZFJtenBONlpCbkxWeFFRNVRYd21QYVA0SkpoZ0RXSldGMXhKcFhtdFBJcXZhd2NzYURwUjRqQlNhTEZ4cHFVNl9CYk9rdTB6MTh1TEFIcklVejcxSFIxZlh3cTlfNk5jNnlFanRmNUQtTVlVNVN1Zw?oc=5) — "Precigen to Host R&D Day on January 6, 2027"
 
 ## My notes
