@@ -1,12 +1,12 @@
 # Today · Wednesday, December 23
 
-Updated Wed Dec 23, 02:41 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Wed Dec 23, 10:03 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
 - ✅ **Wed Dec 23** · [[ACLX]] · FDA decision
 - ✅ **Wed Dec 23** · [[GILD]] · FDA decision
-    - 📏 $161.51 · MC $178.8B · options ±2% by Dec 24 · volatility 26% · usual day ±1.4% · biggest day +6% / −4%
+    - 📏 $161.25 · MC $178.8B · options ±1% by Dec 24 · volatility 28% · usual day ±1.5% · biggest day +6% / −4%
 - 📐 **Wed Dec 23** · [[MBGL]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Dec 23** · [[MFP]] · SPAC merger / direct listing lock-up ends
 - 📐 **Wed Dec 23** · [[SIND]] · IPO lock-up ends
@@ -15,14 +15,14 @@ Updated Wed Dec 23, 02:41 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 ## Rest of this week
 
 - 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $288.17 · MC $481.4B · options ±3% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
+    - 📏 $291.32 · MC $481.4B · options ±3% by Dec 31 · volatility 21% · usual day ±1.1% · biggest day +6% / −5%
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
-    - 📏 $333.27 · MC $11.0B · options ±19% by Jan 15 · volatility 98% · usual day ±3.8% · biggest day +20% / −23%
+    - 📏 $331.41 · MC $11.0B · options ±19% by Jan 15 · volatility 83% · usual day ±3.8% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
 
 ## Windows closing within a week (could land any day)
 
 - ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.86 · MC $446M · options ±34% by Jan 15 · volatility 68% · usual day ±3.4% · biggest day +23% / −14%
+    - 📏 $3.70 · MC $446M · options ±29% by Jan 15 · volatility 68% · usual day ±3.3% · biggest day +23% / −14%
 
 See also: [[Calendar]] · [[What changed]] · [[Needs a second look]]
