@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-22 07:45 PM CT
+
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Tue Feb 23** · [[ARQT]] · FDA decision (zoryve)
+    - 📏 $33.76 · MC $3.2B · options ±20% by Jan 15 · volatility 49% · usual day ±3.0% · biggest day +11% / −21%
+
 ## 2026-12-22 03:26 PM CT
 
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[BIOA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
