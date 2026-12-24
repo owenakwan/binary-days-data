@@ -1,6 +1,6 @@
 # Today · Wednesday, December 23
 
-Updated Wed Dec 23, 03:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Wed Dec 23, 07:51 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
@@ -17,12 +17,12 @@ Updated Wed Dec 23, 03:17 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
     - 📏 $290.74 · MC $481.4B · options ±2% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
-    - 📏 $337.98 · MC $11.0B · options ±17% by Jan 15 · volatility 83% · usual day ±3.7% · biggest day +20% / −23%
+    - 📏 $337.98 · MC $11.0B · options ±17% by Jan 15 · volatility 83% · usual day ±3.8% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
 
 ## Windows closing within a week (could land any day)
 
 - ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.75 · MC $446M · options ±36% by Jan 15 · volatility 69% · usual day ±3.4% · biggest day +23% / −14%
+    - 📏 $3.75 · MC $446M · options ±36% by Jan 15 · volatility 70% · usual day ±3.4% · biggest day +23% / −14%
 
 See also: [[Calendar]] · [[What changed]] · [[Needs a second look]]

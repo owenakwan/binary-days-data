@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-23 07:51 PM CT
+
+- 📆 Date moved Jan 23 → 📐 **Sun Feb 21** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Abivax Submits New Drug Application to U.S. FDA for Ob — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- 🆕 New: 📐 **Sun Feb 21** · [[IRON]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Disc Medicine, Inc. (IRON) Resubmits Bitopertin NDA Wi — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $82.77 · MC $2.1B · options ±9% by Jan 15 · volatility 54% · usual day ±2.8% · biggest day +39% / −22%
+
 ## 2026-12-23 02:41 AM CT
 
 - 🆕 New: 📐 **Sat Feb 6** · [[WLCO]] · SPAC merger / direct listing lock-up ends
