@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-24 02:41 AM CT
+
+- 🆕 New: 📐 **Sat Jan 30** · [[BCCQ]] · SPAC merger / direct listing lock-up ends
+
 ## 2026-12-23 07:51 PM CT
 
 - 📆 Date moved Jan 23 → 📐 **Sun Feb 21** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Abivax Submits New Drug Application to U.S. FDA for Ob — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -205,22 +209,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[CRVO]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
     - 📏 $1.93 · MC $35M · volatility 169% · usual day ±5.7% · biggest day +82% / −22%
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[VYGR]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-
-## 2026-12-09 09:37 PM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[ALZN]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- 🆕 New: ✅ **Wed Dec 9** · [[RZLT]] · Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism
-    - 📏 $4.32 · MC $446M · options ±23% by Dec 18 · volatility 74% · usual day ±3.4% · biggest day +29% / −87%
-- 🆕 New: 📐 **Feb 2–Feb 27** · [[ALMS]] · FDA acceptance expected Feb 2–Feb 27, 2027 (submitted Dec 9) — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ALZN]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.32 · MC $446M · options ±23% by Dec 18 · volatility 74% · usual day ±3.4% · biggest day +29% / −87%
-
-## 2026-12-09 06:37 AM CT
-
-- 🆕 New: 📐 **Wed Jan 13** · [[RITR]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Sat Jan 23** · [[IPVV]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Sat Jan 23** · [[LTGR]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Sat Jan 23** · [[OBX]] · SPAC merger / direct listing lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[MBX]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $48.99 · MC $2.8B · options ±42% by Dec 18 · volatility 85% · usual day ±3.5% · biggest day +20% / −16%

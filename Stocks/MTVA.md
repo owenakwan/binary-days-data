@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=MTVA)
 
 - ✅ **now–Dec 31** · MTVA · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.50 · MC $9M · volatility 99% · usual day ±5.5% · biggest day +69% / −39%
+    - 📏 $0.50 · MC $9M · volatility 100% · usual day ±5.6% · biggest day +69% / −39%
     - Source: [MTVA SEC 8-K (2026-08-06)](https://www.sec.gov/Archives/edgar/data/1638287/000110465926091981/mtva-20260806xex99d2.htm) — "16-week data readout expected in Q4 2026 Vanoglipel (DA-1241) Orally Available, Potential First-in-Class GPR119 Agonist for the Treatment of Metabolic Dysfunction-Associated Steatohepatitis (MASH) 14 Vanoglipel (DA-1241)"
 
 ## My notes
