@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=RZLT)
 
 - ✅ **Thu Dec 24** · RZLT · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $3.75 · MC $446M · options ±39% by Jan 15 · volatility 70% · usual day ±3.4% · biggest day +23% / −14%
+    - 📏 $3.67 · MC $446M · options ±37% by Jan 15 · volatility 70% · usual day ±3.5% · biggest day +23% / −14%
     - Source: [RZLT SEC 10-Q (2026-11-05)](https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm) — "The study is now fully enrolled and topline data is expected in mid-December 2026."
 
 ## My notes
