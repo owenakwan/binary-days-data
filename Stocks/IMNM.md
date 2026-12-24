@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=IMNM)
 
 - ✅ **now–Dec 31** · IMNM · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $13.97 · MC $2.2B · options ±33% by Jan 15 · volatility 84% · usual day ±3.4% · biggest day +13% / −15%
+    - 📏 $14.03 · MC $2.2B · options ±33% by Jan 15 · volatility 84% · usual day ±3.4% · biggest day +13% / −15%
     - Source: [IMNM SEC 8-K (2026-11-09)](https://www.sec.gov/Archives/edgar/data/1472012/000119312526453556/imnm-ex99_1.htm) — "Investigational New Drug (IND) clearance received for IM-1340, a potential first-in-class solid tumor antibody-drug conjugate (ADC), with Phase 1 trial initiation expected by year-end 2026 BOTHELL, Wash. – Immunome, Inc."
 
 ## My notes

@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=SKYE)
 
 - ✅ **now–Dec 31** · SKYE · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.01 · MC $7M · options ±228% by Mar 19 · volatility 200% · usual day ±7.8% · biggest day +29% / −30%
+    - 📏 $1.05 · MC $7M · options ±219% by Mar 19 · volatility 200% · usual day ±7.8% · biggest day +29% / −30%
     - Source: [SKYE SEC 10-Q (2026-05-11)](https://www.sec.gov/Archives/edgar/data/1516551/000162828026033417/skye-20260331.htm) — "We expect to report topline data from the expansion study in the fourth quarter of 2026."
 
 ## My notes
