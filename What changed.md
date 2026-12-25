@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-24 07:43 PM CT
+
+- 📆 Date moved Feb 14 → 📐 **Fri Jan 8** · [[CMPS]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 9 submission: Compass Pathways submits FDA NDA for psilocybin depress — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $11.51 · MC $1.6B · options ±16% by Jan 15 · volatility 81% · usual day ±3.9% · biggest day +42% / −27%
+- 📆 Date moved Feb 21 → 📐 **Sat Jan 23** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 24 submission: Abivax Announces Additional Investor Fireside Chat as  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+
 ## 2026-12-24 02:41 AM CT
 
 - 🆕 New: 📐 **Sat Jan 30** · [[BCCQ]] · SPAC merger / direct listing lock-up ends
