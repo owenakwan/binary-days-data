@@ -1,6 +1,6 @@
 # Needs a second look
 
-Updated Fri Dec 25, 07:37 PM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
+Updated Sat Dec 26, 01:49 AM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
 
 
 ## 🔧 Corrected (sheet was wrong) (2)
@@ -15,7 +15,7 @@ Updated Fri Dec 25, 07:37 PM CT. Dates where sources disagree, only one source s
 - ❓ **now–Dec 31** · [[CYBN]] · Phase 3 APPROACH topline — _Only on your sheet; not in the company's filings._
 - ❓ **now–Dec 31** · [[IMMX]] · NEXICART-2 cohort expansion readouts — _Only on your sheet; not in the company's filings._
     - 📏 $6.17 · MC $639M · options ±30% by Jan 15 · volatility 53% · usual day ±3.3% · biggest day +15% / −15%
-- ❓ **now–Jan 24** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
+- ❓ **now–Jan 25** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
     - 📏 $336.00 · MC $11.0B · options ±18% by Jan 15 · volatility 83% · usual day ±3.7% · biggest day +20% / −23%
 - ❓ **Sun Feb 28** · [[TRDA]] · FDA decision (amondys, vyondys) — _Only one filing states this date._

@@ -1,13 +1,13 @@
-# Today · Friday, December 25
+# Today · Saturday, December 26
 
-Updated Fri Dec 25, 07:37 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Dec 26, 01:49 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
-## Tomorrow · Sat Dec 26
+## Today
 
 - 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
     - 📏 $292.62 · MC $481.4B · options ±2% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
 
-## Rest of this week
+## Tomorrow · Sun Dec 27
 
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
     - 📏 $336.00 · MC $11.0B · options ±18% by Jan 15 · volatility 83% · usual day ±3.7% · biggest day +20% / −23%

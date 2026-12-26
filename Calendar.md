@@ -1,9 +1,11 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Fri Dec 25, 07:37 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Dec 26, 01:49 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 21
+- 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $292.62 · MC $481.4B · options ±2% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
 - ✅ **now–Dec 31** · [[ABCL]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $11.06 · MC $3.8B · options ±13% by Jan 15 · volatility 67% · usual day ±3.8% · biggest day +35% / −15%
 - ✅ **now–Dec 31** · [[ABSI]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
@@ -245,8 +247,6 @@ Updated Fri Dec 25, 07:37 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
     - 📏 $1.24 · MC $350M · options ±101% by Jan 15 · volatility 88% · usual day ±4.2% · biggest day +60% / −21%
 - ✅ **now–Dec 31** · [[ZURA]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $0.90 · MC $322M · options ±17% by Jan 15 · volatility 89% · usual day ±5.7% · biggest day +26% / −70%
-- 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $292.62 · MC $481.4B · options ±2% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
     - 📏 $336.00 · MC $11.0B · options ±18% by Jan 15 · volatility 83% · usual day ±3.7% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
@@ -348,6 +348,8 @@ Updated Fri Dec 25, 07:37 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - 📐 **Mon Feb 8** · [[MNPR]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 10 submission: Monopar Therapeutics Completes NDA Submission for ALXN — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - 📐 **Mon Feb 8** · [[SNSC]] · IPO lock-up ends
 - 📐 **Mon Feb 8** · [[VOGX]] · IPO lock-up ends
+- 📐 **Tue Feb 9** · [[GHXI]] · SPAC merger / direct listing lock-up ends
+- 📐 **Tue Feb 9** · [[RVII]] · SPAC merger / direct listing lock-up ends
 - ✅ **Fri Feb 12** · [[BLTE]] · FDA decision (significant)
     - 📏 $125.89 · MC $6.1B · options ±22% by Mar 19 · volatility 69% · usual day ±2.6% · biggest day +13% / −16%
 - 📐 **Sun Feb 14** · [[SPRB]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Spruce Biosciences files BLA with FDA for Sanfilippo s — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -398,13 +400,13 @@ The company gave a window, not a day. Sorted by when the window closes.
     - 📏 $33.99 · MC $2.3B · options ±21% by Jan 15 · volatility 39% · usual day ±2.2% · biggest day +8% / −22%
 - 📐 **now–Jan 16** · [[RFL]] · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
     - 📏 $0.88 · MC $48M · options ±128% by Feb 19 · volatility 139% · usual day ±4.9% · biggest day +42% / −35%
-- 📐 **Dec 26–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
+- 📐 **now–Jan 20** · [[AGIO]] · FDA acceptance expected Dec 26–Jan 20, 2027 (submitted Nov 1) — _A window the company gave, not an exact day._
     - 📏 $29.93 · MC $1.8B · options ±31% by Feb 19 · volatility 49% · usual day ±2.8% · biggest day +18% / −23%
 - 📐 **Dec 30–Jan 24** · [[CLYM]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
     - 📏 $11.36 · MC $620M · options ±38% by Jan 15 · volatility 77% · usual day ±4.1% · biggest day +18% / −14%
-- ❓ **now–Jan 24** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Dec 30–Jan 24** · [[PVLA]] · FDA acceptance expected Dec 30–Jan 24, 2027 (submitted Nov 5) — _A window the company gave, not an exact day._
     - 📏 $167.54 · MC $1.7B · options ±10% by Jan 15 · volatility 54% · usual day ±2.9% · biggest day +37% / −21%
+- ❓ **now–Jan 25** · [[MNOV]] · Phase 2 topline, overdue from late Sept — _Only on your sheet; not in the company's filings._
 - 📐 **Jan 3–Jan 28** · [[ANTX]] · FDA acceptance expected Jan 3–Jan 28, 2027 (submitted Nov 9) — _A window the company gave, not an exact day._
     - 📏 $5.51 · MC $173M · options ±2% by Jan 15 · volatility 92% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **Jan 1–Jan 31** · [[ANVS]] · Data expected January 2027 — _A window the company gave, not an exact day._
