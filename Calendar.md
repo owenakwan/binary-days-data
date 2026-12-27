@@ -1,6 +1,6 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Sun Dec 27, 10:34 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 27, 02:59 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 21
@@ -355,7 +355,7 @@ Updated Sun Dec 27, 10:34 AM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 ## Week of Feb 15
 - 📐 **Tue Feb 16** · [[AMLX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Dru — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - 📐 **Sun Feb 21** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Abivax Submits New Drug Application to U.S. FDA for Ob — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- 📐 **Sun Feb 21** · [[IRON]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Disc Medicine, Inc. (IRON) Resubmits Bitopertin NDA Wi — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+- 📐 **Sun Feb 21** · [[IRON]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Disc Medicine Resubmits NDA for Bitopertin to FDA for  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
     - 📏 $83.01 · MC $2.1B · options ±9% by Jan 15 · volatility 51% · usual day ±2.8% · biggest day +39% / −22%
 
 ## Week of Feb 22
