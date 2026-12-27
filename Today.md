@@ -1,6 +1,6 @@
 # Today · Saturday, December 26
 
-Updated Sat Dec 26, 05:02 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sat Dec 26, 08:27 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
 
@@ -42,7 +42,7 @@ Updated Sat Dec 26, 05:02 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Dec 31** · [[ANTX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $5.51 · MC $173M · options ±2% by Jan 15 · volatility 92% · usual day ±4.1% · biggest day +84% / −16%
 - ✅ **now–Dec 31** · [[APRE]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $1.66 · MC $7M · volatility 251% · usual day ±6.2% · biggest day +35% / −54%
+    - 📏 $1.70 · MC $7M · volatility 251% · usual day ±6.2% · biggest day +35% / −54%
 - ✅ **now–Dec 31** · [[ARQT]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
     - 📏 $33.67 · MC $3.2B · options ±14% by Jan 15 · volatility 47% · usual day ±2.9% · biggest day +11% / −21%
 - ✅ **now–Dec 31** · [[ARTV]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
