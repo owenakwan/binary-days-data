@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-27 03:25 AM CT
+
+- 🆕 New: 📐 **Tue Feb 2** · [[STOK]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 4 submission: Stoke Therapeutics(STOK) Targets 2027 NDA Submission Fo — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+
 ## 2026-12-26 01:49 AM CT
 
 - 🆕 New: 📐 **Tue Feb 9** · [[GHXI]] · SPAC merger / direct listing lock-up ends
@@ -175,14 +179,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Wed Jan 27** · [[APMD]] · IPO lock-up ends
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
-
-## 2026-12-12 12:07 PM CT
-
-- 🆕 New: ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Host Conference Call to Report Week 52 Data...
-    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
-- 🆕 New: 📐 **Tue Jan 26** · [[ADIG]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Tue Jan 26** · [[GYGY]] · IPO lock-up ends
-- 🆕 New: 📐 **Tue Jan 26** · [[JMKE]] · IPO lock-up ends
-- 🆕 New: 📐 **Tue Jan 26** · [[REF]] · IPO lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Mon Dec 14** · [[ORKA]] · Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026
-    - 📏 $94.07 · MC $4.9B · options ±13% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%

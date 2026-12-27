@@ -1,17 +1,21 @@
-# Today · Saturday, December 26
+# Today · Sunday, December 27
 
-Updated Sat Dec 26, 08:27 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Sun Dec 27, 03:25 AM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 ## Today
-
-- 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $292.62 · MC $481.4B · options ±2% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
-
-## Tomorrow · Sun Dec 27
 
 - ❓ **Sun Dec 27** · [[PRAX]] · FDA PDUFA — _Not found in the company's SEC filings; came from a calendar. Treat as unconfirmed._
     - 📏 $336.00 · MC $11.0B · options ±18% by Jan 15 · volatility 83% · usual day ±3.7% · biggest day +20% / −23%
 - 📐 **Sun Dec 27** · [[USDW]] · SPAC merger / direct listing lock-up ends
+
+## Tomorrow · Mon Dec 28
+
+- 📐 **Mon Dec 28** · [[BSP]] · IPO lock-up ends
+- 📐 **Mon Dec 28** · [[ITG]] · IPO lock-up ends
+- 📐 **Mon Dec 28** · [[LIME]] · IPO lock-up ends
+- 📐 **Mon Dec 28** · [[RFL]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 29 submission: Rafael Holdings Announces Submission of New Drug Appli — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+    - 📏 $0.88 · MC $48M · options ±128% by Feb 19 · volatility 139% · usual day ±4.9% · biggest day +42% / −35%
+- 📊 Earnings: [[CVM]] (post)
 
 ## Windows closing within a week (could land any day)
 
@@ -235,7 +239,6 @@ Updated Sat Dec 26, 08:27 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Dec 31** · [[TARA]] · Initial data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $2.06 · MC $136M · options ±34% by Jan 15 · volatility 95% · usual day ±4.4% · biggest day +14% / −26%
 - ✅ **now–Dec 31** · [[TCRX]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.09 · MC $14M · volatility 97% · usual day ±5.1% · biggest day +20% / −43%
 - ✅ **now–Dec 31** · [[TECX]] · Topline data expected by year-end 2026 — _A window the company gave, not an exact day._
     - 📏 $23.05 · MC $410M · options ±51% by Jan 15 · volatility 65% · usual day ±2.8% · biggest day +29% / −16%
 - ✅ **now–Dec 31** · [[TEVA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
