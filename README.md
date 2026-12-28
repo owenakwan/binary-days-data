@@ -1,7 +1,7 @@
 # Binary Days vault
 
 Rebuilt every 30 minutes from the Binary Days data (SEC filings, news, your spreadsheet, earnings and lock-up calendars).
-Last update: Sun Dec 27, 06:54 PM CT.
+Last update: Mon Dec 28, 02:02 AM CT.
 
 - [[Today]]: today, tomorrow and the rest of this week on one page
 - [[What changed]]: new catalysts, moved dates, ones that dropped off (2 weeks of history)

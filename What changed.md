@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-28 02:02 AM CT
+
+- ✔️ Dropped off (happened, decided or no longer in any source): 📐 **now–Jan 16** · [[RFL]] · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
+    - 📏 $0.88 · MC $48M · options ±128% by Feb 19 · volatility 139% · usual day ±4.9% · biggest day +42% / −35%
+
 ## 2026-12-27 03:25 AM CT
 
 - 🆕 New: 📐 **Tue Feb 2** · [[STOK]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 4 submission: Stoke Therapeutics(STOK) Targets 2027 NDA Submission Fo — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -173,9 +178,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $94.07 · MC $4.9B · options ±15% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[TRVI]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
-
-## 2026-12-13 01:34 AM CT
-
-- 🆕 New: 📐 **Wed Jan 27** · [[APMD]] · IPO lock-up ends
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
