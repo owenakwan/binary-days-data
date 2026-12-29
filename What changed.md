@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-29 04:03 AM CT
+
+- 📆 Date moved Feb 21 → 📐 **Sat Jan 23** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 24 submission: Abivax Announces Additional Investor Fireside Chat as  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+
 ## 2026-12-28 08:21 PM CT
 
 - 📆 Date moved Jan 23 → 📐 **Sun Feb 21** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Abivax Submits New Drug Application to U.S. FDA for Ob — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -177,13 +181,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ANAB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
     - 📏 $13.12 · MC $199M · options ±17% by Dec 18 · volatility 146% · usual day ±4.9% · biggest day +43% / −16%
-
-## 2026-12-14 04:44 AM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $42.43 · MC $2.1B · volatility 71% · usual day ±3.3% · biggest day +17% / −25%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $16.41 · MC $2.2B · options ±16% by Dec 18 · volatility 75% · usual day ±3.3% · biggest day +16% / −16%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $94.07 · MC $4.9B · options ±15% by Dec 18 · volatility 52% · usual day ±2.7% · biggest day +25% / −9%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[TRVI]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
