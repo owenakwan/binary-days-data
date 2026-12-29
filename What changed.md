@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-29 11:56 AM CT
+
+- 🆕 New: 📐 **Fri Feb 26** · [[OSTX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 28 submission: OS Therapies targets Q4 2026 BLA submission for OST-HE — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
+
 ## 2026-12-29 04:03 AM CT
 
 - 📆 Date moved Feb 21 → 📐 **Sat Jan 23** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Nov 24 submission: Abivax Announces Additional Investor Fireside Chat as  — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
