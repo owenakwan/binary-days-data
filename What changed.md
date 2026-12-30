@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-30 01:25 PM CT
+
+- 🆕 New: 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib, rems) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-12-30) says Dec 30, 2026._
+    - 📏 $25.12 · MC $7.0B · options ±7% by Jan 15 · volatility 132% · usual day ±3.4% · biggest day +17% / −32%
+- ✔️ Dropped off (happened, decided or no longer in any source): 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-11-05) says Dec 30, 2026._
+    - 📏 $25.12 · MC $7.0B · options ±7% by Jan 15 · volatility 132% · usual day ±3.4% · biggest day +17% / −32%
+
 ## 2026-12-30 05:53 AM CT
 
 - 🆕 New: 📐 **Sat Feb 13** · [[CGCF]] · SPAC merger / direct listing lock-up ends
