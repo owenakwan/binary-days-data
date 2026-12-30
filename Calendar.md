@@ -1,6 +1,6 @@
 # Catalyst calendar (next 10 weeks)
 
-Updated Tue Dec 29, 05:26 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
+Updated Tue Dec 29, 09:45 PM CT. ✅ confirmed · 🔧 corrected (sheet was wrong) · ⚠️ sources disagree · ❓ one source only · 📐 estimated date
 
 
 ## Week of Dec 28
@@ -64,7 +64,7 @@ Updated Tue Dec 29, 05:26 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Dec 31** · [[COAG]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $48.70 · MC $2.1B · volatility 52% · usual day ±3.3% · biggest day +17% / −25%
 - ✅ **now–Dec 31** · [[CRIS]] · Initial data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $0.79 · MC $3M · volatility 403% · usual day ±11.1% · biggest day +56% / −70%
+    - 📏 $0.79 · MC $3M · volatility 405% · usual day ±11.4% · biggest day +56% / −70%
 - ✅ **now–Dec 31** · [[CRVO]] · Topline data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $1.57 · MC $35M · volatility 135% · usual day ±5.8% · biggest day +82% / −22%
 - ✅ **now–Dec 31** · [[CTMX]] · Initial data expected end of 2026 — _A window the company gave, not an exact day._
@@ -166,7 +166,7 @@ Updated Tue Dec 29, 05:26 PM CT. ✅ confirmed · 🔧 corrected (sheet was wron
 - ✅ **now–Dec 31** · [[NMRA]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $0.20 · MC $69M · options ±193% by Jan 15 · volatility 134% · usual day ±7.0% · biggest day +70% / −49%
 - ✅ **now–Dec 31** · [[ONCY]] · Initial data expected by year-end — _A window the company gave, not an exact day._
-    - 📏 $0.18 · volatility 159% · usual day ±6.3% · biggest day +28% / −22%
+    - 📏 $0.18 · volatility 158% · usual day ±6.3% · biggest day +28% / −22%
 - ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
     - 📏 $116.90 · MC $4.9B · options ±10% by Jan 15 · volatility 76% · usual day ±3.2% · biggest day +25% / −9%
 - ✅ **now–Dec 31** · [[PCRX]] · Topline data expected end of 2026 — _A window the company gave, not an exact day._
