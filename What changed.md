@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-30 05:53 AM CT
+
+- 🆕 New: 📐 **Sat Feb 13** · [[CGCF]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: 📐 **Sat Feb 13** · [[MGNO]] · SPAC merger / direct listing lock-up ends
+- 🆕 New: ✅ **Wed Mar 10** · [[NTLA]] · FDA decision (accepted, goal, march, regulatory)
+    - 📏 $9.66 · MC $1.6B · options ±38% by Apr 16 · volatility 63% · usual day ±3.6% · biggest day +23% / −14%
+
 ## 2026-12-29 05:26 PM CT
 
 - 📆 Date moved Jan 23 → 📐 **Sun Feb 21** · [[ABVX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 23 submission: Abivax Submits New Drug Application to U.S. FDA for Ob — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
@@ -162,30 +169,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 - 🆕 New: 📐 **Sun Feb 14** · [[SPRB]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Spruce Biosciences files BLA with FDA for Sanfilippo s — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
 - ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MTVA]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
     - 📏 $0.65 · MC $9M · volatility 142% · usual day ±5.0% · biggest day +69% / −39%
-
-## 2026-12-15 09:47 PM CT
-
-- 🆕 New: ❓ **Tue Dec 15** · [[MLTX]] · FDA decision (dated, december, press, release) — _Only one filing states this date._
-    - 📏 $14.30 · MC $909M · options ±10% by Dec 18 · volatility 76% · usual day ±3.5% · biggest day +29% / −11%
-- 🆕 New: ✅ **Jan 1–Mar 31** · [[ANNX]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $2.77 · MC $646M · options ±79% by Jan 15 · volatility 139% · usual day ±4.1% · biggest day +18% / −31%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[KYTX]] · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[ANNX]] · Data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $2.77 · MC $646M · options ±79% by Jan 15 · volatility 139% · usual day ±4.1% · biggest day +18% / −31%
-
-## 2026-12-15 02:06 AM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[IMNM]] · Data expected by year-end 2026 — _A window the company gave, not an exact day._
-    - 📏 $13.99 · MC $2.2B · options ±38% by Jan 15 · volatility 87% · usual day ±3.5% · biggest day +13% / −16%
-- 🆕 New: ✅ **Tue Dec 15** · [[KOD]] · Kodiak Sciences to Report PEAK Phase 3 Results Dec. 15
-    - 📏 $119.04 · MC $7.8B · options ±15% by Dec 18 · volatility 67% · usual day ±6.3% · biggest day +178% / −12%
-- 🆕 New: ✅ **now–Dec 31** · [[ORKA]] · Data expected December 2026 — _A window the company gave, not an exact day._
-    - 📏 $109.37 · MC $4.9B · options ±16% by Jan 15 · volatility 68% · usual day ±2.9% · biggest day +25% / −9%
-- 🆕 New: 📐 **Dec 22–Jan 16** · [[RFL]] · FDA acceptance expected Dec 22–Jan 16, 2027 (submitted Oct 28) — _A window the company gave, not an exact day._
-    - 📏 $0.69 · MC $48M · options ±176% by Feb 19 · volatility 76% · usual day ±4.2% · biggest day +19% / −35%
-- 🆕 New: ✅ **Wed Jan 6** · [[PGEN]] · Precigen to Host R&D Day on January 6, 2027
-- 🆕 New: ✅ **Tue Feb 23** · [[ARQT]] · FDA decision (zoryve)
-    - 📏 $32.06 · MC $3.2B · options ±46% by Jan 15 · volatility 89% · usual day ±3.2% · biggest day +11% / −21%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[ANAB]] · Data expected Q4 2026 — _A window the company gave, not an exact day._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $13.12 · MC $199M · options ±17% by Dec 18 · volatility 146% · usual day ±4.9% · biggest day +43% / −16%
