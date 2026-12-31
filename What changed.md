@@ -2,6 +2,10 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-31 09:48 AM CT
+
+- 🆕 New: ✅ **Jan 1–Mar 31** · [[SLXN]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-31 01:19 AM CT
 
 - ❓ Now one source only (was confirmed): ❓ **now–Dec 31** · [[ADCT]] · LOTIS-5 full Phase 3 data — _Only on your sheet; not in the company's filings._
