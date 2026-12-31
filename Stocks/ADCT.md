@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ADCT)
 
 - ❓ **now–Dec 31** · ADCT · LOTIS-5 full Phase 3 data — _Only on your sheet; not in the company's filings._
-    - 📏 $1.33 · MC $236M · options ±118% by Jan 15 · volatility 82% · usual day ±5.3% · biggest day +13% / −57%
+    - 📏 $1.32 · MC $236M · options ±119% by Jan 15 · volatility 83% · usual day ±5.3% · biggest day +13% / −57%
     - Source: your sheet
 
 ## My notes

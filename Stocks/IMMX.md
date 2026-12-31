@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=IMMX)
 
 - ❓ **now–Dec 31** · IMMX · NEXICART-2 cohort expansion readouts — _Only on your sheet; not in the company's filings._
-    - 📏 $5.77 · MC $639M · options ±39% by Jan 15 · volatility 48% · usual day ±3.1% · biggest day +15% / −15%
+    - 📏 $5.83 · MC $639M · options ±38% by Jan 15 · volatility 49% · usual day ±3.1% · biggest day +15% / −15%
     - Source: your sheet
 
 ## My notes
