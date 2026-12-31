@@ -2,6 +2,13 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2026-12-31 01:19 AM CT
+
+- ❓ Now one source only (was confirmed): ❓ **now–Dec 31** · [[ADCT]] · LOTIS-5 full Phase 3 data — _Only on your sheet; not in the company's filings._
+    - 📏 $1.39 · MC $236M · options ±113% by Jan 15 · volatility 84% · usual day ±5.3% · biggest day +13% / −57%
+- 🆕 New: ✅ **Thu Mar 11** · [[BMY]] · FDA decision
+    - 📏 $56.04 · MC $122.0B · options ±12% by Mar 19 · volatility 38% · usual day ±1.6% · biggest day +5% / −8%
+
 ## 2026-12-30 01:25 PM CT
 
 - 🆕 New: 🔧 **Wed Dec 30** · [[COGT]] · FDA decision (bezuclastinib, rems) — _Sheet said Nov 30 & Dec 30; COGT's own SEC filing (8-K, 2026-12-30) says Dec 30, 2026._
@@ -158,21 +165,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 ## 2026-12-17 03:36 AM CT
 
 - 🆕 New: 📐 **Sun Jan 31** · [[CIGL]] · SPAC merger / direct listing lock-up ends
-
-## 2026-12-16 04:41 PM CT
-
-- 🆕 New: ✅ **now–Dec 24** · [[RZLT]] · Topline data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.04 · MC $446M · options ±40% by Jan 15 · volatility 72% · usual day ±3.3% · biggest day +23% / −14%
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Dec 24** · [[RZLT]] · Data expected mid December 2026 — _A window the company gave, not an exact day._
-    - 📏 $4.04 · MC $446M · options ±40% by Jan 15 · volatility 72% · usual day ±3.3% · biggest day +23% / −14%
-
-## 2026-12-16 08:57 AM CT
-
-- 🆕 New: ✅ **now–Dec 31** · [[LYEL]] · Data expected by year end — _A window the company gave, not an exact day._
-    - 📏 $13.74 · MC $199M · options ±33% by Jan 15 · volatility 148% · usual day ±5.1% · biggest day +43% / −16%
-- 🆕 New: 📐 **Sat Jan 30** · [[CSBA]] · SPAC merger / direct listing lock-up ends
-- 🆕 New: 📐 **Sun Feb 14** · [[CMPS]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Compass Pathways submits FDA NDA for psilocybin depres — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $9.76 · MC $1.6B · options ±21% by Jan 15 · volatility 81% · usual day ±3.9% · biggest day +42% / −27%
-- 🆕 New: 📐 **Sun Feb 14** · [[SPRB]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 16 submission: Spruce Biosciences files BLA with FDA for Sanfilippo s — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **Jan 1–Mar 31** · [[MTVA]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
-    - 📏 $0.65 · MC $9M · volatility 142% · usual day ±5.0% · biggest day +69% / −39%

@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ANTX)
 
-- ✅ **now–Dec 31** · ANTX · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✅ **Thu Dec 31** · ANTX · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $4.90 · MC $173M · options ±2% by Jan 15 · volatility 96% · usual day ±4.1% · biggest day +84% / −16%
     - Source: [ANTX SEC 8-K (2026-05-11)](https://www.sec.gov/Archives/edgar/data/1880438/000119312526216752/antx-ex99_1.htm) — "Subject to regulatory clearance and enrollment progress, the Company expects to provide periodic data readouts beginning as early as the fourth quarter of 2026 and throughout 2027."
 - 📐 **Jan 3–Jan 28** · ANTX · FDA acceptance expected Jan 3–Jan 28, 2027 (submitted Nov 9) — _A window the company gave, not an exact day._

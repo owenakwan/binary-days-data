@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=INBX)
 
-- ✅ **now–Dec 31** · INBX · Data expected Q4 2026 — _A window the company gave, not an exact day._
+- ✅ **Thu Dec 31** · INBX · Data expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $71.94 · MC $1.4B · options ±43% by Jan 15 · volatility 68% · usual day ±3.8% · biggest day +37% / −23%
     - Source: [INBX SEC 8-K (2026-05-14)](https://www.sec.gov/Archives/edgar/data/2007919/000200791926000028/exhibit99103312026.htm) — "The trial evaluated the safety and efficacy of INBRX-106, a hexavalent OX40 agonist, in combination with pembrolizumab (the combination arm) versus pembrolizumab monotherapy (the control arm) in first-line patients with "
 - ✅ **Jan 1–Mar 31** · INBX · Initial data expected Q1 2027 — _A window the company gave, not an exact day._

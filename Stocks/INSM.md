@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=INSM)
 
-- ✅ **now–Dec 31** · INSM · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
+- ✅ **Thu Dec 31** · INSM · FDA filing expected Q4 2026 — _A window the company gave, not an exact day._
     - 📏 $170.34 · MC $23.0B · options ±1% by Dec 31 · volatility 68% · usual day ±2.0% · biggest day +34% / −23%
     - Source: [INSM SEC 8-K (2026-10-29)](https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_ex99-1.htm) — "• Insmed plans to submit data from the Phase 3 ENCORE study to Japan’s Pharmaceuticals and Medical Devices Agency (PMDA) in the fourth quarter of 2026 to support potential ARIKAYCE label expansion to all patients with MA"
 - ✅ **Thu Jan 28** · INSM · FDA decision (arikayce, macld, pmda)

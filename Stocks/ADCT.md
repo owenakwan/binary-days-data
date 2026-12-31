@@ -8,10 +8,9 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ADCT)
 
-- ✅ **now–Dec 31** · ADCT · LOTIS-5 full Phase 3 data
+- ❓ **now–Dec 31** · ADCT · LOTIS-5 full Phase 3 data — _Only on your sheet; not in the company's filings._
     - 📏 $1.39 · MC $236M · options ±113% by Jan 15 · volatility 84% · usual day ±5.3% · biggest day +13% / −57%
     - Source: your sheet
-    - Source: [ADCT SEC 8-K (2026-05-04): end of 2026](https://www.sec.gov/Archives/edgar/data/1771910/000162828026029524/adct-20260331pressrelease.htm) — "The Company anticipates publication of data from both IITs between the end of 2026 and mid-2027."
 
 ## My notes
 
