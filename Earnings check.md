@@ -1,6 +1,6 @@
 # Earnings check (stocks with 2x ETFs)
 
-Updated Thu Dec 31, 03:58 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
+Updated Thu Dec 31, 08:46 PM CT. Next 10 days. ✅✅ company announced · ✅ calendars agree, Yahoo confirmed · ⚠️ company says a different date · ❓ not confirmed
 
 Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's date. ❓ is left out.
 
@@ -15,7 +15,7 @@ Only ✅✅ and ✅ go in the 6:30am earnings email. ⚠️ uses the company's d
 
 - ❓ [[AEHR]] Aehr Test Systems, Inc. · time not given · 2x: AEHG
     - Finnhub calendar: 2027-01-06
-    - Yahoo (estimate): 2027-01-06
+    - Yahoo (estimate): 2027-02-04
 
 ## Thursday, January 7
 
