@@ -2,6 +2,12 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2027-01-01 04:12 AM CT
+
+- 🆕 New: 📐 **Mon Feb 15** · [[LYNX]] · IPO lock-up ends
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Mar 31** · [[OCUL]] · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
+- ✔️ Dropped off (happened, decided or no longer in any source): ✅ **now–Mar 31** · [[VRDN]] · FDA filing expected Q1 2027 — _A window the company gave, not an exact day._
+
 ## 2026-12-31 09:48 AM CT
 
 - 🆕 New: ✅ **Jan 1–Mar 31** · [[SLXN]] · Initial data expected Q1 2027 — _A window the company gave, not an exact day._
@@ -165,7 +171,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
 ## 2026-12-18 05:11 AM CT
 
 - 🆕 New: 📐 **Mon Feb 1** · [[ATTO]] · IPO lock-up ends
-
-## 2026-12-17 03:36 AM CT
-
-- 🆕 New: 📐 **Sun Jan 31** · [[CIGL]] · SPAC merger / direct listing lock-up ends

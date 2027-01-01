@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=DYN)
 
-- ✅ **Jan 1–Mar 31** · DYN · Data expected Q1 2027 — _A window the company gave, not an exact day._
+- ✅ **now–Mar 31** · DYN · Data expected Q1 2027 — _A window the company gave, not an exact day._
     - 📏 $16.97 · MC $3.4B · options ±61% by Feb 19 · volatility 47% · usual day ±2.7% · biggest day +19% / −16%
     - Source: [DYN SEC 10-Q (2026-11-05)](https://www.sec.gov/Archives/edgar/data/1818794/000181879426000012/dyn-20260930.htm) — "We plan to announce data from the REC in the first quarter of 2027 to support a potential BLA submission to the FDA for U.S."
 - ✅ **Thu Jan 21** · DYN · FDA decision

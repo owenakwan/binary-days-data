@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=MIRM)
 
-- ✅ **Jan 1–Mar 31** · MIRM · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
+- ✅ **now–Mar 31** · MIRM · Topline data expected Q1 2027 — _A window the company gave, not an exact day._
     - Source: [MIRM SEC 8-K (2026-11-03)](https://www.sec.gov/Archives/edgar/data/1759425/000175942526000061/mirm-20261103xexx991.htm) — "• Volixibat VANTAGE Phase 2b study in primary biliary cholangitis (PBC) topline data expected in Q1 2027."
 
 ## My notes

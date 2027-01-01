@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=ANVS)
 
-- ✅ **Jan 1–Jan 31** · ANVS · Data expected January 2027 — _A window the company gave, not an exact day._
+- ✅ **now–Jan 31** · ANVS · Data expected January 2027 — _A window the company gave, not an exact day._
     - Source: [ANVS SEC 8-K (2026-07-10)](https://www.sec.gov/Archives/edgar/data/1477845/000110465926082341/tm2620172d1_ex99-1.htm) — "Next Milestones With the last patient expected to complete the 6-month treatment period in January 2027, followed by data cleaning and analysis, Annovis anticipates the following near-term milestones:"
 
 ## My notes

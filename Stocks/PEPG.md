@@ -8,7 +8,7 @@ tags: [catalyst, biotech]
 
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=PEPG)
 
-- ✅ **Jan 1–Jan 31** · PEPG · Initial data expected January 2027 — _A window the company gave, not an exact day._
+- ✅ **now–Jan 31** · PEPG · Initial data expected January 2027 — _A window the company gave, not an exact day._
     - Source: [PEPG SEC 8-K (2026-11-10)](https://www.sec.gov/Archives/edgar/data/1835597/000119312526454469/pepg-ex99_2.htm) — "PepGen also expects to report interim clinical data at 5 mg/kg and safety data at 10 mg/kg from the open-label extension study in January 2027."
 
 ## My notes
