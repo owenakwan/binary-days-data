@@ -1,6 +1,6 @@
 # Needs a second look
 
-Updated Fri Jan 01, 04:12 AM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
+Updated Fri Jan 01, 12:10 PM CT. Dates where sources disagree, only one source says it, or the sheet was corrected.
 
 
 ## 🔧 Corrected (sheet was wrong) (1)
