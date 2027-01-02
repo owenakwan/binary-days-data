@@ -9,7 +9,7 @@ tags: [catalyst, biotech]
 [Open on Binary Days](https://golden-fox-642e38.netlify.app/stock.html?s=BMY)
 
 - ✅ **Thu Mar 11** · BMY · FDA decision
-    - 📏 $55.30 · MC $122.0B · options ±12% by Mar 19 · volatility 38% · usual day ±1.6% · biggest day +5% / −8%
+    - 📏 $55.30 · MC $122.0B · volatility 38% · usual day ±1.6% · biggest day +5% / −8%
     - Source: [BMY SEC 10-Q (2026-10-29) + 1 more filing](https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm) — "The FDA granted a PDUFA date of March 11, 2027."
 
 ## My notes

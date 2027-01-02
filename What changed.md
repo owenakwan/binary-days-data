@@ -2,6 +2,11 @@
 
 New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 weeks.
 
+## 2027-01-02 05:20 AM CT
+
+- 🆕 New: 📐 **Tue Feb 16** · [[FBDT]] · IPO lock-up ends
+- 🆕 New: 📐 **Tue Feb 16** · [[TREO]] · SPAC merger / direct listing lock-up ends
+
 ## 2027-01-01 04:12 AM CT
 
 - 🆕 New: 📐 **Mon Feb 15** · [[LYNX]] · IPO lock-up ends
@@ -153,21 +158,3 @@ New catalysts, moved dates and ones that dropped off, newest first. Kept for 2 w
     - 📏 $11.48 · MC $821M · options ±59% by Apr 16 · volatility 89% · usual day ±5.1% · biggest day +12% / −47%
 - 🆕 New: ✅ **Sat Feb 27** · [[CGEM]] · FDA decision (egfr, nsclc, zipalertinib)
     - 📏 $8.88 · MC $667M · options ±42% by Jan 15 · volatility 77% · usual day ±4.1% · biggest day +15% / −22%
-
-## 2026-12-18 11:43 PM CT
-
-- 📆 Date moved Dec 27 → 📐 **Sat Dec 26** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 27 submission: AbbVie Submits Biologics License Application for Etent — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $285.17 · MC $481.4B · options ±3% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
-
-## 2026-12-18 03:08 PM CT
-
-- 📆 Date moved Dec 26 → 📐 **Sun Dec 27** · [[ABBV]] · FDA decision on accepting the filing, usually ~day 60-74 after the Oct 28 submission: AbbVie Files BLA With FDA for Etentamig in Relapsed/Re — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-    - 📏 $285.17 · MC $481.4B · options ±3% by Dec 31 · volatility 20% · usual day ±1.0% · biggest day +6% / −5%
-
-## 2026-12-18 10:47 AM CT
-
-- 🆕 New: 📐 **Tue Feb 16** · [[AMLX]] · FDA decision on accepting the filing, usually ~day 60-74 after the Dec 18 submission: Amylyx Pharmaceuticals Announces Submission of New Dru — _FDA usually says whether it accepts a filing ~60-74 days after submission; companies announce it around then._
-
-## 2026-12-18 05:11 AM CT
-
-- 🆕 New: 📐 **Mon Feb 1** · [[ATTO]] · IPO lock-up ends
